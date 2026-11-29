@@ -1,0 +1,1 @@
+OK: all local href/src resolve.

@@ -1,0 +1,2861 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第四章随机向量课件 · 概有数</title>
+<meta name="description" content="2026年秋季公开课件第四章，从联合分布讲到大数定律与中心极限定理。">
+<meta name="theme-color" content="#04306b">
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="stylesheet" href="../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body class="">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a class="brand" href="../index.html" aria-label="概有数 首页">
+        <img src="../assets/img/logo.png" alt="概有数标志">
+        <span class="brand-name">概有数</span>
+        <span class="brand-slogan">看见世界的不确定性</span>
+      </a>
+      <div class="header-tools">
+        <div class="search-mini">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <form action="../search.html" role="search">
+            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <kbd>/</kbd>
+          </form>
+        </div>
+        <div id="user-slot"></div>
+      </div>
+    </div>
+    <nav class="header-nav" aria-label="主导航">
+      <a href="../index.html" class="">首页 <span class="no">00</span></a><a href="../pages/1.0.0.html" class="m-locate">课程定位 <span class="no">01</span></a><a href="../pages/2.1.0.html" class="m-resource" aria-current="page">资源学习 <span class="no">02</span></a><a href="../pages/3.1.0.html" class="m-practice">练习核对 <span class="no">03</span></a><a href="../pages/4.0.0.html" class="m-record">个人记录 <span class="no">04</span></a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page-wrap">
+<div id="page-data" hidden data-page="2.4.6" data-title="第四章随机向量课件" data-module="资源学习" data-chapter="第四章"></div><div class="container">
+  <div class="container">
+  <section class="page-head m-resource">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="2.1.0.html">资源学习</a><span class="sep">/</span><a href="2.4.0.html">第四章列表</a><span class="sep">/</span><span class="here">第四章随机向量课件</span></nav>
+    <div class="page-head-top">
+      <h1 class="page-title">第四章随机向量课件</h1>
+      <div class="page-actions">
+        <a class="btn btn-outline btn-sm back-btn" href="2.4.0.html">← 返回第四章列表</a>
+        <div class="page-meta-label">页面编号 2.4.6<br>模板 W3 · 文本内容页<br>内容 C65</div>
+      </div>
+    </div>
+    
+    <div class="summary-panel">
+  <div>
+    <div class="sp-label">摘要 · SUMMARY</div>
+    <p class="sp-text">2026年秋季公开课件第四章，从联合分布讲到大数定律与中心极限定理。</p>
+    <div class="sp-terms"><a class="term-chip" href="../search.html?q=%E9%9A%8F%E6%9C%BA%E5%90%91%E9%87%8F">随机向量</a></div>
+  </div>
+  <aside class="summary-side"><div class="meta-row"><span class="k">知识点</span><span class="v">随机向量</span></div><div class="meta-row"><span class="k">适用对象</span><span class="v">全体修课学生</span></div><div class="meta-row"><span class="k">难度</span><span class="v">课程同步</span></div><div class="meta-row"><span class="k">责任者</span><span class="v">李东风、邓明华</span></div><div class="meta-row"><span class="k">更新</span><span class="v">2026年11月9日</span></div></aside>
+</div>
+  </section>
+</div>
+  <div class="content-layout no-toc">
+    <div>
+      <article class="article-card">
+  <p class="article-sec-label"><span class="cn">课件</span> DECK / C65 · CONTENT</p>
+  <div class="exam-notice"><span class="en-item"><b>讲次</b> Lecture4</span><span class="sep">·</span><span class="en-item"><b>幻灯片</b> 186 页</span><span class="sep">·</span><span class="en-item"><b>来源</b> 2026 年秋季公开课件（李东风、邓明华）</span><span class="en-tip">按 Slide 编号排列</span></div>
+  
+  <div class="prose"><div class="slide-sep" id="slide-1"><span class="no">SLIDE 001</span><span class="line"></span></div><pre class="slide-pre">概率统计B
+         第四章随机向量
+
+          原著：陈家鼎、刘婉如、汪仁官
+            制作：李东风，邓明华
+
+                            2026 年秋季</pre>
+<div class="slide-sep" id="slide-2"><span class="no">SLIDE 002</span><span class="line"></span></div><pre class="slide-pre">本章目录
+
+   1 随机向量的联合分布与边缘分布
+
+   2 两个随机变量函数的分布
+
+   3 随机向量的数字特征
+
+   4 关于n 维随机向量
+
+   5 条件分布与条件期望
+
+   6 大数定律和中心极限定理</pre>
+<div class="slide-sep" id="slide-3"><span class="no">SLIDE 003</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 随机向量的联合分布与边缘分布
+   二维离散型随机向量
+   边缘分布及其与联合分布的关系
+   二维连续型随机向量的分布密度
+   随机变量的独立性
+   二维正态分布
+
+   2 两个随机变量函数的分布
+
+   3 随机向量的数字特征
+
+   4 关于n 维随机向量
+
+   5 条件分布与条件期望
+
+   6 大数定律和中心极限定理</pre>
+<div class="slide-sep" id="slide-4"><span class="no">SLIDE 004</span><span class="line"></span></div><pre class="slide-pre">随机向量
+
+   需要研究多个随机变量的情况，如：
+   弹着点横纵坐标(X, Y);
+   炼钢厂每炉钢的硬度、含碳量、含硫量。
+
+   变量之间有联系。
+    定义0.1 称n 个随机变量X1, X2, . . . , Xn 的整体
+      ξ = (X1, X2, . . . , Xn) 为n 维随机向量。严格来说，要求
+
+                ∀x1, · · · , xn, {ω|X1(ω) ≤x1, · · · , Xn(ω) ≤xn} ∈F
+
+   “维数”是分量的个数。比如，弹着点坐标(X, Y) 是坐标平面的随
+   机点。
+
+   本章着重讨论二维随机向量。</pre>
+<div class="slide-sep" id="slide-5"><span class="no">SLIDE 005</span><span class="line"></span></div><pre class="slide-pre">二维离散型随机向量
+
+    定义1.1 如果二维随机向量ξ = (X, Y) 可能取的值只有有限个或
+   可数个，则称ξ 为离散型随机向量。
+   注意二维随机向量取值在平面（二维空间）中。
+   若ξ = (X, Y) 是离散型，则两个分量X, Y 都是离散型；反之亦然。
+   设X 的取值范围是{xi, i = 1, 2, . . . }, Y 的取值范围是
+        {yj, j = 1, 2, . . . }, 则(X, Y) 的取值范围是
+        {(xi, yj) : i = 1, 2, . . . , j = 1, 2, . . . } (其中有些组合可能是不可能事
+    件)。
+   二维随机变量ξ = (X, Y) 的概率分布：
+
+           P((X, Y) = (xi, yj)) = pij,    i = 1, 2, . . . , j = 1, 2, . . .      (1.1)
+
+    也称为(X, Y) 的联合分布。</pre>
+<div class="slide-sep" id="slide-6"><span class="no">SLIDE 006</span><span class="line"></span></div><pre class="slide-pre">二维概率分布表也可以排列成
+     X \ Y   y1    y2     · · ·    yj     · · ·
+          x1     p11   p12    · · ·   p1j    · · ·
+          x2     p21   p22    · · ·   p2j    · · ·
+                                                   ...                              ...                       ...                                                 ...
+             xi      pi1   pi2    · · ·    pij    · · ·
+                                                   ...                              ...                       ...                                                 ...</pre>
+<div class="slide-sep" id="slide-7"><span class="no">SLIDE 007</span><span class="line"></span></div><pre class="slide-pre">二维概率分布性质
+
+   性质：
+
+                         (1)pij ≥0   (i = 1, 2, . . . , j = 1, 2, . . . )
+        X X
+                       (2)          pij = 1
+                                                i      j
+
+       (1) 显然。
+    (2)：所有的{(X, Y) = (xi, yj)} 事件构成完备事件组，其并集为必
+   然事件，由概率的完全可加性即得。</pre>
+<div class="slide-sep" id="slide-8"><span class="no">SLIDE 008</span><span class="line"></span></div><pre class="slide-pre">例1.1
+
+    例1.1 设二维随机变量(X, Y) 仅取5 个不同点：
+
+                       (1, 1) (1.2, 1) (1.4, 1.5) (1, 1.3) (0.9, 1.2)
+
+   且取每个点的概率相等（15）。
+   联合分布为
+
+                            P((X, Y) = (1, 1)) =1
+                                             5
+                          P((X, Y) = (1, 2.1)) =1
+                                             5
+                        P((X, Y) = (1.4, 1.5)) =1
+                                             5
+                          P((X, Y) = (1, 1.3)) =1
+                                             5
+                        P((X, Y) = (0.9, 1.2)) =1
+                                             5</pre>
+<div class="slide-sep" id="slide-9"><span class="no">SLIDE 009</span><span class="line"></span></div><pre class="slide-pre">概率分布表为
+     X \ Y  1   1.2   1.3   1.5
+          0.9    0    1    0    0                        5
+
+         1      1   0     1    0                   5          5
+
+          1.2     1   0    0    0                   5
+
+          1.4    0   0    0     1                                     5</pre>
+<div class="slide-sep" id="slide-10"><span class="no">SLIDE 010</span><span class="line"></span></div><pre class="slide-pre">例1.2
+
+    例1.2 设(X, Y) 的联合分布为
+
+                P((X, Y) = (k1, k2))
+                            n!
+         =                       1 pk22 (1 −p1 −p2)n−k1−k2,                    k1!k2!(n −k1 −k2)!pk1
+                   k1 = 0, 1, . . . , n, k2 = 0, 1, . . . , n, k1 + k2 ≤n         (1.3)
+
+   其中n 是给定的正整数；0 &lt; p1 &lt; 1, 0 &lt; p2 &lt; 1, p1 + p2 &lt; 1。
+   称为三项分布（参数n; p1, p2）。</pre>
+<div class="slide-sep" id="slide-11"><span class="no">SLIDE 011</span><span class="line"></span></div><pre class="slide-pre">来验证三项分布的所有概率之和等于1。
+
+     Xn  n−k1X
+                       P((X, Y) = (k1, k2))
+                 k1=0 k2=0
+     Xn  n−k1X          n!
+        =                                 1 pk22 (1 −p1 −p2)n−k1−k2                            k1!k2!(n −k1 −k2)!pk1
+                 k1=0 k2=0
+     Xn       n!
+        =                    1 ·                      k1!(n −k1)!pk1
+                 k1=0
+                                          
+                   n−k1X     (n −k1)!                                                           2 (1 −p1 −p2)(n−k1)−k2                         k2!((n −k1) −k2)!pk2
+                   k2=0
+     Xn       n!
+        =                    1  · [p2 + (1 −p1 −p2)]n−k1 (二项式定理)                      k1!(n −k1)!pk1
+                 k1=0
+     Xn       n!
+        =                    1 (1 −p1)n−k1 = 1                      k1!(n −k1)!pk1
+                 k1=0
+        (二项式定理，或二项分布概率之和)</pre>
+<div class="slide-sep" id="slide-12"><span class="no">SLIDE 012</span><span class="line"></span></div><pre class="slide-pre">例1.3
+
+   例1.3（三项分布的实例）一大批粉笔，60% 白色，25% 黄色，
+     15% 红色。随机地、顺序地取出6 支。问这6 支中恰好有3 支白
+    色、1 支黄色、2 支红色的概率。
+   解用(白，白，白，黄，红，红) 表示顺序抽到的6 只的结果。
+   大批量可以认为各次抽取独立且抽到各颜色概率不变：
+
+            P(白，白，白，黄，红，红)
+                =P(白)P(白)P(白)P(黄)P(红)P(红)
+                       =(0.6)3(0.25)1(0.15)2
+
+   这只是“6 支中恰有3 支白色、1 支黄色、2 支红色”事件其中一
+   种可能，还有其它可能且每个与上面概率相等。</pre>
+<div class="slide-sep" id="slide-13"><span class="no">SLIDE 013</span><span class="line"></span></div><pre class="slide-pre">可能个数为
+
+                                            6!
+                 m =    = 60
+                                          3!1!2!
+
+   这6 支粉笔打乱次序后重排方式有6! 个。
+   其中的3 支白色的次序无关，所以不关心3 支白色粉笔具体次序情
+    况下重排方式个数为6!/(3!)。
+      1 支黄色粉笔次序无关，重排方式个数为6!/(3!1!)。
+      2 支红色粉笔次序无关，重排方式个数为6!/(3!1!2!)。
+   这就是“6 支中恰有3 支白色、1 支黄色、2 支红色”事件，只关心
+   个排队位置的颜色而不关心同颜色粉笔位置，总的组合个数。
+
+   于是
+
+               P(6 支中恰有3 支白色、1 支黄色、2 支红色)
+            =60 · (0.6)3(0.25)1(0.15)2 = 0.0729</pre>
+<div class="slide-sep" id="slide-14"><span class="no">SLIDE 014</span><span class="line"></span></div><pre class="slide-pre">令
+
+                 X =6 支中白粉笔的个数
+                 Y =6 支中黄粉笔的个数
+
+   则事件“6 支中恰有3 支白色、1 支黄色、2 支红色”即
+
+                {X = 3, Y = 1} = {(X, Y) = (3, 1)}
+
+   上面推导得
+
+                                             6!
+                P((X, Y) = (3, 1)) = 3!1!2!(0.6)3(0.25)1(0.15)2</pre>
+<div class="slide-sep" id="slide-15"><span class="no">SLIDE 015</span><span class="line"></span></div><pre class="slide-pre">一般地，对于0 ≤k1 ≤6, 0 ≤k2 ≤6, k1 + k2 ≤6 有
+
+             P(6 支中恰有k1 支白、k2 支黄、6 −k1 −k2 支红)
+           =P((X, Y) = (k1, k2))
+                            6!
+        =                 k1!k2!(6 −k1 −k2)!(0.6)k1(0.25)k2(0.15)6−k1−k2
+
+   是参数为n = 6, p1 = 0.6, p2 = 0.25 的三项分布。</pre>
+<div class="slide-sep" id="slide-16"><span class="no">SLIDE 016</span><span class="line"></span></div><pre class="slide-pre">联合分布与边缘分布
+
+   二维随机变量(X, Y) 的分布也称为联合分布，分量X 的概率分布
+    称为(X, Y) 的关于X 的边缘分布；分量Y 的概率分布称为(X, Y)
+   的关于Y 的边缘分布。
+   联合分布决定边缘分布。</pre>
+<div class="slide-sep" id="slide-17"><span class="no">SLIDE 017</span><span class="line"></span></div><pre class="slide-pre">二维离散联合分布决定边缘分布
+
+   设
+
+             P((X, Y) = (xi, yj)) = pij (i = 1, 2, . . . , j = 1, 2, . . . )
+
+   则
+         X
+            P(X = xi) =   P(X = xi, Y = yj) (全概公式)
+                                                        j
+         X
+               =    p((X, Y) = (xi, yj))
+                                                        j
+         X
+               =     pij (这是X 的边缘分布)           (1.4)
+                                                        j
+         X
+            P(Y = yj) =     pij (这是Y 的边缘分布)           (1.4’)
+                                                        i</pre>
+<div class="slide-sep" id="slide-18"><span class="no">SLIDE 018</span><span class="line"></span></div><pre class="slide-pre">例1.1 中的边缘分布
+
+    例1.4 对立1.1 的概率分布表，分别按行求和和按列求和，就得到
+   了X 和Y 的边缘分布：
+     X \ Y  1   1.2   1.3   1.5
+          0.9    0    1    0    0    1                        5                5
+
+         1      1   0     1    0    2                   5          5          5
+
+          1.2     1   0    0    0    1                   5                      5
+
+          1.4    0   0    0     1    1                                     5    5
+
+                   2    1     1     1
+                   5    5     5     5</pre>
+<div class="slide-sep" id="slide-19"><span class="no">SLIDE 019</span><span class="line"></span></div><pre class="slide-pre">三项分布的边缘分布
+
+    例1.5 设(X, Y) 服从参数为n, p1, p2 的三项分布：
+
+                P((X, Y) = (k1, k2))
+                            n!
+         =                       1 pk22 (1 −p1 −p2)n−k1−k2,                    k1!k2!(n −k1 −k2)!pk1
+                     k1 = 0, 1, . . . , n, k2 = 0, 1, . . . , n, k1 + k2 ≤n</pre>
+<div class="slide-sep" id="slide-20"><span class="no">SLIDE 020</span><span class="line"></span></div><pre class="slide-pre">则X 的边缘分布为
+
+               P(X = k1)
+                     n−k1X
+           =    P((X, Y) = (k1, k2))
+                     k2=0
+                     n−k1X          n!
+           =                            1 pk22 (1 −p1 −p2)n−k1−k2                           k1!k2!(n −k1 −k2)!pk1
+                     k2=0
+                          n!
+           =               1                     k1!(n −k1)!pk1
+                      n−k1X     (n −k1)!
+                                 ·                           2 (1 −p1 −p2)(n−k1)−k2                             k2![(n −k1) −k2]!pk2
+                      k2=0
+                          n!
+           =               1 [p2 + (1 −p1 −p2)]n−k1                     k1!(n −k1)!pk1
+            (二项式定理)
+                          n!
+           =               1 (1 −p1)n−k1 ∼B(n, p1)                     k1!(n −k1)!pk1</pre>
+<div class="slide-sep" id="slide-21"><span class="no">SLIDE 021</span><span class="line"></span></div><pre class="slide-pre">类似地，Y 的边缘分布为B(n, p2)。
+   虽然有三种抽取结果，但是如果只关心是否第一种结果，就变成了
+   二项分布。</pre>
+<div class="slide-sep" id="slide-22"><span class="no">SLIDE 022</span><span class="line"></span></div><pre class="slide-pre">联合密度
+
+    定义1.2 对于二维随机向量ξ = (X, Y), 如果存在非负函数
+        p(x, y)(−∞&lt; x &lt; ∞, −∞&lt; y &lt; ∞), 使对任意a &lt; b, c &lt; d 及
+    D = {(x, y) : a &lt; x &lt; b, c &lt; y &lt; d} 有
+                               ZZ
+                        P((X, Y) ∈D) =     p(x, y)dxdy              (1.5a)
+
+                                 D
+
+    等价于对任意的x, y, 有
+                                 Z x Z y
+                 P(X ≤x, Y ≤y) =           p(s, t)dsdt          (1.5b)
+                            −∞ −∞
+
+   则称随机向量ξ = (X, Y) 为连续型的，并称p(x, y) 为ξ 的分布密度，
+     也称p(x, y) 为(X, Y) 的联合分布密度(简称联合密度)。
+   连续型随机向量属于更一般的平面子集D 的概率为
+                               ZZ
+                        P((X, Y) ∈D) =     p(x, y)dxdy                (1.6)
+
+                                 D
+
+   但集合D 的要求涉及到勒贝格积分，这里不做讨论。一般的开集、并
+   集及其有限运算都符合条件。</pre>
+<div class="slide-sep" id="slide-23"><span class="no">SLIDE 023</span><span class="line"></span></div><pre class="slide-pre">关于联合密度
+
+   联合密度不是概率，其在平面点(x, y) 的小邻域的积分才是概率；
+   类似于物理学中质量面密度的概念；
+       p(x, y) 是一个全平面上有定义的二元非负函数。实际中使用的二元
+   密度一般在全平面连续，或者除去个别几条线之后是连续的。
+       (1.6) 中的集合D 可以是全平面，所以
+                      Z ∞ Z ∞
+                                        p(x, y)dxdy = 1
+                   −∞ −∞
+
+   概率的计算转化为二重积分，P((X, Y) ∈D) 的概率是以D 为底面、
+   以密度函数曲面为顶面的曲顶柱体的体积。</pre>
+<div class="slide-sep" id="slide-24"><span class="no">SLIDE 024</span><span class="line"></span></div><pre class="slide-pre">例1.6
+
+    例1.6 设(X, Y) 的联合密度为
+                  (
+                                Ce−(x+y)  x ≥0, y ≥0
+                         p(x, y) =
+                              0    其它
+
+       (1) 求常数C; (2) 求P(0 &lt; X &lt; 1, 0 &lt; Y &lt; 1)。
+    解(1)
+                       Z ∞ Z ∞
+                      1 =          p(x, y)dxdy
+                                  0Z ∞ 0Z ∞
+                =C         e−(x+y)dxdy
+                        Z 0 ∞  0   Z ∞
+                =C    e−xdx    e−ydy = C
+                                    0           0</pre>
+<div class="slide-sep" id="slide-25"><span class="no">SLIDE 025</span><span class="line"></span></div><pre class="slide-pre">(2) 记D = {(x, y) : 0 &lt; x &lt; 1, 0 &lt; y &lt; 1}, 则
+
+                 P(0 &lt; X &lt; 1, 0 &lt; Y &lt; 1) = P((X, Y) ∈D)
+               ZZ
+          =     p(x, y)dxdy
+
+                D
+                Z 1 Z 1
+          =       e−(x+y)dxdy
+                         0   0
+                Z 1     Z 1
+          =    e−xdx    e−ydy
+                         0          0
+               =(1 −e−1)2</pre>
+<div class="slide-sep" id="slide-26"><span class="no">SLIDE 026</span><span class="line"></span></div><pre class="slide-pre">连续型二维分布的边缘分布
+
+    定义1.3 对于随机向量(X, Y), 作为其分量的随机变量X（或Y）
+    的密度函数pX(x) (或pY(y))，称为(X, Y) 的关于X（或Y）的边
+   缘分布密度。
+
+   连续型二维随机向量的分量一定是连续型随机变量。
+    定理1.1 若(X, Y) 的联合密度是p(x, y), 则
+                              Z ∞
+                              p1(x) =      p(x, y)dy
+                              Z −∞∞                             (1.7)
+                             p2(y) =      p(x, y)dx
+                         −∞
+
+   分别是X, Y 的分布密度。</pre>
+<div class="slide-sep" id="slide-27"><span class="no">SLIDE 027</span><span class="line"></span></div><pre class="slide-pre">证明对任意a &lt; b 有
+
+               P(a &lt; X &lt; b) = P(a &lt; X &lt; b, −∞&lt; Y &lt; ∞)
+
+   令
+
+            D = {(x, y) : a &lt; x &lt; b, −∞&lt; y &lt; ∞}
+
+     由(1.6) 有
+                           ZZ
+                  P(a &lt; X &lt; b) =     p(x, y)dxdy
+                             Z b Z ∞
+                    =           p(x, y)dy dx
+                                          a  −∞
+                             Z b
+                    =    p1(x)dx
+                                          a
+
+     其中p1(x) 是非负可积函数，由密度定义知p1(x) 是X 的密度函数。
+       p2(y) 类似。</pre>
+<div class="slide-sep" id="slide-28"><span class="no">SLIDE 028</span><span class="line"></span></div><pre class="slide-pre">二维均匀分布
+
+    定义1.4 设G 是平面上面积为a(0 &lt; a &lt; ∞) 的区域，称(X, Y)
+   服从G 上的均匀分布，若P((X, Y) ∈G) = 1, 且(X, Y) 取值属于
+    G 中任意部分A(A 是G 的子区域) 的概率与A 的面积成正比。
+   联合密度为                    (
+                                            1   (x, y) ∈G                                           a                              p(x, y) =
+                                  0   (x, y) /∈G
+
+   二维均匀分布可以用“几何概型”来计算概率。</pre>
+<div class="slide-sep" id="slide-29"><span class="no">SLIDE 029</span><span class="line"></span></div><pre class="slide-pre">例1.7（二维均匀分布）
+
+   如果G 为平面上单位圆盘，即G : x2 + y2 ≤1。于是
+                    (
+                                           1   x2 + y2 ≤1
+                             p(x, y) =   π
+                                 0  其它,
+
+   而且边缘分布
+                  Z √ 1−x2      p                                      2
+             pX(x) =  √     p(x, y)dy =    1 −x2, −1 ≤x ≤1.
+                 −  1−x2         π
+             √
+                  Z   1−y2                                      2 p
+             pY(y) = −√ 1−y2 p(x, y)dx = π  1 −y2, −1 ≤y ≤1.</pre>
+<div class="slide-sep" id="slide-30"><span class="no">SLIDE 030</span><span class="line"></span></div><pre class="slide-pre">例1.7（二维均匀分布）
+
+   设平面区域G 为y = x2 和y = x 所夹的有限区域上的均匀分布。
+   求联合密度和边缘密度。
+   解：G 的面积为
+                         Z 1     Z 1                                              1
+                       a =    xdx −    x2dx =
+                                    0          0        6
+
+   联合密度为
+                    (
+                                  6   (x, y) ∈G
+                              p(x, y) =
+                                  0   (x, y) /∈G</pre>
+<div class="slide-sep" id="slide-31"><span class="no">SLIDE 031</span><span class="line"></span></div><pre class="slide-pre">边缘密度
+                      Z ∞
+                  pX(x) =      p(x, y)dy
+                      Z −∞x
+              =   6dy = 6(x −x2)  (x ∈[0, 1])
+                      Z x2∞
+                 pY(y) =      p(x, y)dx
+                  −∞
+                      Z √y
+              =     6dx = 6(√y −y)  (y ∈[0, 1])
+                                 y
+
+      pX(x) = 0, x /∈[0, 1], pY(y) = 0, y /∈[0, 1]。
+   注意边缘分布X, Y 都可以取遍[0, 1] 内任一个值，但联合分布
+      (X, Y) 则不能取遍[0, 1] × [0, 1] 内任一个值。</pre>
+<div class="slide-sep" id="slide-32"><span class="no">SLIDE 032</span><span class="line"></span></div><pre class="slide-pre">随机变量的独立性
+
+   随机变量的独立性，就是关于随机变量的事件的独立性。
+    定义1.5 设X, Y 是两个随机变量，如果对任意a &lt; b, c &lt; d，事
+    件{a &lt; X &lt; b} 与事件{c &lt; Y &lt; d} 相互独立，则称X 与Y 是相
+   互独立的，简称独立。
+    定理1.2 设X, Y 分别有分布密度pX(x), pY(y), 则X 与Y 相互独
+   立的充分必要条件是：二元函数
+
+                                pX(x)pY(y)                         (1.8)
+
+    是随机向量(X, Y) 的联合密度。</pre>
+<div class="slide-sep" id="slide-33"><span class="no">SLIDE 033</span><span class="line"></span></div><pre class="slide-pre">证明“充分性”。设pX(x)pY(y) 是(X, Y) 的联合密度，则
+
+                      P(a &lt; X &lt; b, c &lt; Y &lt; d)
+                    ZZ
+              =     pX(x)pY(y)dxdy
+
+                         a&lt;x&lt;b
+                        c&lt;y&lt;d
+                      Z b        Z d
+              =    pX(x)dx ·    pY(y)dy
+                               a               c
+                   =P(a &lt; X &lt; b) · P(c &lt; Y &lt; d)
+
+   按独立性定义X 与Y 相互独立。</pre>
+<div class="slide-sep" id="slide-34"><span class="no">SLIDE 034</span><span class="line"></span></div><pre class="slide-pre">“必要性”设X 与Y 相互独立，令
+    D = {(x, y) : a &lt; x &lt; b, c &lt; y &lt; d}，则
+
+                  P((X, Y) ∈D) = P(a &lt; X &lt; b, c &lt; Y &lt; d)
+              =P(a &lt; X &lt; b) · P(c &lt; Y &lt; d) (独立性)
+                Z b        Z d
+           =    pX(x)dx ·    pY(y)dy
+               ZZa               c
+           =    [pX(x)pY(y)]dxdy
+
+                D
+
+    由联合密度定义知pX(x)pY(y) 是(X, Y) 的联合密度。</pre>
+<div class="slide-sep" id="slide-35"><span class="no">SLIDE 035</span><span class="line"></span></div><pre class="slide-pre">离散型随机变量的独立性
+
+    定理1.3 设X 可能取的值是x1, x2, . . . (有限个或可列个), Y 可能
+    取的值是y1, y2, . . . (有限个或可列个), 则X 与Y 相互独立的充分
+   必要条件是：对一切i, j 成立
+
+              P(X = xi, Y = yj) = P(X = xi) · P(Y = yj)        (1.9)</pre>
+<div class="slide-sep" id="slide-36"><span class="no">SLIDE 036</span><span class="line"></span></div><pre class="slide-pre">证明：“充分性”：任给定a &lt; b, c &lt; d, 令
+
+           A = {xi : a &lt; xi &lt; b},  B = {yj : c &lt; yj &lt; d}
+
+     则在(1.9) 条件下
+
+                P(a &lt; X &lt; b, c &lt; Y &lt; d) = P(X ∈A, Y ∈B)
+      X X
+          =      P(X = xi, Y = yj)
+                    xi∈A yj∈B
+                                
+
+                                             = X P(X = xi) · X P(Y = yj)
+                      xi∈A               yj∈B
+
+             =P(a &lt; X &lt; b) · P(c &lt; Y &lt; d)</pre>
+<div class="slide-sep" id="slide-37"><span class="no">SLIDE 037</span><span class="line"></span></div><pre class="slide-pre">“必要性”：对正整数n 有
+
+            P(X = xi, Y = yj)
+                                      !
+        \                 1                 1         =P    X ∈(xi −1  xi +  Y ∈(yj −1  yj +                                 n,     n),          n,    n)
+                      n
+                                      1                 1         = lim   X ∈(xi −1  xi +  Y ∈(yj −1  yj +           n→∞P           n,     n),          n,    n)
+                                       1                     1         = lim  P(X ∈(xi −1  xi +       · P(Y ∈(yj −1  yj +            n→∞              n,     n))             n,     n))
+                                       1         = lim   X ∈   xi −1  xi +          ·           n→∞P            n,    n
+                                       1                 lim   Y ∈   yj −1  yj +           n→∞P            n,    n
+                           !
+        \                  1         =P    X ∈   xi −1  xi +            ·                                  n,    n
+                      n              !
+        \                  1           P    Y ∈   yj −1  yj +                                  n,    n
+                      n
+          =P(X = xi) · P(Y = yj)</pre>
+<div class="slide-sep" id="slide-38"><span class="no">SLIDE 038</span><span class="line"></span></div><pre class="slide-pre">联合密度与边缘密度的关系
+
+   联合密度决定边缘密度；
+
+   边缘密度一般不能决定联合密度；
+
+   分量独立时边缘密度乘积就是联合密度。</pre>
+<div class="slide-sep" id="slide-39"><span class="no">SLIDE 039</span><span class="line"></span></div><pre class="slide-pre">例1.8
+
+    例1.8 设X1 ∼N(µ1, σ21), X2 ∼N(µ2, σ22), 且X1 与X2 相互独立，
+     求(X1, X2) 的联合密度。
+    解X1, X2 的密度分别为
+
+                                1             (x1 −µ1)2               X1 ∼p1(x1) = √     exp −1
+                              2πσ1       2    σ21
+                                1             (x2 −µ2)2               X2 ∼p2(x2) = √     exp −1
+                              2πσ2       2    σ22
+
+    独立条件下(X1, X2) 的联合密度为
+                  (   &quot;                                                          2          2#)
+                      1                 x1 −µ1        x2 −µ2           p(x1, x2) =       exp −1        +
+                  2πσ1σ2       2      σ1            σ2</pre>
+<div class="slide-sep" id="slide-40"><span class="no">SLIDE 040</span><span class="line"></span></div><pre class="slide-pre">二维正态分布
+
+   二维正态分布是最常见最重要的多维分布。
+    定义1.6 称ξ = (X, Y) 服从二维正态分布，如果其密度联合密度
+   为
+
+             p(x, y)
+
+                 1                 1
+      =   p      exp −           2πσ1σ2  1 −ρ2        2(1 −ρ2)·
+          &quot;                            2                         2#)
+               x −µ1   −2ρ(x −µ1)(y −µ2) +  y −µ2          (1.10)
+                 σ1             σ1σ2             σ2
+
+    其中µ1, µ2, σ1 &gt; 0, σ2 &gt; 0, −1 &lt; ρ &lt; 1 是5 个参数。
+       p(x, y) 称为二维正态密度。</pre>
+<div class="slide-sep" id="slide-41"><span class="no">SLIDE 041</span><span class="line"></span></div><pre class="slide-pre">二维正态分布
+
+   二维正态分布是n 维正态分布的特殊情形
+
+                           1            f(x|µ, Σ) = √             exp −1  −µ)TΣ−1(x −µ)                         ( 2π)np |det(Σ)|       2(x
+
+   二维情况下，
+                               σ21     ρσ1σ2                 Σ =
+                                ρσ1σ2  σ22
+    易得此时det(Σ) = (1 −ρ2)σ21σ22,
+
+                            1     σ22      −ρσ1σ2                 Σ−1 =
+                          det(Σ)   −ρσ1σ2  σ21
+
+   其中二次型
+
+                        a  b      x
+                       (x, y)          = ax2 + 2bxy + cy2
+                          b  c     y</pre>
+<div class="slide-sep" id="slide-42"><span class="no">SLIDE 042</span><span class="line"></span></div><pre class="slide-pre">二维正态分布的边缘密度
+
+                          Z ∞
+                      pX(x) =      p(x, y)dy
+                      −∞    (               2)
+                            1                 1      x −µ1
+             =   p      exp −                                     ·
+                     2πσ1σ2  1 −ρ2        2(1 −ρ2)    σ1
+                                   &quot;                                                   #)                    Z ∞   (                                    1                                             y −µ2  2      −µ1)(y −µ2)                         exp −                 −2ρ(x                dy
+                 −∞        2(1 −ρ2)     σ2              σ1σ2
+                       (               2)
+                           1                1      x −µ1
+             =  p      exp −                                     ·
+                     2πσ1  1 −ρ2        2(1 −ρ2)    σ1
+                    Z ∞
+                                    1          −µ1              y −µ2                         exp −              t2 −2ρx       t   dt  令t =
+                 −∞        2(1 −ρ2)          σ1                  σ2
+                       (               2)
+                           1                1      x −µ1
+             =  p      exp −                                     ·
+                     2πσ1  1 −ρ2        2(1 −ρ2)    σ1
+                                   &quot;                                                         2#)                    Z ∞   (                                    1                                     −µ1  2       x −µ1                         exp −                 t −ρx      −ρ2                dt
+                 −∞        2(1 −ρ2)          σ1             σ1
+                   (         &quot;                                                                     2           2#)
+                        1             1       x −µ1          x −µ1             = √     exp −                −ρ2                        ·
+                      2πσ1        2(1 −ρ2)     σ1             σ1
+                              Z ∞   (                   2)
+                           1                    1        −µ1             √ p          exp −               t −ρx           dt
+                      2π  1 −ρ2 −∞        2(1 −ρ2)        σ1
+                   (          2)
+                        1              x −µ1             = √     exp −1           ∼N(µ1, σ21)
+                      2πσ1       2    σ1</pre>
+<div class="slide-sep" id="slide-43"><span class="no">SLIDE 043</span><span class="line"></span></div><pre class="slide-pre">类似有Y ∼N(µ2, σ22)。
+   二维正态分布的两个分量都服从一元（一维）正态分布。
+   二维正态密度的5 个参数中的µ1, σ21, µ2, σ22 分别是其边缘分布的均
+   值和方差参数。
+                          R ∞ R ∞
+   上面的推导还说明了             y)dxdy = 1 (只要先对y 积分得                   −∞ −∞p(x,
+     到pX(x) 对x 的积分)</pre>
+<div class="slide-sep" id="slide-44"><span class="no">SLIDE 044</span><span class="line"></span></div><pre class="slide-pre">二维正态分布分量独立的充要条件
+
+   性质若(X, Y) 服从二维正态分布（参数为µ1, µ2, σ1, σ2, ρ），则X
+   与Y 相互独立⇐⇒ρ = 0。
+                  p
+   “充分性”：设ρ = 0, 则p(x, y) 中   1 −ρ2 = 1, exp 的方括号内第
+    二项消失，而pX(x) 和pY(y) 分别是N(µ1, σ21) 和N(µ2, σ22) 密度，
+   显然有
+
+                                p(x, y) = pX(x)pY(y)</pre>
+<div class="slide-sep" id="slide-45"><span class="no">SLIDE 045</span><span class="line"></span></div><pre class="slide-pre">“必要性”：若X, Y 独立则p(x, y) = pX(x)pY(y),
+
+             pX(x)pY(y)
+              (   &quot;                                                 2         2#)
+                1               x −µ1       y −µ2       =       exp −1        +                     (1.11)
+             2πσ1σ2       2     σ1           σ2
+
+     于是(1.10) 与(1.11) 都是(X, Y) 的联合密度。由于这两个密度函
+   数都是连续的，它们应当处处相等，特别地应有
+
+                               p(µ1, µ2) =pX(µ1)pY(µ2)
+
+   即
+
+                            1           1
+              p    =
+                     2πσ1σ2  1 −ρ2   2πσ1σ2
+
+   所以ρ = 0。</pre>
+<div class="slide-sep" id="slide-46"><span class="no">SLIDE 046</span><span class="line"></span></div><pre class="slide-pre">二维随机变量的分布函数
+
+    定义1.7 设(X, Y) 是二维随机变量，称函数
+
+                      F(x, y) = P(X ≤x, Y ≤y), ∀x, y ∈R
+
+   为它的分布函数或联合分布函数。
+   若ξ = (X, Y) 的分布函数有二阶连续偏导数，则∂2F(x,y) 就是ξ 的                                                              ∂x∂y
+   分布密度。</pre>
+<div class="slide-sep" id="slide-47"><span class="no">SLIDE 047</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 随机向量的联合分布与边缘分布
+
+   2 两个随机变量函数的分布
+   和的分布
+   两个例子
+   二维变换后的密度
+
+   3 随机向量的数字特征
+
+   4 关于n 维随机向量
+
+   5 条件分布与条件期望
+
+   6 大数定律和中心极限定理</pre>
+<div class="slide-sep" id="slide-48"><span class="no">SLIDE 048</span><span class="line"></span></div><pre class="slide-pre">两个随机变量的函数的分布
+
+   一个随机变量X 的函数Y = f(X) 的分布可以用分布函数法。
+    设(X, Y) 是随机向量，联合密度为p(x, y), 求Z = f(X, Y) 的密度。</pre>
+<div class="slide-sep" id="slide-49"><span class="no">SLIDE 049</span><span class="line"></span></div><pre class="slide-pre">和的分布
+
+     Z = X + Y。
+   用分布函数法。
+
+                      FZ(z) =P(Z ≤z) = P(X + Y ≤z)
+                        =P((X, Y) ∈D)
+
+   其中D 是平面区域
+
+                 D = {(x, y) : x + y ≤z}</pre>
+<div class="slide-sep" id="slide-50"><span class="no">SLIDE 050</span><span class="line"></span></div><pre class="slide-pre">解法一
+
+   积分：
+                           ZZ
+                 FZ(z) = P(Z ≤z) =     p(x, y)dxdy
+
+                           ZZD
+                    =       p(v, u −v)dudv
+                                        u≤z
+                 （化为累次积分）
+                              Z z    Z ∞
+                    =    du      p(v, u −v)dv
+                         −∞   −∞
+                                       R b(x)
+   这里用到了参变量求导：若f(x) =      g(x, t)dt, 则                                                       a(x)
+                Z b(x)             df(x)         ∂g(x, t)
+          =              dt + g(x, b(x))b′(x) −g(x, a(x))a′(x)
+            dx       a(x)   ∂x</pre>
+<div class="slide-sep" id="slide-51"><span class="no">SLIDE 051</span><span class="line"></span></div><pre class="slide-pre">解法二(I)
+
+   积分：
+                          ZZ
+               FZ(z) = P(Z ≤z) =     p(x, y)dxdy
+
+                           D
+                （作变换u = x + y, v = x）
+                          ZZ
+                   =       p(v, u −v)dudv
+                                      u≤z
+                （化为累次积分）
+                            Z z    Z ∞
+                   =    du      p(v, u −v)dv
+                        −∞   −∞
+
+   这里实际上是用到了坐标变换的思想，后面我们可以将这一做法一
+   般化。</pre>
+<div class="slide-sep" id="slide-52"><span class="no">SLIDE 052</span><span class="line"></span></div><pre class="slide-pre">解法二(II)
+
+   即
+
+                     FZ(z) =P(Z ≤z)
+                        Z z  Z ∞
+                =            p(x, u −x)dx du
+                    −∞  −∞
+
+   这说明
+                            Z ∞
+                           pZ(z) =      p(x, z −x)dx                 (2.2)
+                        −∞
+
+   是Z 的密度。
+    注若F(x) 是随机变量X 的分布函数，非负可积函数p(x) 满足
+                       Z x
+                    F(x) =     p(u)du,  ∀x ∈(−∞, ∞)
+                   −∞
+
+   则X 为连续型分布，p(x) 是它的分布密度。</pre>
+<div class="slide-sep" id="slide-53"><span class="no">SLIDE 053</span><span class="line"></span></div><pre class="slide-pre">例2.1
+
+    例2.1 设X 与Y 相互独立，服从相同的分布N(µ, σ2)，求X + Y
+   的分布密度。
+    解(X, Y) 的联合密度为
+
+                        1                 p(x, y) =      exp −1   (x −µ)2 + (y −µ)2
+                     2πσ2       2σ2</pre>
+<div class="slide-sep" id="slide-54"><span class="no">SLIDE 054</span><span class="line"></span></div><pre class="slide-pre">例子2.1 计算
+
+    由卷积公式(2.2)
+                    Z ∞
+                 pZ(z) =      p(x, z −x)dx
+              Z ∞   −∞                      1         =          exp −1   (x −µ)2 + (z −x −µ)2   dx
+            −∞ 2πσ2       2σ2
+                   Z ∞                 1         =         exp −1   t2 + (z −t −2µ)2   dt
+               2πσ2 −∞       2σ2
+                    ( 令t = x −µ)
+                   Z ∞                 1         =         exp −1   2t2 −2(z −2µ)t + (z −2µ)2   dt
+               2πσ2 −∞       2σ2
+                    1               (x −2µ)2         = √  √   exp −1            dt
+                 2π(  2σ)       2   2σ2
+                   (              Z ∞                         2)                       1              −2µ            √     exp −1     t −x           dt
+            −∞  2π √σ                                    2σ22        2                                 2
+                    1               (x −2µ)2         = √  √   exp −1         ∼N(2µ, 2σ2)
+                 2π(  2σ)       2   2σ2</pre>
+<div class="slide-sep" id="slide-55"><span class="no">SLIDE 055</span><span class="line"></span></div><pre class="slide-pre">例2.1 扩展
+
+    例2.1 扩展设X 与Y 相互独立，服从不同相同的分布N(µ1, σ21)
+     和N(µ2, σ22)，求X + Y 的分布密度。
+    解(X, Y) 的联合密度为
+
+                       1           −µ1     −µ2               p(x, y) =       exp −1  (x      )2 + (x      )2
+                    2πσ1σ2       2     σ1         σ2</pre>
+<div class="slide-sep" id="slide-56"><span class="no">SLIDE 056</span><span class="line"></span></div><pre class="slide-pre">例子2.1 扩展的计算(I)
+
+    由卷积公式(2.2)
+                Z ∞
+            pZ(z) =      p(x, z −x)dx
+              −∞
+                       Z ∞                     1              −µ1)2    −(z −µ2))2          =            exp  −(x     −(x             dx
+                  2πσ1σ2 −∞          2σ21          2σ22
+
+   令上式子中指数部分
+
+           Q(x) = −(x −µ1)2 −(x −(z −µ2))2 = −1   + 2Bx + C)                     2σ21          2σ22           2(Ax2
+
+   得到
+                                1    1    σ21 + σ22                  A =  +  =
+                               σ21   σ22     σ21σ22
+                               µ1    z −µ2
+                   B =  +
+                               σ21     σ22
+                               µ21    (z −µ2)2                   C =  +
+                               σ21      σ22</pre>
+<div class="slide-sep" id="slide-57"><span class="no">SLIDE 057</span><span class="line"></span></div><pre class="slide-pre">例子2.1 扩展的计算(II)
+
+   配方得到                          &quot;                 #
+                                                      2
+                     Q(x) = −1 A  x −B  −B2 + C
+                             2      A    A
+
+   积分
+             Z +∞
+                    exp(Q(x))dx
+           −∞                     &quot;                               Z +∞                 2#                     1  B2         = exp     −C        exp −A  x −B    dx
+                     2  A      −∞        2    A
+        r
+                  2π     B2 −AC
+         =     exp
+             A       2A
+
+   于是密度为                 r
+                              1     2π     B2 −AC
+                       pZ(z) =            exp
+                           2πσ1σ2  A       2A</pre>
+<div class="slide-sep" id="slide-58"><span class="no">SLIDE 058</span><span class="line"></span></div><pre class="slide-pre">例子2.1 扩展的计算(II)
+
+   其中系数                r
+                            1     2π         1
+                        = √ p
+                         2πσ1σ2  A     2π  σ21 + σ22
+   指数内部项
+
+                                                              (z−µ2)2                                                            2   µ21                                          2 −σ21+σ2                             µ1 + z−µ2                             +          B2 −AC      σ21     σ22        σ21σ22   σ21      σ22             =
+           2A                         2(σ21+σ22)
+                                             σ21σ22                   h                                                  i
+                    1                    σ22µ1 + σ21(z −µ2) 2 −(σ21 + σ22)(σ22µ21 + σ21(z −µ2)2)                  σ21σ2                         2       =
+                                      2(σ21 + σ22)
+                      1 −2µ1(z −µ2) + (z −µ2)2 []       = −µ2                           = −(z −µ1 −µ2)2
+                         2(σ21 + σ22)                2(σ21 + σ22)
+
+   于是
+                               1             −(µ1 + µ2))2                    pZ(z) = √ p       exp  −(z
+                         2π  σ21 + σ22          2(σ21 + σ2)2
+                  ∼N(µ1 + µ2, σ21 + σ22)</pre>
+<div class="slide-sep" id="slide-59"><span class="no">SLIDE 059</span><span class="line"></span></div><pre class="slide-pre">一般方法
+
+    设(X, Y) 联合密度为p(x, y), Z = f(X, Y)，
+       (1) 求Z 的分布函数
+
+                               P(f(X, Y) ≤z)
+
+       (2) 对p(x, y) 积分
+                              ZZ
+                      P(f(X, Y) ≤z) =       p(x, y)dxdy
+
+                                                   f(x,y)≤z
+
+   并进行积分变换，最终化为
+                              Z z
+                            FZ(z) =     pZ(u)du
+                         −∞
+
+    的形式，或FZ(z) 可导的形式。</pre>
+<div class="slide-sep" id="slide-60"><span class="no">SLIDE 060</span><span class="line"></span></div><pre class="slide-pre">例2.2
+
+                            √
+    例2.2 设X, Y 独立同N(0, 1) 分布。求Z =  X2 + Y2 的密度。
+   解
+          p
+             FZ(z) =P(  X2 + Y2 ≤z)
+                 ZZ
+                           1           =          exp −1  + y2)  dxdy   (z &gt; 0)                         2π        2(x2           √
+                       x2+y2≤z
+
+   作极坐标变换：
+             (
+                        x = r cos θ
+                                         (r ≥0, 0 ≤θ ≤2π)
+                       y = r sin θ</pre>
+<div class="slide-sep" id="slide-61"><span class="no">SLIDE 061</span><span class="line"></span></div><pre class="slide-pre">有
+                          Z 2π   Z z                                       1
+                                                                 2 r2rdr                                  dθ                         Fz(z) =
+                                       0                                               0 2πe−1
+                          Z z
+                 =    re−12 r2dr   (z &gt; 0)
+                                       0
+
+   对z ≤0, FZ(z) = 0。
+   于是
+                    (
+                                       ze−z22   z &gt; 0
+                            pZ(z) =
+                                  0       z ≤0
+
+     称为瑞利(Rayleigh) 分布。</pre>
+<div class="slide-sep" id="slide-62"><span class="no">SLIDE 062</span><span class="line"></span></div><pre class="slide-pre">例2.3
+
+    例2.3 设X, Y 独立同分布，共同的密度函数为p(·)，分布函数为
+     F(·)。求Z = max(X, Y) 的密度函数。
+   解
+
+                    FZ(z) =P(Z ≤z) = P(max(X, Y) ≤z)
+                   =P(X ≤z, Y ≤z)
+                   =P(X ≤z) · P(Y ≤z) (独立性)
+                       =F(z) · F(z) = F2(z)
+
+   于是Z 的密度为
+
+                   pZ(z) =[F2(z)]′ = 2F(z) · F′(z) = 2F(z)p(z)</pre>
+<div class="slide-sep" id="slide-63"><span class="no">SLIDE 063</span><span class="line"></span></div><pre class="slide-pre">例2.3 扩展
+
+    例2.3 扩展设X, Y 独立同分布，共同的密度函数为p(·)，分布函
+    数为F(·)。求Z = min(X, Y) 的密度函数。
+   解
+
+                 FZ(z) =1 −P(Z &gt; z) = 1 −P(min(X, Y) &gt; z)
+                =1 −P(X &gt; z, Y &gt; z)
+                =1 −P(X &gt; z) · P(Y &gt; z) (独立性)
+                =1 −(1 −F(z))2
+
+   于是Z 的密度为
+
+                  pZ(z) = 2(1 −F(z)) · F′(z) = 2(1 −F(z))p(z)</pre>
+<div class="slide-sep" id="slide-64"><span class="no">SLIDE 064</span><span class="line"></span></div><pre class="slide-pre">二维变换后的密度
+
+    已知(X, Y) 的联合密度，作变换
+
+                    U =f(X, Y)
+                    V =g(X, Y)
+
+    则(U, V) 联合密度？</pre>
+<div class="slide-sep" id="slide-65"><span class="no">SLIDE 065</span><span class="line"></span></div><pre class="slide-pre">密度变换公式
+
+    定理2.1 设(X, Y) 有联合密度p(x, y), 且区域A(可以是全平面) 满足
+       P((X, Y) ∈A) = 1。
+     又函数f(x, y), g(x, y) 满足：
+        (1) 对任意实数u, v，方程组
+                    (
+                                                f(x, y) = u
+                                                                                   (2.4)
+                                           g(x, y) = v
+
+   在A 中至多有一个解x = x(u, v), y = y(u, v);
+        (2) f, g 在A 中有连续偏导数；
+        (3) 雅可比行列式∂(f,g)∂(x,y) 在A 中处处不等于0。
+   设U = f(X, Y), V = g(X, Y)，
+
+              G = {(u, v) : 方程组(2.4) 在A 中有解}
+
+   则
+                (
+                                p(x(u, v), y(u, v))  ∂(u,v)∂(x,y)   当(u, v) ∈G                      q(u, v) =
+                            0                   当(u, v) /∈G
+
+     是(U, V) 的联合密度。</pre>
+<div class="slide-sep" id="slide-66"><span class="no">SLIDE 066</span><span class="line"></span></div><pre class="slide-pre">证给定a &lt; b, c &lt; d, 设D = {(u, v) : a &lt; u &lt; b, c &lt; v &lt; d},
+    D∗= {(x, y) : (f(x, y), g(x, y)) ∈D}, 则(f(x, y), g(x, y)) 是D∗∩A 到D ∩G
+    上的一一映射，其逆映射为(x(u, v), y(u, v))。由重积分的变数替换公式知
+             ZZ           ZZ
+                                                           ∂(x, y)
+                        p(x, y)dxdy =     p(x(u, v), y(u, v))        dudv
+                                                         ∂(u, v)
+               D∗∩A          D∩G
+
+   于是
+
+              P((U, V) ∈D) = P((f(X, Y), g(X, Y)) ∈D)
+                                        ZZ
+           =P((X, Y) ∈D∗) = P((X, Y) ∈D∗∩A) =         p(x, y)dxdy
+            ZZ                         ZZ  D∗∩A
+                                       ∂(x, y)
+        =     p(x(u, v), y(u, v))        dudv =     q(u, v)dudv
+                                     ∂(u, v)
+            D∩G                          D
+
+     即q(u, v) 是(U, V) 的联合密度。</pre>
+<div class="slide-sep" id="slide-67"><span class="no">SLIDE 067</span><span class="line"></span></div><pre class="slide-pre">二重积分变换公式
+
+    定理：设函数f(x, y) 在有界区域D 上连续，作变换
+
+                            x = x(u, v), y = y(u, v)
+
+   满足：
+         (1). 把uv 平面上的区域D′ 一一对应地变到xy 屏幕上的区域D;
+         (2). 变换函数x(u, v), y(u, v) 在D′ 上连续，且有连续的一阶偏导数；
+         (3). Jacobi 行列式在D′ 上处处不为零，即
+
+                                  ∂(x, y)      ∂x   ∂x
+                        J(u, v) =     =   ∂u∂y   ∂v∂y = 0, (u, v) ∈D′                                ∂(u, v)     ∂u   ∂v
+
+   则有换元公式
+            ZZ           ZZ Z
+                         f(x, y)dxdy =          f[x(u, v), y(u, v)]|J|dudv
+              D                     D′</pre>
+<div class="slide-sep" id="slide-68"><span class="no">SLIDE 068</span><span class="line"></span></div><pre class="slide-pre">定理的直观理解(I)
+
+   用微元法，考虑uv 平面上一点处的小面积单元
+        [u, u + du] × [v, v + dv]. 记录uv 平面上互相垂直坐标方向⃗i,⃗j. 坐标
+   变换线性化为uv 平面上的矢量方向，
+
+                              ∂x      ∂x
+                           dx = ∂udu⃗i + ∂vdv⃗j
+                             ∂y      ∂y
+                          dy = ∂udu⃗i + ∂vdv⃗j
+
+   于是新的矢量方向围成的平行四边形的面积微元是上面两个矢量的
+   叉乘
+                                                                                 i⃗                  j⃗      k
+                               ∂x     ∂x            ∂(x, y)
+                 dxdy =  ∂udu  ∂vdv  0 =        dudv                              ∂y     ∂y           ∂(uv)
+                         ∂udu  ∂vdv  0</pre>
+<div class="slide-sep" id="slide-69"><span class="no">SLIDE 069</span><span class="line"></span></div><pre class="slide-pre">定理的直观理解(II)
+
+    用微元法，uv 平面上的四个点M′M′1M′1M′2 在坐标变换下变成
+     MM1M2M3, uv 平面上的面积微元变换为向量⃗MM1 和MM3 张成
+   的平行四边形，新的面积微元
+
+                                                                                 i⃗                  j⃗      k
+                                                  ∂(x, y)                               ∂x     ∂y
+                 dxdy =  ∂udu  ∂udu  0 =        dudv                               ∂x     ∂y            ∂(u, v)
+                          ∂vdv  ∂vdv  0</pre>
+<div class="slide-sep" id="slide-70"><span class="no">SLIDE 070</span><span class="line"></span></div><pre class="slide-pre">密度变换公式的微元法理解
+
+    在微元[x, x + dx] × [y + dy] 在变换下满足dxdy =  ∂(x,y) dudv，于                                                                          ∂(u,v)
+    是在微元[x, x + dx] × [y + dy] 上的概率，
+
+                                                   ∂(x, y)
+                    p(x, y)dxdy = p(x(u, v), y(u, v))        dudv
+                                                 ∂(u, v)
+                 = q(u, v)dudv
+
+   所以有
+                                                   ∂(x, y)
+                        q(u, v) = p(x(u, v), y(u, v))
+                                                 ∂(u, v)</pre>
+<div class="slide-sep" id="slide-71"><span class="no">SLIDE 071</span><span class="line"></span></div><pre class="slide-pre">再看随机变量函数的分布
+
+   基于坐标变换可以给出求U = f(X, Y) 的分布密度的另一种做法。
+   构造一一变换U = f(x, y), V = g(x, y), 利用上面的坐标变换公式可
+    以求出(U, V) 的联合密度，然后求U 的边缘密度即可。
+    如果(X, Y) 的联合密度为p(x, y), 用坐标变换法求U = X + Y 的
+   分布。构造一一变换U = X + Y, V = X, 反解得X = V,
+    Y = U −V, 变量得Jacobi 为-1, 于是得到(U, V) 的联合密度为
+       p(v, u −v), 将V 积分得到U 的密度为
+                           Z +∞
+                              f(u) =       p(v, u −v)dv
+                       −∞
+
+   与前面的结果一致。</pre>
+<div class="slide-sep" id="slide-72"><span class="no">SLIDE 072</span><span class="line"></span></div><pre class="slide-pre">例2.4
+
+    例2.4 设X, Y 相互独立，都服从[0, 1] 上的均匀分布。
+                  √
+                 U = −2 ln X cos 2πY
+                  √
+                 V = −2 ln X sin 2πY
+
+    求(U, V) 的联合密度。
+   解用定理2.1。
+            √
+                  f(x, y) = −2 ln x cos 2πy
+            √
+                g(x, y) = −2 ln x sin 2πy
+                                                   1 2 3
+           A ={(x, y) : 0 &lt; x &lt; 1, 0 &lt; y &lt; 1但y̸ = 4, 4, 4}</pre>
+<div class="slide-sep" id="slide-73"><span class="no">SLIDE 073</span><span class="line"></span></div><pre class="slide-pre">则
+
+                G ={(u, v) : u̸ = 0, v̸ = 0}
+
+            √
+       (u, v) 是极径为  −2 ln x、极角为2πy 的极坐标对应的直角坐标，
+    所以给定(u, v)̸ = (0, 0) 后(x, y) 唯一确定,
+
+                         x =x(u, v) = e−12 (u2+v2)
+                                    1
+                        y =y(u, v) =    atan2(u, v)
+                                 2π
+
+     其中atan2(u, v) 表示求直角坐标(u, v) 对应的极角的函数，只要
+       (u, v)̸ = (0, 0) 它就是存在唯一取值于[0, 2π) 的, 为了简单起见我们
+   在A 的定义中还去掉了两个直角坐标系坐标轴。</pre>
+<div class="slide-sep" id="slide-74"><span class="no">SLIDE 074</span><span class="line"></span></div><pre class="slide-pre">对y(u, v)
+
+                          1
+                     y(u, v) =   atan2(u, v)
+                        2π              
+                                                  1 arctan                                                  v      u &gt; 0, v &gt; 0                                           u               2π
+                                        1 arctan               =  1 +                                                      v  u &gt; 0, v &lt; 0                                               u                                     2π                             1    1          v                                    arctan                   +                                        u &lt; 0                                               u                                   2                                     2π
+
+   所以
+
+                     ∂(x, y)    −ue−12 (u2+v2)  −ve−12 (u2+v2)
+                =             v           1   u
+                    ∂(u, v)    −12π u2+v2       2π u2+v2
+          = −1     2                   2πe−1 (u2+v2)</pre>
+<div class="slide-sep" id="slide-75"><span class="no">SLIDE 075</span><span class="line"></span></div><pre class="slide-pre">而(X, Y) 的联合密度为
+                 (
+                              1  0 ≤x ≤1, 0 ≤y ≤1
+                         p(x, y) =
+                              0 其它
+
+    由定理2.1 知(U, V) 的联合密度为
+                (
+                                                2 (u2+v2)    u̸ = 0, v̸ = 0                            2πe−11                      q(u, v) =
+                            0           u = 0或v = 0
+
+   随机向量的联合密度在若干条曲线上改变值后仍为该随机向量的联
+   合密度。
+    所以(U, V) 的联合密度也可写成
+
+                                   1
+                           φ(u, v) =                               2πe−12 (u2+v2)
+
+    这是参数为(0, 0, 1, 1, 0) 的二元正态分布密度，所以U, V 相互独
+   立，分别服从标准正态分布。</pre>
+<div class="slide-sep" id="slide-76"><span class="no">SLIDE 076</span><span class="line"></span></div><pre class="slide-pre">例2.5
+
+    设X, Y 相互独立，都服从N(0, 1)，
+
+                 X =R cos Θ
+                 Y =R sin Θ
+                         (R ≥0, 0 ≤Θ &lt; 2π)
+
+    求(R, Θ) 的联合密度与边缘密度。
+   解用定理2.1。取
+
+                A = {(x, y) : x̸ = 0, y̸ = 0}
+
+    并改变密度函数q(·, ·) 在个别点上的值，可以求得(R, Θ) 的联合密
+   度为
+                (
+                                                 2 r2   r &gt; 0, 0 &lt; θ &lt; 2π                             2πre−11                     φ(r, θ) =
+                            0    其它</pre>
+<div class="slide-sep" id="slide-77"><span class="no">SLIDE 077</span><span class="line"></span></div><pre class="slide-pre">取
+
+                                         π   3π
+          G ={(r, θ) : r &gt; 0, 0 &lt; θ &lt; 2π且θ̸ =    , π,   }
+                                               2    2
+
+      (R, Θ) 是(X, Y) 的极坐标, 于是
+
+                         ∂(x, y)     cos θ  −r sin θ
+                  =           = r
+                          ∂(r, θ)     sin θ   r cos θ
+
+    所以(R, Θ) 的联合密度为
+
+                                       ∂(x, y)                                           1
+                                                                       2 r2 · r                         f(x(r, θ), y(r, θ))                          =                                        ∂(r, θ)   2πe−1</pre>
+<div class="slide-sep" id="slide-78"><span class="no">SLIDE 078</span><span class="line"></span></div><pre class="slide-pre">令
+                   (
+                                 re−12 r2   r &gt; 0
+                                 f(r) =
+                                0        r ≤0
+                   (
+                                          1   0 &lt; θ &lt; 2π
+                            g(θ) =   2π
+                                0  其它
+
+     则φ(r, θ) = f(r) · g(θ)，R, Θ 相互独立，分别以f(r) 和g(θ) 为边缘
+   密度（瑞利分布和均匀分布）。</pre>
+<div class="slide-sep" id="slide-79"><span class="no">SLIDE 079</span><span class="line"></span></div><pre class="slide-pre">例2.6
+
+    例2.6 设R 与Θ 相互独立，都服从(0, 1) 上的均匀分布，r1 和r2
+    为常数(0 ≤r1 &lt; r2)，
+             s
+                                  r21           1             X =r2   +  1 −r2 R cos(2πΘ)
+                                  r22          r22
+             s
+                                  r21           1             Y =r2   +  1 −r2 R sin(2πΘ)
+                                  r22          r22
+
+    则(X, Y) 服从环
+
+              D = {(x, y) : r21 ≤x2 + y2 ≤r22}
+
+   上的均匀分布。</pre>
+<div class="slide-sep" id="slide-80"><span class="no">SLIDE 080</span><span class="line"></span></div><pre class="slide-pre">证令
+               s
+                                       r21           1                  x =f(r, θ) = r2   +  1 −r2   r cos(2πθ)
+                                       r22          r22
+               s
+                                       r21           1                 y =g(r, θ) = r2   +  1 −r2   r sin(2πθ)
+                                       r22          r22
+
+   则
+
+                                       x2 + y2 −r21                           r =r(x, y) =
+                                            r22 −r21
+                                  1
+                        θ =θ(x, y) =  = atan2(x, y)
+                                2π
+
+   雅可比行列式
+
+                                  ∂(r, θ)       1
+                       J =     =
+                                 ∂(x, y)   π(r22 −r21)</pre>
+<div class="slide-sep" id="slide-81"><span class="no">SLIDE 081</span><span class="line"></span></div><pre class="slide-pre">(R, Θ) 的取值区域为A = {(r, θ) : 0 &lt; r &lt; 1, 0 &lt; θ &lt; 1}, 对应的
+      (X, Y) 的取值区域为环D。由定理2.1, (X, Y) 的联合密度为
+                (
+                                       1       (x, y) ∈D
+                                      π(r22−r21)
+                           0    其它
+
+    即(X, Y) 服从圆环D 上的均匀分布。</pre>
+<div class="slide-sep" id="slide-82"><span class="no">SLIDE 082</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 随机向量的联合分布与边缘分布
+
+   2 两个随机变量函数的分布
+
+   3 随机向量的数字特征
+   两个随机变量的函数的均值公式
+   均值与方差的性质
+   协方差
+   相关系数
+   线性预测与相关系数
+
+   4 关于n 维随机向量
+
+   5 条件分布与条件期望
+
+   6 大数定律和中心极限定理</pre>
+<div class="slide-sep" id="slide-83"><span class="no">SLIDE 083</span><span class="line"></span></div><pre class="slide-pre">随机向量的数字特征
+
+   对一个随机变量，我们讨论了其线性变换的期望和方差的性质。
+
+   对两个随机变量的函数，其期望如何计算？两个随机变量的线性组
+   合的期望和方差有什么性质？</pre>
+<div class="slide-sep" id="slide-84"><span class="no">SLIDE 084</span><span class="line"></span></div><pre class="slide-pre">两个随机变量的函数的均值公式
+
+    设随机向量(X, Y) 有密度p(x, y), 对两个随机变量的函数Z = f(X, Y)，也
+    有
+                                  Z ∞ Z ∞
+                   E(Z) = E[f(X, Y)] =             f(x, y)p(x, y)dxdy
+                            −∞ −∞
+
+    这一公式和先求出Z = f(X, Y) 的密度，然后用Z 的期望的定义是一致的。
+    具体来说，设有一一变换u = f(x, y), v = g(x, y)，对应的反变换为
+        x = s(u, v), y = t(u, v), 对应的Jacobi 行列式J = ∂(u,v),∂(x,y) 容易求得
+      Z = f(X, Y) 的密度函数为
+                             Z +∞
+                            pZ(z) =       p(s(u, v), t(u, v))|J|dv
+                        −∞
+
+    于是              Z +∞
+                   E(Z) =      zpZ(z)dz
+                        Z −∞+∞   Z +∞
+               =     u        p(s(u, v), t(u, v))|J|dv du
+                        Z −∞+∞ Z +∞−∞
+               =               f(x, y)p(x, y)|J||J|−1dxdy
+                        Z −∞+∞ Z −∞+∞
+               =               f(x, y)p(x, y)dxdy
+                    −∞  −∞
+
+    上式中用到了从(u, v) 到(x, y) 的反变换，而反变换的Jacobi 行列式
+           ∂(u,v)
+           ∂(x,y) = J−1</pre>
+<div class="slide-sep" id="slide-85"><span class="no">SLIDE 085</span><span class="line"></span></div><pre class="slide-pre">例3.1
+
+    例3.1 设X, Y 独立同分布，共同分布是N(0, 1)，求
+                p
+                      E  X2 + Y2
+
+   解法1 用公式(3.1)
+         p
+            E  X2 + Y2
+               Z ∞ Z ∞ p        1          =             x2 + y2 ·      · e−12 (x2+y2)dxdy
+             −∞ −∞          2π
+               Z 2π   Z ∞                               1          =     dθ     r ·      · e−12 r2rdr (作极坐标变换)
+                       0       0    2π
+               Z ∞       √  Z ∞                                2π        1          =     r2e−12 r2dr =           x2 √       2 x2dx                       0               2  −∞    2πe−1
+          √
+                 2π
+          =
+                  2</pre>
+<div class="slide-sep" id="slide-86"><span class="no">SLIDE 086</span><span class="line"></span></div><pre class="slide-pre">√
+   解法2 由§2,  X2 + Y2 服从瑞利分布，其密度为
+                   (
+                                  ze−12 z2   z &gt; 0
+                              p(z) =
+                                 0        z ≤0
+
+   所以
+                p
+                      E  X2 + Y2
+                           Z ∞
+                  =     zp(z)dz
+                           Z −∞∞
+                  =     z2e−12 z2dz
+                  √0
+                              2π
+                  =
+                               2
+
+   解法1 不需要求Z 的分布密度。</pre>
+<div class="slide-sep" id="slide-87"><span class="no">SLIDE 087</span><span class="line"></span></div><pre class="slide-pre">分量的均值与方差
+
+    设(X, Y) 的联合密度为p(x, y)，分量的边缘密度为pX(x) 和pY(y)，
+   则
+                          Z ∞
+                    E(X) =     xpX(x)dx
+                          Z −∞∞
+                    E(Y) =     ypY(y)dy
+                          Z −∞∞
+                   D(X) =      [x −E(X)]2pX(x)dx
+                          Z −∞∞
+                   D(Y) =      [y −E(Y)]2pY(y)dy
+                     −∞</pre>
+<div class="slide-sep" id="slide-88"><span class="no">SLIDE 088</span><span class="line"></span></div><pre class="slide-pre">由随机向量函数的期望公式(3.1) 又有
+                       Z ∞ Z ∞
+                 E(X) =           xp(x, y)dxdy
+                       Z −∞∞ Z −∞∞
+                 E(Y) =          yp(x, y)dxdy
+                       Z −∞∞ Z −∞∞
+                D(X) =            [x −E(X)]2p(x, y)dxdy
+                       Z −∞∞ Z −∞∞
+                D(Y) =           [y −E(Y)]2p(x, y)dxdy
+                   −∞ −∞</pre>
+<div class="slide-sep" id="slide-89"><span class="no">SLIDE 089</span><span class="line"></span></div><pre class="slide-pre">随机变量和的期望和方差
+
+   对随机变量X, Y 有
+
+              E(X + Y) =E(X) + E(Y)                          (3.3)
+              D(X + Y) =D(X) + D(Y)
+                  + 2E{[X −E(X)][Y −E(Y)]}         (3.4)
+
+    当X, Y 独立时有
+
+                           E(X · Y) =E(X) · E(Y)          (3.5)
+                         D(X + Y) =D(X) + D(Y)         (3.6)
+                E{[X −E(X)][Y −E(Y)]} =0</pre>
+<div class="slide-sep" id="slide-90"><span class="no">SLIDE 090</span><span class="line"></span></div><pre class="slide-pre">证对(3.3), 由(3.1) 式(这需要(X, Y) 为连续型，但结论对一般
+   随机变量成立)
+                          Z ∞ Z ∞
+               E(X + Y) =          (x + y)p(x, y)dxdy
+                          Z −∞∞ Z −∞∞
+                 =           xp(x, y)dxdy
+                      −∞Z ∞−∞Z ∞
+                   +           yp(x, y)dxdy
+                       −∞ −∞
+                       =E(X) + E(Y)</pre>
+<div class="slide-sep" id="slide-91"><span class="no">SLIDE 091</span><span class="line"></span></div><pre class="slide-pre">对(3.4),
+
+        D(X + Y) = E[(X + Y) −E(X + Y)]2
+       =E{[X −E(X)] + [Y −E(Y)]}2
+       =E{[X −E(X)]2 + [Y −E(Y)]2 + 2[X −E(X)][Y −E(Y)]}
+       =E[X −E(X)]2 + E[Y −E(Y)]2 + 2E{[X −E(X)][Y −E(Y)]}
+           (用(3.3) 式)
+
+       =D(X) + D(Y) + 2E{[X −E(X)][Y −E(Y)]}</pre>
+<div class="slide-sep" id="slide-92"><span class="no">SLIDE 092</span><span class="line"></span></div><pre class="slide-pre">对(3.5), 因X, Y 相互独立，有
+
+                               p(x, y) = pX(x) · pY(y)
+
+     由(3.1) 知
+                            Z ∞ Z ∞
+                 E(X · Y) =           xyp(x, y)dxdy
+                   Z ∞ Z ∞  −∞ −∞
+             =         xypX(x)pY(y)dxdy
+                −∞ −∞
+                    Z ∞           Z ∞
+             =      xpX(x)dx   ·      ypY(y)dy
+                 −∞         −∞
+                =E(X) · E(Y)</pre>
+<div class="slide-sep" id="slide-93"><span class="no">SLIDE 093</span><span class="line"></span></div><pre class="slide-pre">对(3.6), 当X, Y 相互独立时用(3.5)
+
+             E{[X −E(X)][Y −E(Y)]}
+         =E {XY −XE(Y) −YE(X) + E(X) · E(Y)}
+          =E(XY) −E(X) · E(Y) −E(Y) · E(X) + E(X) · E(Y)
+               (用(3.3) 及期望的线性性质)
+
+          =E(XY) −E(X) · E(Y)
+          =0  (用(3.5) 式)
+
+    从而由(3.4) 即得(3.6) 式。</pre>
+<div class="slide-sep" id="slide-94"><span class="no">SLIDE 094</span><span class="line"></span></div><pre class="slide-pre">协方差
+
+    定义3.1 称向量(E(X), E(Y)) 为随机向量(X, Y) 的均值，称数值
+     E{[X −E(X)][Y −E(Y)]} 为X, Y 的协方差, 记为Cov(X, Y) 或
+    σXY。
+    由公式(3.1)
+
+                 Cov(X, Y) = σXY
+                 Z ∞ Z ∞
+           =            [x −E(X)][y −E(Y)]p(x, y)dxdy
+              −∞ −∞
+
+      D(X), D(Y) 也可以记成σXX, σYY。
+    当X, Y 相互独立时Cov(X, Y) = 0。
+     若Cov(X, Y) = 0，则称X, Y 不相关。
+   独立必不相关；不相关不一定独立。</pre>
+<div class="slide-sep" id="slide-95"><span class="no">SLIDE 095</span><span class="line"></span></div><pre class="slide-pre">例3.2
+
+    例3.2 设(X, Y) 的联合密度为
+                    (
+                                           1   x2 + y2 ≤1
+                             p(x, y) =  π
+                                 0 其它
+
+   (单位圆内的二维均匀分布), 求σXX, σYY, σXY。
+    解先求E(X), E(Y)。
+                   Z ∞ Z ∞            ZZ                                                   1
+             E(X) =                                   xp(x, y)dxdy =       x · πdxdy                −∞ −∞
+                                               x2+y2≤1
+                  √
+                     Z 1   Z   1−y2                     1
+            =      dy         xdx = 0
+                  π  −1   −√ 1−y2
+
+   这是因为内层积分被积函数x 是奇函数，在关于0 对称的区间    p   p
+      [−  1 −y2,  1 −y2] 积分等于0。</pre>
+<div class="slide-sep" id="slide-96"><span class="no">SLIDE 096</span><span class="line"></span></div><pre class="slide-pre">类似地，E(Y) = 0。
+    对σXX:
+                  Z ∞ Z ∞
+            σXX =            [x −E(X)]2p(x, y)dxdy
+               −∞ZZ −∞
+                    1
+            =        x2dxdy
+                 π
+                       x2+y2≤1
+                   Z 2π   Z 1                    1
+            =      dθ    r2 cos2 θ · rdr (作极坐标变换)
+                 π  0       0
+                     Z 2π           Z 1                    1
+            =         cos2 θdθ    ·      r3dr
+                 π    0                   0
+                    1     1   1
+            =    · π ·  =
+                 π     4   4
+
+    同理σYY = 4。1</pre>
+<div class="slide-sep" id="slide-97"><span class="no">SLIDE 097</span><span class="line"></span></div><pre class="slide-pre">对σXY:
+                   Z ∞ Z ∞
+             σXY =            [x −E(X)][y −E(Y)]p(x, y)dxdy
+                −∞ZZ −∞
+                     1
+            =        xydxdy
+                  π
+                        x2+y2≤1
+                   √
+                    Z 1    Z   1−y2                     1
+            =      ydy         xdx
+                  π  −1   −√ 1−y2
+
+               =0
+
+                     p   p
+   其中内层积分是在关于0 对称的区间[−  1 −y2,  1 −y2] 上的奇
+   函数x 的积分。</pre>
+<div class="slide-sep" id="slide-98"><span class="no">SLIDE 098</span><span class="line"></span></div><pre class="slide-pre">这个联合分布的协方差σXY = 0(X 和Y 不相关), 但是X 和Y 不
+   独立。
+                  √
+    实际上边缘密度pX(x) = π2  1 −x2, −1 ≤x ≤1.
+
+                                p(x, y)̸ = pX(x)pY(y)
+
+   另一种直观的理解是X 和Y 单独都可以取[−1, 1] 内的任意值，但                    √    √
+   是给定X = x 后，Y 只能在[−  1 −x2,  1 −x2] 内取值。
+   这是“不相关不一定独立”的典型例子。</pre>
+<div class="slide-sep" id="slide-99"><span class="no">SLIDE 099</span><span class="line"></span></div><pre class="slide-pre">例3.3
+
+    例3.3 设(X, Y) 服从二维正态分布，密度函数为
+
+                p(x, y)
+
+                    1                 1
+        =   p      exp −             2πσ1σ2  1 −ρ2        2(1 −ρ2)·
+            &quot;                               2                         2#)
+                  x −µ1   −2ρ(x −µ1)(y −µ2) +  y −µ2
+                   σ1             σ1σ2             σ2
+
+    求σXY。
+    前面已说明E(X) = µ1, E(Y) = µ2, D(X) = σ21, D(Y) = σ22。</pre>
+<div class="slide-sep" id="slide-100"><span class="no">SLIDE 100</span><span class="line"></span></div><pre class="slide-pre">解
+                   Z ∞ Z ∞
+             σXY =            [x −E(X)][y −E(Y)]p(x, y)dxdy
+                −∞ −∞
+                                       x −µ1     y −µ2
+            (作变量替换u =            , v =        )
+                                        σ1         σ2
+                               Z ∞ Z ∞                           1
+            =   p              σ1u · σ2v·
+                    2πσ1σ2  1 −ρ2 −∞ −∞
+                               1
+                    exp −          −2ρuv + v2)  σ1σ2dudv                              2(1 −ρ2)(u2
+                            Z ∞    Z ∞
+                        σ1σ2
+            = p           vdv      u·
+                   2π  1 −ρ2 −∞   −∞
+                               1
+                    exp −          (u −ρv)2 −ρ2v2 + v2   du
+                              2(1 −ρ2)
+                       Z ∞       Z ∞
+                 =σ1σ2√        ve−v22 dv    u √ p1      exp  −(u −ρv)2  du
+                     2π −∞      −∞   2π  1 −ρ2        2(1 −ρ2)
+                       Z ∞
+                 =σ1σ2√        ve−v22 dv · ρv    (N(ρv, 1 −ρ2) 的期望)
+                     2π −∞
+                       Z ∞                                  1
+                 =ρσ1σ2      v2 √        2 dv                   −∞    2πe−v2
+                 =ρσ1σ2    (N(0,1) 的方差)</pre>
+<div class="slide-sep" id="slide-101"><span class="no">SLIDE 101</span><span class="line"></span></div><pre class="slide-pre">二元正态分布中参数ρ 的意义:
+
+                         σXY      σXY
+                        ρ =                     = √σXX√σYY                             σ1σ2
+
+       §4.1 证明了，对二元正态分布，分量独立的充分必要条件是ρ = 0。
+   所以二元正态分布分量独立的充分必要条件是σXY = 0, 即对二元
+   正态分布，独立与不相关是等价的。
+
+   对于一般的二元分布，不相关不能推出独立。</pre>
+<div class="slide-sep" id="slide-102"><span class="no">SLIDE 102</span><span class="line"></span></div><pre class="slide-pre">相关系数
+
+    定义3.2 称
+
+                             σXY
+                       √σXX√σYY
+
+    为X, Y 的相关系数（要求分母不等于0），记作ρXY 或ρ。即
+
+                                σXY
+                        ρXY = √σXX√σYY                     (3.9)
+
+   对二元正态分布，参数ρ 是两个分量的相关系数。</pre>
+<div class="slide-sep" id="slide-103"><span class="no">SLIDE 103</span><span class="line"></span></div><pre class="slide-pre">相关系数的性质
+
+   相关系数满足
+
+                                             |ρ| ≤1                         (3.10)
+
+   证对于任意实数λ，有
+
+                  D(Y −λX)
+                  =E[(Y −λX) −E(Y −λX)]2
+                 =E{[Y −E(Y)] −λ[X −E(X)]}2
+                 =E[Y −E(Y)]2 + λ2E[X −E(X)]2
+                  −2λE{[X −E(X)][Y −E(Y)]}
+                =σYY + λ2σXX −2λσXY
+                 =σXXλ2 −2σXYλ + σYY                     (3.11)</pre>
+<div class="slide-sep" id="slide-104"><span class="no">SLIDE 104</span><span class="line"></span></div><pre class="slide-pre">取λ = b △= σXY , 则                  σXX
+
+                             σXX            D(Y −bX) =σYY  b2    −2bσXY + 1
+                             σYY    σYY
+                                  σ2XY        σ2XY                    =σYY       −2     + 1
+                           σXXσYY   σXXσYY
+                    =σYY 1 −ρ2
+
+   因方差总是非负所以
+
+                          1 −ρ2 ≥0,   |ρ| ≤1
+
+    另外由证明可见|ρ| = 1 当且仅当D(Y −bX) = 0，而随机变量方差
+   等于0，则此随机变量等于某个常数a 的概率为1。所以|ρ| = 1 当
+   且仅当存在常数a 使得
+
+             P(Y −bX = a) = 1,  即P(Y = a + bX) = 1</pre>
+<div class="slide-sep" id="slide-105"><span class="no">SLIDE 105</span><span class="line"></span></div><pre class="slide-pre">相关系数的意义
+
+   相关系数ρ = ρXY 刻画了X, Y 间线性关系的近似程度。
+        |ρ| 越接近于1, X 与Y 越近似地有线性关系。
+   但是，ρ 不一定能反映非线性的关系。
+    比如, X ∼N(0, 1)，Y = X2，则Y 与X 有密切的非线性关系，但
+    是ρXY = 0。</pre>
+<div class="slide-sep" id="slide-106"><span class="no">SLIDE 106</span><span class="line"></span></div><pre class="slide-pre">线性预测
+
+   预测问题是统计学的重要研究课题。
+   用随机变量X 的函数去预测随机变量Y，最简单的函数就是X 的
+   线性函数a + bX。
+    设σXX &gt; 0, σYY &gt; 0，如何选取a, b 使得a + bX 与Y 最接近？
+   什么是“最接近”？
+
+   用
+
+              Q = Q(a, b) = E[Y −(a + bX)]2
+
+   作为Y 与a + bX 的“距离”，衡量预测的接近程度，叫做预测的均
+   方误差。
+    求a, b 使Q(a, b) 最小。</pre>
+<div class="slide-sep" id="slide-107"><span class="no">SLIDE 107</span><span class="line"></span></div><pre class="slide-pre">Q(a, b) 关于a, b 是二次多项式，可以用配方的办法或令偏导数等于
+   零的办法来求最小值点。
+   配方法：
+
+                  Q(a, b) =E[Y −(a + bX)]2
+                 =E  [(Y −E(Y)) −b(X −E(X))]
+
+                                                            2
+                 + [E(Y) −bE(X) −a]                    (*)
+
+   记
+
+                   Z =(Y −E(Y)) −b(X −E(X))
+
+   易见
+
+                    E(Z) =0
+
+    并注意E(Y) −bE(X) −a 是非随机的，
+    这样(*) 展开时交叉项为
+
+                   2E Z [E(Y) −bE(X) −a]
+                   =2E(Z) · [E(Y) −bE(X) −a] = 0</pre>
+<div class="slide-sep" id="slide-108"><span class="no">SLIDE 108</span><span class="line"></span></div><pre class="slide-pre">于是(*) 式展开为
+
+               Q(a, b)
+         =E [(Y −E(Y)) −b(X −E(X))]2 + [E(Y) −bE(X) −a]2
+          =E[Y −E(Y)]2 + b2E[X −E(X)]2
+             −2bE[(X −E(X))(Y −E(Y))] + [E(Y) −bE(X) −a]2
+          =σYY + b2σXX −2bσXY + [E(Y) −bE(X) −a]2
+                                     2
+                                                    XY          =σXX  b −σXY  + [E(Y) −bE(X) −a]2 +  σYY −σ2
+                    σXX                            σXX
+
+    最小化Q(a, b)，第一项最小应取
+                                       b =σXY
+                                 σXX
+
+   第二项最小只要
+
+                              a = E(Y) −bE(X)</pre>
+<div class="slide-sep" id="slide-109"><span class="no">SLIDE 109</span><span class="line"></span></div><pre class="slide-pre">Q(a, b) 的最小值点为
+                           rσYY                     b∗=σXY = ρ
+                          σXX     σXX
+                      a∗=E(Y) −b∗E(X)
+
+   最小值为
+                    Q(a∗, b∗) =σYY −σ2XY = σYY(1 −ρ2)
+                              σXX
+
+    只要ρ̸ = 0，预测误差就小于σYY，σYY 是用a + BX ≡E(Y) 来预
+   报Y 的均方误差。
+        |ρ| 越接近于1，预测误差越小。</pre>
+<div class="slide-sep" id="slide-110"><span class="no">SLIDE 110</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 随机向量的联合分布与边缘分布
+
+   2 两个随机变量函数的分布
+
+   3 随机向量的数字特征
+
+   4 关于n 维随机向量
+   联合密度与边缘密度
+   独立性
+      n 个随机变量的函数的分布
+   数字特征
+
+   5 条件分布与条件期望
+
+   6 大数定律和中心极限定理</pre>
+<div class="slide-sep" id="slide-111"><span class="no">SLIDE 111</span><span class="line"></span></div><pre class="slide-pre">n 维随机向量
+
+     n 维随机向量的有关结论都与二维时类似。</pre>
+<div class="slide-sep" id="slide-112"><span class="no">SLIDE 112</span><span class="line"></span></div><pre class="slide-pre">联合密度与边缘密度
+
+    定义4.1 对于n 维随机向量ξ = (X1, X2, . . . , Xn), 如果存在非负
+     函数p(x1, x2, . . . , xn)，使对于任意n 维长方体
+
+        D = (x1, x2, . . . , xn) : a1 &lt; x1 &lt; b1, a2 &lt; x2 &lt; b2, . . . ,
+                 an &lt; xn &lt; bn
+
+   均成立
+                  ZZ    Z
+           P(ξ ∈D) =       · · ·   p(x1, x2, . . . , xn)dx1dx2 . . . dxn      (4.1)
+
+                   D
+
+   则称ξ = (X1, X2, . . . , Xn) 是连续型的，并称p(x1, x2, . . . , xn) 为ξ
+   的分布密度，或称联合分布密度（简称联合密度）。</pre>
+<div class="slide-sep" id="slide-113"><span class="no">SLIDE 113</span><span class="line"></span></div><pre class="slide-pre">对于n 维空间中相当一般的集合D 仍成立
+                  ZZ    Z
+           P(ξ ∈D) =       · · ·   p(x1, x2, . . . , xn)dx1dx2 . . . dxn      (4.2)
+
+                   D
+
+     称(X1, X2, . . . , Xn) 的一部分分量所构成的向量（如(X1, X2)）的
+   分布密度为边缘密度。
+   每个分量Xi 的分布密度pi(xi) 也是(X1, X2, . . . , Xn) 的边缘密度，
+   称为单个密度。</pre>
+<div class="slide-sep" id="slide-114"><span class="no">SLIDE 114</span><span class="line"></span></div><pre class="slide-pre">联合密度决定边缘密度。
+   求某几个分量的边缘密度，只要从联合密度中把其它分量的自变量积分掉，
+   如
+                    Z ∞ Z ∞   Z ∞
+                 p1(x1) =                · · ·      p(x1, x2, . . . , xn)dx2dx3 . . . dxn      (4.3)
+                    Z −∞∞ Z −∞∞   Z −∞∞
+             p12(x1, x2) =                · · ·      p(x1, x2, . . . , xn)dx3dx4 . . . dxn
+                 −∞ −∞   −∞</pre>
+<div class="slide-sep" id="slide-115"><span class="no">SLIDE 115</span><span class="line"></span></div><pre class="slide-pre">n 维正态分布
+
+    定义4.2 称随机向量ξ = (X1, X2, . . . , Xn) 服从n 维正态分布(也
+   称ξ 是n 维正态随机向量), 如果它有分布密度
+
+                     p(x1, x2, . . . , xn)
+                      1          =      n     1 exp −1  −µ)TΣ−1(x −µ)         (4.4)                   (2π) 2 |Σ| 2        2(x
+
+   其中x = (x1, x2, . . . , xn)T, µ = (µ1, µ2, . . . , µn) 是非随机的常数向
+   量，Σ = (σij)n×n 是n 阶正定常数矩阵。
+   记ξ ∼N(µ, Σ)。</pre>
+<div class="slide-sep" id="slide-116"><span class="no">SLIDE 116</span><span class="line"></span></div><pre class="slide-pre">高维正态分布
+
+   高维正态分布生成：给定独立同分布X1, · · · , Xn ∼N(0, 1), 设有n 维
+   可逆矩阵B, 定义Y = BX + µ.
+    反解出X, 得到X = B−1(Y −µ)
+    X 的联合密度
+
+              1                             1       √   n exp −1  1 + · · · + x2n) = √   n exp −1             2π         2(x2               2π       2XTX)
+
+   于是Y 的联合分布
+
+               1        √   n exp −1      −µ))T(B−1(Y −µ))  |det(B−1)|              2π       2(B−1(Y
+                      1        = √ np       exp −1  −µ)TΣ−1(Y −µ)                2π    |det(Σ)|      2(Y
+                 p
+   其中Σ = BBT, 因此|det(B)| =   |det(Σ)|.</pre>
+<div class="slide-sep" id="slide-117"><span class="no">SLIDE 117</span><span class="line"></span></div><pre class="slide-pre">独立性
+
+    定义4.3 设X1, X2, . . . , Xn 是n 个随机变量，如果对任意
+        ai &lt; bi(i = 1, 2, . . . , n), 事件{a1 &lt; X1 &lt; b1}, {a2 &lt; X2 &lt; b2}, . . .,
+      {an &lt; Xn &lt; bn} 相互独立，则称X1, X2, . . . , Xn 是相互独立的。
+    定理4.1 设X1, X2, . . . , Xn 的分布密度分别是p1(x1), p2(x2), . . .,
+       pn(xn), 则X1, X2, . . . , Xn 相互独立的充分必要条件是
+
+                              p1(x1)p2(x2) . . . pn(xn)
+
+     是(X1, X2, . . . , Xn) 的联合分布密度。</pre>
+<div class="slide-sep" id="slide-118"><span class="no">SLIDE 118</span><span class="line"></span></div><pre class="slide-pre">n 个随机变量的函数的分布
+
+   设Y = f(X1, X2, . . . , Xn)，求Y 的分布函数
+
+            FY(y) =P(f(X1, X2, . . . , Xn) ≤y)
+                   Z    Z
+           =       · · ·     p(x1, x2, . . . , xn)dx1dx2 . . . dxn       (4.5)
+
+                             f(x1,x2,...,xn)≤y</pre>
+<div class="slide-sep" id="slide-119"><span class="no">SLIDE 119</span><span class="line"></span></div><pre class="slide-pre">数字特征
+
+   随机向量函数的期望
+
+                         E[f(X1, X2, . . . , Xn)]
+                    Z ∞ Z ∞   Z ∞
+             =                · · ·      f(x1, x2, . . . , xn)
+                 −∞ −∞   −∞
+                                        · p(x1, x2, . . . , xn)dx1dx2 . . . dxn
+
+   (要求右端的积分绝对收敛)
+   离散型随机向量积分变成求和。
+     称(E(X1), E(X2), . . . , E(Xn)) 为随机向量(X1, X2, . . . , Xn) 的期望
+   （均值）。</pre>
+<div class="slide-sep" id="slide-120"><span class="no">SLIDE 120</span><span class="line"></span></div><pre class="slide-pre">期望的性质
+
+           E(X1 + X2 + · · · + Xn) =E(X1) + E(X2) + · · · + E(Xn)
+
+    当X1, X2, . . . , Xn 相互独立时，
+
+                E(X1X2 . . . Xn) =E(X1)E(X2) . . . E(Xn)          (4.8)
+          D(X1 + X2 + · · · + Xn) =D(X1) + D(X2) + · · · + D(Xn)
+
+   这三条都可以由两个随机变量的相应结论递推证明。
+   关于独立性：设X1, X2, . . . , Xm 与Y1, Y2, . . . , Yn 相互独立，则
+       f(X1, X2, . . . , Xm) 与g(Y1, Y2, . . . , Yn) 相互独立。</pre>
+<div class="slide-sep" id="slide-121"><span class="no">SLIDE 121</span><span class="line"></span></div><pre class="slide-pre">协方差阵
+
+   记
+
+                            σij =E[(Xi −E(Xi))(Xj −E(Xj))]
+                                   (i = 1, 2, . . . , n,  j = 1, 2, . . . , n)            (4.9)
+
+     则σii = D(Xi),  i̸ = j 时σij 是Xi 与Xj 的协方差。
+   称矩阵
+                         
+                              σ11  σ12    · · ·  σ1n
+                             σ21  σ22    · · ·  σ2n 
+                                                  ...                      ...                                               ... 
+                             σn1  σn2   · · ·  σnn
+
+     为(X1, X2, . . . , Xn) 的协差阵(或协方差阵，方差阵)，记为Σ。
+    Σ 是实对称矩阵，是非负定阵。</pre>
+<div class="slide-sep" id="slide-122"><span class="no">SLIDE 122</span><span class="line"></span></div><pre class="slide-pre">Σ 非负定的证明
+
+    对任意实数a1, a2, . . . , an
+                     &quot;
+                n                              n              #2    X   X
+         D(    aiXi) =E     ai(Xi −E(Xi))
+                i=1            i=1
+                                           
+         Xn     Xn
+              =E     ai(Xi −E(Xi)) ·    aj(Xj −E(Xj)) 
+                               i=1                  j=1
+        Xn Xn
+              =        aiajE[(Xi −E(Xi))(Xj −E(Xj))]
+                            i=1 j=1
+        Xn Xn
+              =         aiajσij
+                            i=1 j=1
+
+   由方差非负及非负定的定义即知Σ 非负定。</pre>
+<div class="slide-sep" id="slide-123"><span class="no">SLIDE 123</span><span class="line"></span></div><pre class="slide-pre">相关系数与相关阵
+
+   记
+
+                                σij
+                      ρij = √σii√σjj   (i = 1, 2, . . . , n,  j = 1, 2, . . . , n)
+
+     则i̸ = j 时ρij 是Xi 与Xj 的相关系数。而
+
+                                     ρii ≡1   (i = 1, 2, . . . , n)
+
+   称矩阵
+                        
+                            1   ρ12    · · ·  ρ1n
+                             ρ21   1     · · ·  ρ2n 
+                                                 ...                      ...                                              ... 
+                              ρn1  ρn2   · · ·   1
+
+     为(X1, X2, . . . , Xn) 的相关阵(或相关系数阵), 记为R。R 也是实
+   对称非负定阵。</pre>
+<div class="slide-sep" id="slide-124"><span class="no">SLIDE 124</span><span class="line"></span></div><pre class="slide-pre">如果把X1, X2, . . . , Xn 分别标准化得到Y1, Y2, . . . , Yn，则R 是
+       (Y1, Y2, . . . , Yn) 的协方差阵。
+   记
+                           
+                               √σ111     0      · · ·    0
+                         1       
+                0    √σ22    · · ·    0               C =                                                        ...                             ...     ...    0 
+                             0     0      · · ·   √σnn1
+
+   则有
+
+                     R = CΣC</pre>
+<div class="slide-sep" id="slide-125"><span class="no">SLIDE 125</span><span class="line"></span></div><pre class="slide-pre">n 维分布函数
+
+    定义4.4 设ξ = (X1, X2, . . . , Xn) 是n 维随机向量，称n 元函数
+
+              F(x1, x2, . . . , xn) = P(X1 ≤x1, X2 ≤x2, . . . , Xn ≤xn)
+
+   为ξ 的分布函数（也称为X1, X2, . . . , Xn 的联合分布函数)。
+   如果ξ 有联合密度p(x1, x2, . . . , xn) 则
+
+                 F(x1, x2, . . . , xn)
+              Z   Z     Z                         x1    x2        xn
+         =                · · ·     p(u1, u2, . . . , un)du1du2 . . . dun
+            −∞ −∞   −∞</pre>
+<div class="slide-sep" id="slide-126"><span class="no">SLIDE 126</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 随机向量的联合分布与边缘分布
+
+   2 两个随机变量函数的分布
+
+   3 随机向量的数字特征
+
+   4 关于n 维随机向量
+
+   5 条件分布与条件期望
+   条件分布
+   条件期望
+   最佳预测与条件期望
+
+   6 大数定律和中心极限定理</pre>
+<div class="slide-sep" id="slide-127"><span class="no">SLIDE 127</span><span class="line"></span></div><pre class="slide-pre">条件概率与随机变量
+
+   随机变量可以用来表示事件的不同结果，如：
+    ▶成败型试验n 次独立重复成功次数；
+    ▶测量两地之间距离误差大小；
+    ▶电子产品从启用到失效的时间，等等。
+
+   条件概率是在事件A 发生的条件下，事件B 发生的概率。
+
+                                P(AB)
+                          P(B|A) =
+                                  P(A)
+
+   条件概率可以针对两个随机变量的相关事件。</pre>
+<div class="slide-sep" id="slide-128"><span class="no">SLIDE 128</span><span class="line"></span></div><pre class="slide-pre">例：条件概率与随机变量
+
+    例5.1 一射手进行射击，单发击中目标的概率为p(0 &lt; p &lt; 1)，射
+   击进行到击中目标两次为止。
+   设X 表示第一次击中目标需要的次数；Y 表示到击中两次为止所
+   用的射击次数。
+   求条件概率：已知射手用了10 次完成任务，问射手于第5 次首次
+   击中的概率？
+   更一般地，已知射手用了10 次完成任务，问射手于第m 次首次击
+   中的概率？
+
+                        P(X = m, Y = 10)
+         P(X = m|Y = 10) =                              , m = 1, 2, . . . , 9
+                           P(Y = 10)
+
+   作为m 的函数，这是一个“条件分布”。</pre>
+<div class="slide-sep" id="slide-129"><span class="no">SLIDE 129</span><span class="line"></span></div><pre class="slide-pre">例：连续型随机变量的条件概率
+
+    设(X, Y) 服从单位圆内的二维均匀分布。
+   问：当X = 3 时，Y ∈[a, b] 的概率？                      5
+    注意：P(X = 35) = 0，但上述条件概率是有意义的。
+   已知X = 3 后，Y 取值于(−4  4                   5                     5, 5)，且均匀取值。对
+     −4 ≤a &lt; b ≤4          5             5,
+
+                                      4    b −a
+                   P(Y ∈(a, b)|X =  =                                                           4                                      5)   2 ·                                                           5
+
+   在X = 4 条件下，Y 服从(−4  4 上的“条件分布”。                 5                        5, 5)</pre>
+<div class="slide-sep" id="slide-130"><span class="no">SLIDE 130</span><span class="line"></span></div><pre class="slide-pre">条件分布
+
+    设X, Y 是两个随机变量，给定实数y，如果P(Y = y) &gt; 0，则称x
+   的函数
+
+                        P(X ≤x|Y = y)
+
+   为Y = y 条件下X 的条件分布函数，记为FX|Y(x|y)。
+
+                            P(X ≤x, Y = y)
+                         FX|Y(x|y) =
+                              P(Y = y)
+
+   但是当P(Y = y) = 0 时，上述的条件概率也是有意义的。
+   用极限来定义这样的条件概率。</pre>
+<div class="slide-sep" id="slide-131"><span class="no">SLIDE 131</span><span class="line"></span></div><pre class="slide-pre">定义5.1 设对任意ε &gt; 0,
+
+                       P(y −ε &lt; Y ≤y + ε) &gt; 0.
+
+   若极限
+
+                       lim P(X ≤x|y −ε &lt; Y ≤y + ε)
+                     ε→0
+
+   存在，则称此极限为Y = y 的条件下X 的条件分布函数，记作
+     P(X ≤x|Y = y) 或FX|Y(x|y)，即
+
+                  FX|Y(x|y) = lim P(X ≤x|y −ε &lt; Y ≤y + ε)       (5.2)
+                           ε→0
+
+   条件分布函数也是分布函数：单调上升右连续，−∞极限为0，
+   +∞极限为1。
+   条件分布与联合分布有关，被联合分布决定。</pre>
+<div class="slide-sep" id="slide-132"><span class="no">SLIDE 132</span><span class="line"></span></div><pre class="slide-pre">离散型的条件分布
+
+    设(X, Y) 是二维离散型随机向量，
+
+           P(X = xi, Y = yj) = pij   (i = 1, 2, . . . ;  j = 1, 2, . . . )
+
+    其中P(Y = yj) &gt; 0, j = 1, 2, . . . 。
+   则在Y = yj 的条件下X 的条件分布为
+
+                         = xi, Y = yj)              P(X = xi|Y = yj) =P(X
+                               P(Y = yj)
+                                                       pij
+                     = P        (i = 1, 2, . . . )
+                                                  k pkj</pre>
+<div class="slide-sep" id="slide-133"><span class="no">SLIDE 133</span><span class="line"></span></div><pre class="slide-pre">例5.1
+
+    例5.1(续) 来求给定Y = n 后X 的条件分布。
+      (X, Y) 的联合分布为
+
+             P(X = m, Y = n)
+        =P(第1∼第m −1 次未击中，第m 次击中，
+        第m + 1 ∼第n −1 次未击中，第n 次击中)
+             =qm−1pqn−m−1p
+               =p2qn−2,  (n = 2, 3, . . . , m = 1, 2, . . . , n −1)
+
+   其中q = 1 −p。
+    注意X, Y 不独立，因为其概率大于零的区域不是矩形的。</pre>
+<div class="slide-sep" id="slide-134"><span class="no">SLIDE 134</span><span class="line"></span></div><pre class="slide-pre">于是X 的边缘分布为
+
+         X∞
+           P(X = m) =     P(X = m, Y = n)
+
+                       n=m+1
+         X∞      X∞
+              =      p2qn−2 = p2qm−1      qn−m−1
+
+                       n=m+1              n=m+1
+           X∞
+                     =p2qm−1    qk     (k = n −m −1)
+
+                                  k=0
+                                1
+                     =p2qm−1    = pqm−1  (m = 1, 2, . . . )
+                              1 −q</pre>
+<div class="slide-sep" id="slide-135"><span class="no">SLIDE 135</span><span class="line"></span></div><pre class="slide-pre">Y 的边缘分布为
+
+          Xn−1
+              P(Y = n) =   P(X = m, Y = n)
+
+                          m=1
+          Xn−1
+                 =    p2qn−2
+
+                          m=1
+                       =(n −1)p2qn−2  (n = 2, 3, . . . )</pre>
+<div class="slide-sep" id="slide-136"><span class="no">SLIDE 136</span><span class="line"></span></div><pre class="slide-pre">已知Y = n 时X 的条件分布为
+                  (
+                                          1   n ≥2, m = 1, 2, . . . , n −1
+          P(X = m|Y = n) =   n−1
+                               0  其它
+
+    这是取值于{1, 2, . . . , n −1} 的“离散均匀分布”。
+   类似地，已知X = m 时Y 的条件分布为
+                  (
+                              pqn−m−1  n = m + 1, m + 2, . . .
+          P(Y = n|X = m) =
+                               0    其它</pre>
+<div class="slide-sep" id="slide-137"><span class="no">SLIDE 137</span><span class="line"></span></div><pre class="slide-pre">连续型条件分布
+
+    设随机向量(X, Y) 有联合分布函数F(x, y)，联合密度p(x, y)。
+     对p(x, y) 加一些条件（实际中通常可以满足）后给出连续型条件分
+   布的表达式。
+    联合分布函数F(x, y) 可表示为
+                           Z y Z x
+                         F(x, y) =           p(u, v)dudv
+                       −∞ −∞
+
+    Y 的边缘分布密度为
+                              Z ∞
+                           pY(y) =      p(x, y)dx
+                         −∞
+
+   分布函数为
+                              Z y
+                         FY(y) =     pY(u)du
+                         −∞</pre>
+<div class="slide-sep" id="slide-138"><span class="no">SLIDE 138</span><span class="line"></span></div><pre class="slide-pre">于是在Y = y 的条件下，若pY(y) &gt; 0, X 条件分布函数为
+
+                        FX|Y(x|y)
+             = lim P(X ≤x|y −ε &lt; Y ≤y + ε)
+                     ε→0
+                     P(X ≤x, y −ε &lt; Y ≤y + ε)
+             = lim
+                     ε→0    P(y −ε &lt; Y ≤y + ε)
+                            F(x, y + ε) −F(x, y −ε)
+             = lim
+                     ε→0 FY(y + ε) −FY(y −ε)
+                                F(x,y+ε)−F(x,y−ε)
+                        lim                                          2ε
+                     ε→0                                            (*)             =
+                             FY(y+ε)−FY(y−ε)                        lim                                          2ε                     ε→0
+                            ( 若分子和分母两个极限存在)</pre>
+<div class="slide-sep" id="slide-139"><span class="no">SLIDE 139</span><span class="line"></span></div><pre class="slide-pre">若pY(u) 在u = y 处连续，则
+
+                            dFY(y)
+                       = pY(y)
+                               dy
+
+   从而
+
+                      FY(y + ε) −FY(y −ε)
+                      lim             = pY(y)
+                    ε→0          2ε
+
+    即这时(*) 的分母为pY(y)。</pre>
+<div class="slide-sep" id="slide-140"><span class="no">SLIDE 140</span><span class="line"></span></div><pre class="slide-pre">R x
+   若 −∞p(u, v)du 在v = y 处连续，则
+                              Z y Z x                      ∂F(x, y)   ∂
+                  =              p(u, v)dudv
+                      ∂y     ∂y −∞ −∞
+                   Z x
+            =     p(u, y)du
+                −∞
+
+    从而(*) 的分子
+                                       Z x                      F(x, y + ε) −F(x, y −ε)
+                 lim              =      p(u, y)du
+                ε→0          2ε          −∞</pre>
+<div class="slide-sep" id="slide-141"><span class="no">SLIDE 141</span><span class="line"></span></div><pre class="slide-pre">条件分布密度
+
+   于是
+                          R x
+                       −∞p(u, y)du
+                FX|Y(x|y) =
+                             pY(y)
+                      Z x                                  p(u, y)
+               =          du   (当pY(y) &gt; 0 时)
+                   −∞ pY(y)
+
+   称
+
+                                        p(x, y)
+                                  pY(y)
+
+   为Y = y 的条件下X 的条件分布密度，记作pX|Y(x|y)，即
+
+                                              p(x, y)
+                               pX|Y(x|y) =                            (5.4)
+                                        pY(y)
+
+   条件分布密度公式与离散型的条件概率分布公式类似。
+    要求pY(y) &gt; 0。</pre>
+<div class="slide-sep" id="slide-142"><span class="no">SLIDE 142</span><span class="line"></span></div><pre class="slide-pre">例5.2
+
+    例5.2 设(X, Y) 服从二维正态分布，联合密度为
+
+             p(x, y)
+
+                 1                 1
+      =   p      exp −           2πσ1σ2  1 −ρ2        2(1 −ρ2)·
+          &quot;                            2                         2#)
+               x −µ1   −2ρ(x −µ1)(y −µ2) +  y −µ2          (1.10)
+                 σ1             σ1σ2             σ2
+
+    X 的边缘分布为N(µ1, σ21)，所以
+
+                            1           1
+                      px(x) = √     exp −     (x −µ1)2
+                          2πσ1        2σ21</pre>
+<div class="slide-sep" id="slide-143"><span class="no">SLIDE 143</span><span class="line"></span></div><pre class="slide-pre">于是给定X = x 时Y 的条件分布密度为
+
+                    pY|X(y|x)
+                        1
+          = √ p        exp  y 的一元二次多项式
+                  2π  1 −ρ2σ2</pre>
+<div class="slide-sep" id="slide-144"><span class="no">SLIDE 144</span><span class="line"></span></div><pre class="slide-pre">推导：记z = x−µ1 , 则                         σ1
+                      &quot;                        2#
+                    1           −µ2     y −µ2      1         −                 ·  z2 −2ρzy   +        +                 2(1 −ρ2)            σ2        σ2         2z2
+
+                    1       1        = −                 ·     y2 −2µ2 y −2ρz y + Const.
+                 2(1 −ρ2)   σ22      σ22     σ2
+                     1
+        = −                    · y2 −2(µ2 + ρzσ2)y + Const.
+                2σ22(1 −ρ2)
+                     1
+        = −                    · [y −(µ2 + ρσ2z)]2 + Const.
+                2σ22(1 −ρ2)
+
+     其中Const. 表示与y 无关的项。</pre>
+<div class="slide-sep" id="slide-145"><span class="no">SLIDE 145</span><span class="line"></span></div><pre class="slide-pre">所以
+
+                    PY|X(y|x)
+                         1
+           = √ p              ·
+                   2π  1 −ρ2σ2
+                              1
+                  exp −                    · [y −(µ2 + ρσ2z)]2
+                         2σ22(1 −ρ2)
+
+   即
+
+                                        x −µ1
+              Y|X = x ∼N  µ2 + ρσ2           , σ22(1 −ρ2)
+                                        σ1
+
+   类似地，Y = y 时X 的条件分布为
+
+                                      y −µ2
+              X|Y = y ∼N  µ1 + ρσ1           , σ21(1 −ρ2)
+                                        σ2</pre>
+<div class="slide-sep" id="slide-146"><span class="no">SLIDE 146</span><span class="line"></span></div><pre class="slide-pre">条件期望
+
+   条件分布也是分布，期望由分布决定，条件分布决定的期望叫做条
+   件期望。
+    定义5.2 设X, Y 是两个随机变量，有联合密度p(x, y), 设Y = y
+   的条件下X 有条件分布密度pX|Y(x|y)，则
+                         Z ∞
+                                    xpX|Y(x|y)dx
+                     −∞
+
+   叫做Y = y 的条件下X 的条件期望, 记作E(X|Y = y)。
+   要求上面的积分绝对收敛。
+
+   对离散型条件分布类似定义条件期望。</pre>
+<div class="slide-sep" id="slide-147"><span class="no">SLIDE 147</span><span class="line"></span></div><pre class="slide-pre">由连续型随机向量的条件密度公式(5.4) 知
+                                  Z ∞                                   1
+                  E(X|Y = y) =            xp(x, y)dx            (5.5)
+                                  pY(y) −∞
+
+     E(X|Y = y) 的意义：在Y = y 的条件下，X 取值的平均大小。</pre>
+<div class="slide-sep" id="slide-148"><span class="no">SLIDE 148</span><span class="line"></span></div><pre class="slide-pre">E(X|Y = y) 是y 的函数，记为g(y)。把g(Y) 记为E(X|Y)，这是
+   随机变量Y 的函数。
+   性质：
+
+                 E[E(X|Y)] =E(g(Y))
+                            Z
+                 =          g(y)pY(y)dy
+
+                                    {y:pY(y)&gt;0}
+                            Z
+                 =        E(X|Y = y)pY(y)dy
+
+                                    {y:pY(y)&gt;0}
+                      =E(X)                                  (5.6)
+
+     公式(5.6) 的一个用处是：有时E(X) 不易求，但是E(X|Y = y) 容
+     易求，E[g(Y)] = E[E(X|Y)] 也容易求，就可以用(5.6) 求E(X)。
+   可以看成全概公式的推广。</pre>
+<div class="slide-sep" id="slide-149"><span class="no">SLIDE 149</span><span class="line"></span></div><pre class="slide-pre">证当pY(y) = 0 时
+                         Z ∞
+                                      xp(x, y) = 0.                       (*)
+                     −∞
+
+   事实上，这时对任意A &gt; 0,
+
+                    Z A             Z A
+                               xp(x, y)dx ≤A     p(x, y)dx
+                    −A             −A
+                     Z ∞
+             ≤A      p(x, y)dx = ApY(y) = 0
+                  −∞
+
+   令A →∞即可知pY(y) = 0 时(*) 式成立。</pre>
+<div class="slide-sep" id="slide-150"><span class="no">SLIDE 150</span><span class="line"></span></div><pre class="slide-pre">于是由(5.5)
+                        Z
+                            E(X|Y = y)pY(y)dy
+
+                             {y:pY(y)&gt;0}
+                        Z     Z ∞
+              =                 xp(x, y)dx dy
+                         −∞
+                             {y:pY(y)&gt;0}
+                     Z ∞  Z ∞
+              =            xp(x, y)dx dy
+                  −∞  −∞
+                     Z ∞   Z ∞
+              =     x       p(x, y)dy dx
+                     Z −∞∞   −∞
+              =     xpX(x)dx = E(X)
+                  −∞
+
+     于是(5.6) 成立。</pre>
+<div class="slide-sep" id="slide-151"><span class="no">SLIDE 151</span><span class="line"></span></div><pre class="slide-pre">例5.3
+
+    例5.3 设U1, U2, . . . 是独立同分布的随机变量列，共同分布为
+      U(0, 1)。
+                    (       )
+            Xn
+                N = min  n :    Ui &gt; 1
+                                            i=1
+
+    求E(N)。
+   对任意x ∈[0, 1]，令
+                    (       )
+             Xn
+                       N(x) = min  n :    Ui &gt; x
+                                              i=1
+                      m(x) =E[N(x)]</pre>
+<div class="slide-sep" id="slide-152"><span class="no">SLIDE 152</span><span class="line"></span></div><pre class="slide-pre">由(5.6) 有
+                                 Z 1
+               m(x) =E{E[N(x)|U1]} =    E[N(x)|U1 = y]dy
+                                                 0
+    这里N(x) 为离散分布而U1 为连续型分布，但
+
+                           E[N(x)] = E{E[N(x)|U1]}
+
+   仍成立。
+   其中
+                     (
+                                   1            y &gt; x
+                  E[N(x)|U1 = y] =
+                                   1 + m(x −y)  y ≤x
+
+   于是
+                        Z 1    Z x
+                   m(x) =    dy +    [1 + m(x −y)]dy
+                                      x Z x    0
+                   =1 +   m(u)du
+                                       0</pre>
+<div class="slide-sep" id="slide-153"><span class="no">SLIDE 153</span><span class="line"></span></div><pre class="slide-pre">有微分方程
+
+                                m′(x) = m(x)
+
+   于是
+
+                              m(x) = kex
+
+    而m(0) = 1, 所以k = 1，m(x) = ex。
+     E(N) = m(1) = e。</pre>
+<div class="slide-sep" id="slide-154"><span class="no">SLIDE 154</span><span class="line"></span></div><pre class="slide-pre">例5.4
+
+    例5.4 设某工厂每月电力供应服从U(10, 30)（单位：万度）。电力
+    需求服从U(10, 20)。
+   如果电力足够，每1 万度电可创造30 万元利润。
+   如果电力不足，则不足部分另外解决，不足部分电力每1 万度只能
+    创造10 万元利润。
+   求此工厂每月平均利润。</pre>
+<div class="slide-sep" id="slide-155"><span class="no">SLIDE 155</span><span class="line"></span></div><pre class="slide-pre">解设电力需求为X(万度)，供应为Y(万度)，工厂每月的利润为
+    R(万元)。
+   可以认为X, Y 相互独立。
+   利润为
+                (
+                       30X         X ≤Y
+              R =
+                       30Y + 10(X −Y) X &gt; Y
+
+    当20 ≤y ≤30 时，一定有X ≤y，
+
+                E(R|Y = y) =E(30X) = 30E(X)
+                                  10 + 20
+                        =30 ·     = 450(万度)
+                                     2</pre>
+<div class="slide-sep" id="slide-156"><span class="no">SLIDE 156</span><span class="line"></span></div><pre class="slide-pre">当10 ≤y &lt; 20 时，
+
+          E(R|Y = y)
+          =E[RI{X≤y}|Y = y] + E[RI{X&gt;y}|Y = y]
+          =E[30XI{X≤y}|Y = y] + E[(30y + 10(X −y))I{X&gt;y}|Y = y]
+          =E[30XI{X≤y}] + E[(30y + 10(X −y))I{X&gt;y}]
+           Z y          Z 20                    1                          1
+       =                30x · 10dx +  y  (30y + 10(x −y)) · 10dx                 10
+         =50 + 40y −y2</pre>
+<div class="slide-sep" id="slide-157"><span class="no">SLIDE 157</span><span class="line"></span></div><pre class="slide-pre">由(5.6)
+
+            E(R) =E[E(R|Y)]
+                  Z 30
+           =    E(R|Y = y)pY(y)dy
+                           10
+                  Z 20                    Z 30                                       1              1
+           =
+                           10                         (50 + 40y −y2) · 20dy +  20 450 · 20dy
+              ≈433(万元)
+
+   即工厂每月的平均利润约为433 万元。</pre>
+<div class="slide-sep" id="slide-158"><span class="no">SLIDE 158</span><span class="line"></span></div><pre class="slide-pre">随机向量的条件分布和条件期望
+
+   设X = (X1, X2, . . . , Xm) 和Y = (Y1, Y2, . . . , Yn) 是两个随机向量。
+    设∀ε &gt; 0,
+
+              P(y1 −ε &lt; Y1 ≤y1 + ε, y2 −ε &lt; Y2 ≤y2 + ε, . . . ,
+                 yn −ε &lt; Yn ≤yn + ε) &gt; 0
+
+   称
+
+                FX|Y(x1, x2, . . . , xm|y1, y2, . . . , yn)
+        = lim P(X1 ≤x1, X2 ≤x2, . . . , Xm ≤xm|
+               ε→0
+                   y1 −ε &lt; Y1 ≤y1 + ε, y2 −ε &lt; Y2 ≤y2 + ε, . . . ,
+                  yn −ε &lt; Yn ≤yn + ε)
+
+    (若极限存在) 为Y = (y1, y2, . . . , yn) 条件下X 的条件分布函数。</pre>
+<div class="slide-sep" id="slide-159"><span class="no">SLIDE 159</span><span class="line"></span></div><pre class="slide-pre">如果(X, Y) 有联合密度p(x1, x2, . . . , xm, y1, y2, . . . , yn), 在相当广泛
+   的条件下
+
+                 FX|Y(x1, x2, . . . , xm|y1, y2, . . . , yn)
+              Z   Z     Z
+                         x1    x2      xm p(u1, u2, . . . , um, y1, y2, . . . , yn)
+         =                · · ·
+            −∞ −∞   −∞       pY(y1, y2, . . . , yn)
+                   du1du2 . . . dum
+
+   称上式中的被积函数为Y = (y1, y2, . . . , yn) 的条件下X 的条件分
+   布密度。
+   在Y = (y1, y2, . . . , yn) 条件下Xi 的条件分布密度是上述条件分布
+   密度的一个边缘密度，为
+                 Z ∞ Z ∞   Z ∞
+                                        p(u1, u2, . . . , um, y1, y2, . . . , yn)
+            pi(ui|y) =                · · ·
+              −∞ −∞   −∞       pY(y1, y2, . . . , yn)
+                   du1du2 . . . ui−1ui+1 . . . dun
+                  (当pY(y1, y2, . . . , yn) &gt; 0 时)</pre>
+<div class="slide-sep" id="slide-160"><span class="no">SLIDE 160</span><span class="line"></span></div><pre class="slide-pre">在Y = (y1, y2, . . . , yn) 条件下Xi 的条件期望为
+
+                     E(Xi|Y = (y1, y2, . . . , yn))
+                    Z ∞
+             =     upi(u|y)du   (i = 1, 2, . . . , m)
+                 −∞
+
+   定义
+
+           E(X|Y = (y1, y2, . . . , yn))
+          =(E(X1|Y = (y1, y2, . . . , yn)), E(X2|Y = (y1, y2, . . . , yn)),
+                           . . . , E(Xm|Y = (y1, y2, . . . , yn)))</pre>
+<div class="slide-sep" id="slide-161"><span class="no">SLIDE 161</span><span class="line"></span></div><pre class="slide-pre">最佳预测
+
+   考虑用X 的观测值去预测Y 的值的问题。
+    求函数ψ(·) 使得ψ(X) 与Y 最接近。
+   什么是“最接近”？
+   一个准则是“均方误差最小准则”，求ψ(·) 使
+
+                          E[Y −ψ(X)]2
+
+   最小。</pre>
+<div class="slide-sep" id="slide-162"><span class="no">SLIDE 162</span><span class="line"></span></div><pre class="slide-pre">最佳预测与条件期望
+
+    定理5.1 设(X, Y) 有联合密度p(x, y), E(Y2) 存在，令
+                (
+                         E(Y|X = x)  当pX(x) &gt; 0
+                      ϕ(x) =
+                            0          当pX(x) = 0
+
+     记E(Y|X) = ϕ(X)。则
+
+                 E[Y −E(Y|X)]2 = min E[Y −ψ(X)]2          (5.12)
+                                    ψ
+
+      (X, Y) 为离散型随机向量时也有同样结果。
+   即用给定X 后的Y 的条件期望去预测Y，在所有的X 的函数作的
+   预测中均方误差最小。</pre>
+<div class="slide-sep" id="slide-163"><span class="no">SLIDE 163</span><span class="line"></span></div><pre class="slide-pre">证不妨设E[ψ(X)]2 存在。易知
+
+                   E[Y −ψ(X)]2
+                 =E{[Y −ϕ(X)] + [ϕ(X) −ψ(X)]}2
+                =E[Y −ϕ(X)]2 + E[ϕ(X) −ψ(X)]2
+              + 2E{[Y −ϕ(X)][ϕ(X) −ψ(X)]}
+
+   来证其中交叉项等于0。只要证
+
+            E{Y[ϕ(X) −ψ(X)]} = E{ϕ(X)[ϕ(X) −ψ(X)]}        (5.13)</pre>
+<div class="slide-sep" id="slide-164"><span class="no">SLIDE 164</span><span class="line"></span></div><pre class="slide-pre">R ∞
+   对x 使得pX(x) = 0，有 −∞p(x, y)dy = 0, 从而
+                   Z ∞
+                              yp(x, y)dy = 0 = ϕ(x)pX(x)
+                −∞
+
+   对x 使得pX(x) &gt; 0，有
+
+                              ϕ(x) = E(Y|X = x)
+                         Z ∞
+                 =     yp(x, y) dy
+                     −∞  pX(x)
+
+   所以
+                     Z ∞
+                                 yp(x, y)dy = ϕ(x)pX(x)
+                  −∞</pre>
+<div class="slide-sep" id="slide-165"><span class="no">SLIDE 165</span><span class="line"></span></div><pre class="slide-pre">总之，对任意x 都有
+                     Z ∞
+                                 yp(x, y)dy = ϕ(x)pX(x)
+                  −∞
+
+   于是
+
+               E {Y [ϕ(X) −ψ(X)]}
+                   Z ∞ Z ∞
+            =          y[ϕ(x) −ψ(x)]p(x, y)dxdy
+                   Z −∞∞ −∞       Z ∞
+            =     [ϕ(x) −ψ(x)]     yp(x, y)dydx
+                   Z −∞∞         −∞
+            =     [ϕ(x) −ψ(x)]ϕ(x)pX(x)dx
+                −∞
+             =E {ϕ(X) [ϕ(X) −ψ(X)]}
+
+   即交叉项等于0，
+
+                    E[Y −ψ(X)]2 ≥E[Y −ϕ(X)]2</pre>
+<div class="slide-sep" id="slide-166"><span class="no">SLIDE 166</span><span class="line"></span></div><pre class="slide-pre">例5.5
+
+    例5.5 设(X, Y) 服从二元正态分布，参数为(µ1, µ2, σ1, σ2, ρ)。
+    由例5.2 知Y|X = x 服从N  µ2 + ρσ2 x−µ1σ1  , σ22(1 −ρ2) 。
+   于是
+                       Z ∞
+                                                       x −µ1
+            E(Y|X = x) =     ypY|X(y|x)dy = µ2 + ρσ2
+                    −∞                        σ1
+
+   所以用
+
+                           X −µ1
+                       ϕ(X) = µ2 + ρσ2
+                                           σ1
+
+   预测Y，在用X 的函数作的预测中均方误差最小。</pre>
+<div class="slide-sep" id="slide-167"><span class="no">SLIDE 167</span><span class="line"></span></div><pre class="slide-pre">多元最佳预测
+
+    设X1, X2, . . . , Xm, Y 是m + 1 个随机变量，求函数
+       ψ(x1, x2, . . . , xm) 使得用
+
+                           ψ(X1, X2, . . . , Xm)
+
+   去预测Y 的均方误差最小。
+   解为
+
+             ϕ(x1, x2, . . . , xm) =E(Y|X1 = x1, X2 = x2, . . . , Xm = xm)
+
+   即
+
+       E [Y −ϕ(X1, X2, . . . , Xm)]2 = min E [Y −ψ(X1, X2, . . . , Xm)]2
+                                   ψ
+
+   记
+
+                  ϕ(X1, X2, . . . , Xn) =E(Y|X1, X2, . . . , Xn)</pre>
+<div class="slide-sep" id="slide-168"><span class="no">SLIDE 168</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 随机向量的联合分布与边缘分布
+
+   2 两个随机变量函数的分布
+
+   3 随机向量的数字特征
+
+   4 关于n 维随机向量
+
+   5 条件分布与条件期望
+
+   6 大数定律和中心极限定理
+   大数定律
+   中心极限定理
+   一般情形下的大数定律和中心极限定理
+   中心极限定理的例子</pre>
+<div class="slide-sep" id="slide-169"><span class="no">SLIDE 169</span><span class="line"></span></div><pre class="slide-pre">大数定律和中心极限定理
+
+   大数定律是概率的频率定义的理论基础。
+
+   中心极限定理是现代统计推断中一个重要基础理论。
+    定义6.1 称随机变量列X1, X2, . . . , Xn, . . . 是相互独立的，如果对
+   任何n ≥1，X1, X2, . . . , Xn 是相互独立的，此时，如果所有的Xi
+   又有相同的分布函数，则称X1, X2, . . . , Xn, . . . 是独立同分布的随
+   机变量序列，记为iid。</pre>
+<div class="slide-sep" id="slide-170"><span class="no">SLIDE 170</span><span class="line"></span></div><pre class="slide-pre">大数定律
+
+    定理6.1(大数定律) 设X1, X2, . . . , Xn, . . . 是独立同分布的随机变
+    量列，且E(X1), D(X1) 存在，则对任何ε &gt; 0，有
+
+                              Sn
+               n→∞Plim     n −E(X1) ≥ε = 0              (6.1)
+
+   其中
+
+                        Sn = X1 + X2 + · · · + Xn
+
+        Sn 是n 个观测的算术平均值，定理指出，重复观测个数n 充分大        n
+   时，算术平均值无限逼近理论期望值。</pre>
+<div class="slide-sep" id="slide-171"><span class="no">SLIDE 171</span><span class="line"></span></div><pre class="slide-pre">定理6.1 证明
+   证利用切比雪夫不等式
+
+                       Sn                      Sn              P     −E(X1) ≥ε ≤1 D
+                     n                    ε2    n
+
+   而
+
+                    Sn     1
+           D    =  D(Sn)
+                  n     n2
+                          1
+                =  D(X1 + X2 + · · · + Xn)
+                           n2
+                          1
+                =  D(X1) + D(X2) + · · · + D(Xn)
+                           n2
+                    =D(X1)
+                         n
+   所以
+
+                  Sn          P     −E(X1) ≥ε  ≤D(X1) →0  (n →∞)
+                 n                   nε2</pre>
+<div class="slide-sep" id="slide-172"><span class="no">SLIDE 172</span><span class="line"></span></div><pre class="slide-pre">强大数定律
+
+   更多数学讨论可以证明：只要E(X1) 存在，不管D(X1) 是否存在，
+    则（6.1）就成立，而且成立比(6.1) 更强的结论
+
+                               Sn
+                 P   lim   = E(X1) = 1                 (6.2)
+                    n→∞ n
+
+     符合(6.1) 的同分布的随机变量列X1, X2, . . . , Xn, . . . 叫做服从大
+   数定律（或弱大数定律）。
+     符合(6.2) 的同分布的随机变量列X1, X2, . . . , Xn, . . . 叫做服从强
+   大数定律。</pre>
+<div class="slide-sep" id="slide-173"><span class="no">SLIDE 173</span><span class="line"></span></div><pre class="slide-pre">(6.1) 那样的概率极限叫做依概率收敛。
+     设ξn, n = 1, 2, . . . 为随机变量序列，ξ 为随机变量（可以为常数），
+    若∀ε &gt; 0,
+
+                 n→∞Plim   (|ξn −ξ| &gt; ε) = 0
+
+    则称ξn 依概率收敛到ξ，记作
+
+                                    Pr
+                              ξn −→ξ,  (n →∞)
+
+       (6.2) 那样的概率极限叫做以概率1 收敛，或a.s. 收敛。
+   若
+
+                    P n→∞ξnlim  = ξ = 1
+
+    则称ξn 以概率1 收敛到ξ，记作
+
+                       n→∞ξnlim  = ξ, a.s.</pre>
+<div class="slide-sep" id="slide-174"><span class="no">SLIDE 174</span><span class="line"></span></div><pre class="slide-pre">概率的频率定义的理论依据
+
+    例6.1 设条件S 下事件A 的概率是p。将条件S 独立地重复n
+   次，设A 出现的次数是µ。
+   令
+             (
+                      1 当第i 次重复条件S 时A 出现
+                Xi =
+                      0 当第i 次重复条件S 时A 不出现
+
+    则Sn = X1 + X2 + · · · + Xn = µ, E(X1) = P(X1 = 1) = p。
+      由(6.1),
+
+                           µ
+                 n→∞Plim    n −p ≥ε = 0
+
+   即独立重复次数n 增加时A 发生的频率µ 与概率p 可以任意地接                                                n
+   近。</pre>
+<div class="slide-sep" id="slide-175"><span class="no">SLIDE 175</span><span class="line"></span></div><pre class="slide-pre">中心极限定理
+
+    定理6.2(中心极限定理) 设X1, X2, . . . , Xn, . . . 是独立同分布随机
+    变量列，而且E(X1), D(X1) 存在，D(X1) &gt; 0，则对一切实数
+      a &lt; b，有
+                               !
+                                  Sn −nE(X1)
+                n→∞Plim    a &lt; p     &lt; b                                  nD(X1)
+                    Z b            Z b                           1
+             =  √        2 du =    φ(u)du                             a   2πe−u2        a
+
+    其中φ(·) 是标准正态分布密度。</pre>
+<div class="slide-sep" id="slide-176"><span class="no">SLIDE 176</span><span class="line"></span></div><pre class="slide-pre">记
+
+             Xn                                Sn   1
+                                  ¯Xn =  =      Xi
+                             n   n
+                                               i=1
+
+       (6.3) 也可以写成
+                          !                                         Z b                                   ¯Xn −E(X1)
+           n→∞Plim    a &lt; p      &lt; b =    φ(u)du                           D(X1)/n            a</pre>
+<div class="slide-sep" id="slide-177"><span class="no">SLIDE 177</span><span class="line"></span></div><pre class="slide-pre">中心极限定理说明当n 很大时，Xn 的近似分布为
+
+                                  D(X1)
+                  N  E(X1),
+                                  n
+
+   而不管X1 原来是什么分布。
+   演示。</pre>
+<div class="slide-sep" id="slide-178"><span class="no">SLIDE 178</span><span class="line"></span></div><pre class="slide-pre">更一般随机变量列
+
+   考虑不一定独立，不一定同分布的随机变量列。
+    设X1, X2, . . . , Xn, . . . 为随机变量列，
+
+           Xn
+                          Sn =    Xi  (n ≥1)
+                                      i=1
+
+       (6.1) 式改为
+
+                         Sn −E(Sn)
+            n→∞Plim        n    ≥ε = 0  (∀ε &gt; 0)        (6.4)
+
+    成立时称序列{Xn, n ≥1} 服从大数定律。
+       (6.2) 式改为
+
+                              Sn −E(Sn)
+                P   lim       = 0 = 1               (6.5)
+                   n→∞    n
+
+    成立时称序列{Xn, n ≥1} 服从强大数定律。</pre>
+<div class="slide-sep" id="slide-179"><span class="no">SLIDE 179</span><span class="line"></span></div><pre class="slide-pre">更一般的大数定律
+
+       (6.3) 式改为
+                          !                                         Z b                            Sn −E(Sn)
+           n→∞Plim    a &lt; p     &lt; b =    φ(u)du       (6.6)                              D(Sn)             a
+
+   （6.6）成立时，称中心极限定理对序列序列{Xn, n ≥1} 成立。
+    若X1, X2, . . . 是相互独立的随机变量列，方差D(Xn), n ≥1 有界，
+   由切比雪夫不等式易知大数定律(6.4) 成立。
+     比D(Xn), n ≥1 有界稍弱的条件：
+     定理6.3(Kolmogorov A N) 设X1, X2, . . . 是相互独立的随机变
+   量列，若
+
+          X∞                             D(Xn)
+                         &lt; ∞
+                                   n2
+                              n=1
+
+   则该序列服从强大数定律。</pre>
+<div class="slide-sep" id="slide-180"><span class="no">SLIDE 180</span><span class="line"></span></div><pre class="slide-pre">Liapunov 中心极限定理
+     定理6.4(Liapunov, A M) 设X1, X2, . . . 是相互独立的随机变量
+    列，σ2i = D(Xi) 存在(i ≥1)，
+                      ! 1
+          Xn        2
+                     Bn =     σ2i      (n ≥1)
+                                     i=1
+
+   满足条件
+
+          Xn                           1
+                        lim        E|Xi −E(Xi)|3 = 0              (6.7)
+                n→∞ B2n                                    i=1
+
+   则对一切a &lt; b 有
+                                         Z b                            Sn −E(Sn)
+           n→∞Plim    a &lt;    Bn   &lt; b =  a φ(u)du
+
+    定理6.4 表明在相当一般的条件下独立随机变量和近似服从正态分
+   布。</pre>
+<div class="slide-sep" id="slide-181"><span class="no">SLIDE 181</span><span class="line"></span></div><pre class="slide-pre">二项分布的中心极限定理
+
+   对独立重复试验，设成功概率为p，
+             (
+                       1 第i 次试验成功
+                 Xi =                               (i = 1, 2, . . . )
+                       0 第i 次试验失败
+
+    则X1, X2, . . . 独立同两点分布b(1, p)。
+      Sn = X1 + X2 + · · · + Xn 为n 次独立重复试验中总成功次数，服从
+      B(n, p) 分布。</pre>
+<div class="slide-sep" id="slide-182"><span class="no">SLIDE 182</span><span class="line"></span></div><pre class="slide-pre">由中心极限定理，对整数0 ≤k1 ≤k2 ≤n，
+
+              P(k1 ≤Sn ≤k2)
+           =P(k1 −0.5 &lt; Sn &lt; k2 + 0.5)
+                                    !
+                    k1 −0.5 −np     Sn −np      k2 + 0.5 −np
+        =P p      &lt; p      &lt; p
+                    np(1 −p)      np(1 −p)      np(1 −p)
+                  !           !
+                     k2 + 0.5 −np         k1 −0.5 −np
+        ≈Φ p      −Φ p
+                    np(1 −p)           np(1 −p)</pre>
+<div class="slide-sep" id="slide-183"><span class="no">SLIDE 183</span><span class="line"></span></div><pre class="slide-pre">例6.2
+
+    例6.2 某座桥，最大负荷重量服从N(300, 40)(吨)。可能同时多辆
+   车在桥上。车的平均重量为5 吨，方差为2。
+    问：为了保证桥不被压塌的概率不小于0.99997, 最多允许多少辆车
+   在桥上？
+  解用Y 表示桥的最大负荷重量，若有M 辆车在桥上，第i 辆车
+    重量为Xi(i = 1, 2, . . . , M)。
+   M 辆车总重量为
+
+                        Sn = X1 + X2 + · · · + Xn
+
+   可以认为Y, X1, X2, . . . , XM 相互独立，
+
+                       E(Xi) =5
+                       D(Xi) =2   (i = 1, 2, . . . , M)</pre>
+<div class="slide-sep" id="slide-184"><span class="no">SLIDE 184</span><span class="line"></span></div><pre class="slide-pre">求最大的使得
+
+                R = P(SM &lt; Y) ≥0.99997
+
+   的M。
+   M 相当大，所以SM 近似服从
+
+                          N(Mµ1, Mσ21)
+
+       (µ1 = 5, σ21 = 2)
+     SM 与Y 独立，都服从（近似服从）正态分布，所以Z = SM −Y
+   也近似服从正态分布
+
+                    N(Mµ1 −300, Mσ21 + 40)</pre>
+<div class="slide-sep" id="slide-185"><span class="no">SLIDE 185</span><span class="line"></span></div><pre class="slide-pre">为使P(Z &lt; 0) ≥0.99997, 即
+                            !
+                              0 −(Mµ1 −300)
+              P(Z &lt; 0) = Φ  p            ≥0.99997
+                           Mσ21 + 40
+
+   只要
+
+                   0 −(Mµ1 −300)           p          ≥Φ−1(0.99997) = 4
+                  Mσ21 + 40
+
+   即
+
+                      −(5M −300)
+                 √      ≥4
+                      2M + 40</pre>
+<div class="slide-sep" id="slide-186"><span class="no">SLIDE 186</span><span class="line"></span></div><pre class="slide-pre">即
+                      √
+                         300 −5M ≥4 2M + 40
+
+   等价于
+             (
+                       300 −5M ≥0
+                    25M2 −3032M + 89360 ≥0
+
+   即
+               (
+              M ≤60
+              M ≤50.5 或M ≥70.78
+
+   即M ≤50.5, 所以最多允许50 辆车同时在桥上。</pre></div>
+  <div class="file-note">
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
+  内容文件 课件/C65_第四章随机向量课件.txt · 元数据 v1.0 · 更新 2026年11月9日
+</div>
+  <div class="content-actions"><button class="action-btn" type="button" data-fav="C65"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏与错因只保存在本机浏览器</span></div>
+</article>
+      <a class="chapter-banner" href="3.4.0.html"><span class="bn-label">本章练习</span><span class="bn-text">读完第四章的材料，到练习核对里先做后对，解析末尾回链讲解编号。</span><span class="bn-arrow">3.4.0 →</span></a><section class="related-card">
+  <div class="related-head"><h3>相关条目</h3><a class="btn btn-ghost btn-sm" href="2.4.0.html">本章列表 →</a></div>
+  <div class="related-list"><p class="related-empty">本页暂无关联条目。可返回本章列表或使用检索继续查找。</p></div>
+</section><nav class="pager" aria-label="翻页"><a class="prev" href="2.4.5.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  线性相关散点图</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
+    </div>
+    
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.png" alt="">
+        <div>
+          <div class="name">概有数</div>
+          <p>北京大学《概率统计（B）》学习网站。把教材、公开课件、公式附表与往年题，按课程本身的章节收在一起。</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>四个模块</h4>
+        <ul>
+          <li><a href="../pages/1.0.0.html">课程定位</a></li>
+          <li><a href="../pages/2.1.0.html">资源学习</a></li>
+          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/4.0.0.html">个人记录</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程资料</h4>
+        <ul>
+          <li><a href="../pages/2.0.3.html">教材解析文本</a></li>
+          <li><a href="../pages/2.0.4.html">公式汇编</a></li>
+          <li><a href="../pages/2.0.5.html">教材附表</a></li>
+          <li><a href="../pages/1.0.7.html">页面用词对照</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程信息</h4>
+        <p>教材：《概率统计讲义》第三版<br>学期：2026 至 2027 学年第一学期<br>课件：2026 年秋季公开课<br>制作：第 1 小组「元组」</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span>元组 · 看见世界的不确定性</span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
+    </div>
+  </div>
+</footer>
+<button class="back-top" id="back-top" type="button" aria-label="回到顶部">↑</button>
+<script>window.GYS_BASE='../';</script>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

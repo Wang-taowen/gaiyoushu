@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全课程列表 · 概有数</title>
+<meta name="description" content="课程定位模块全课程的内容列表页。">
+<meta name="theme-color" content="#04306b">
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="stylesheet" href="../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body class="">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a class="brand" href="../index.html" aria-label="概有数 首页">
+        <img src="../assets/img/logo.png" alt="概有数标志">
+        <span class="brand-name">概有数</span>
+        <span class="brand-slogan">看见世界的不确定性</span>
+      </a>
+      <div class="header-tools">
+        <div class="search-mini">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <form action="../search.html" role="search">
+            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <kbd>/</kbd>
+          </form>
+        </div>
+        <div id="user-slot"></div>
+      </div>
+    </div>
+    <nav class="header-nav" aria-label="主导航">
+      <a href="../index.html" class="">首页 <span class="no">00</span></a><a href="../pages/1.0.0.html" class="m-locate" aria-current="page">课程定位 <span class="no">01</span></a><a href="../pages/2.1.0.html" class="m-resource">资源学习 <span class="no">02</span></a><a href="../pages/3.1.0.html" class="m-practice">练习核对 <span class="no">03</span></a><a href="../pages/4.0.0.html" class="m-record">个人记录 <span class="no">04</span></a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page-wrap">
+<div class="container">
+  <div class="container">
+  <section class="page-head m-locate">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="1.0.0.html">课程定位</a><span class="sep">/</span><span class="here">全课程列表</span></nav>
+    <div class="page-head-top">
+      <h1 class="page-title">全课程列表</h1>
+      <div class="page-actions">
+        <a class="btn btn-outline btn-sm" href="../search.html">检索全部内容</a>
+        <div class="page-meta-label">页面编号 1.0.0<br>模板 W10 · 内容列表页<br>内容 —</div>
+      </div>
+    </div>
+    <p class="page-lede">课程定位模块全课程的内容列表页。</p>
+    
+  </section>
+</div>
+  
+  <div class="list-layout">
+    <aside class="sidebar" id="filter-drawer">
+      <div class="sidebar-head"><h3>筛选</h3>
+        <button class="clear" id="filter-clear" type="button" style="visibility:hidden">清除</button>
+        <button class="filter-drawer-close" type="button" aria-label="关闭筛选">×</button>
+      </div>
+      <div class="facet-group" style="--fc:var(--locate)"><div class="facet-title">知识点</div><div class="facet-list"><label class="facet-item"><input type="checkbox" data-facet="knowledge" value="优选术语"><span class="facet-box"></span><span>优选术语</span><span class="cnt">1</span></label><label class="facet-item"><input type="checkbox" data-facet="knowledge" value="学习路径"><span class="facet-box"></span><span>学习路径</span><span class="cnt">2</span></label><label class="facet-item"><input type="checkbox" data-facet="knowledge" value="网站使用"><span class="facet-box"></span><span>网站使用</span><span class="cnt">3</span></label><label class="facet-item"><input type="checkbox" data-facet="knowledge" value="网站标志"><span class="facet-box"></span><span>网站标志</span><span class="cnt">1</span></label><label class="facet-item"><input type="checkbox" data-facet="knowledge" value="课程结构"><span class="facet-box"></span><span>课程结构</span><span class="cnt">1</span></label><label class="facet-item"><input type="checkbox" data-facet="knowledge" value="资料范围"><span class="facet-box"></span><span>资料范围</span><span class="cnt">1</span></label></div></div><div class="facet-group" style="--fc:var(--locate)"><div class="facet-title">内容类型</div><div class="facet-list"><label class="facet-item"><input type="checkbox" data-facet="type" value="图像"><span class="facet-box"></span><span>图像</span><span class="cnt">1</span></label><label class="facet-item"><input type="checkbox" data-facet="type" value="音频"><span class="facet-box"></span><span>音频</span><span class="cnt">1</span></label><label class="facet-item"><input type="checkbox" data-facet="type" value="说明"><span class="facet-box"></span><span>说明</span><span class="cnt">7</span></label></div></div><div class="facet-group" style="--fc:var(--locate)"><div class="facet-title">适用对象</div><div class="facet-list"><label class="facet-item"><input type="checkbox" data-facet="audience" value="全体修课学生"><span class="facet-box"></span><span>全体修课学生</span><span class="cnt">7</span></label><label class="facet-item"><input type="checkbox" data-facet="audience" value="基础补足型"><span class="facet-box"></span><span>基础补足型</span><span class="cnt">1</span></label><label class="facet-item"><input type="checkbox" data-facet="audience" value="理解巩固型"><span class="facet-box"></span><span>理解巩固型</span><span class="cnt">1</span></label></div></div>
+      <div class="checklist-tools"><button class="btn btn-primary btn-sm" id="filter-done" type="button">查看结果</button></div>
+    </aside>
+    <div class="list-main" id="list-root">
+      
+      <div class="list-toolbar">
+        <div class="result-count" id="result-count">共 <b>9</b> 条内容</div>
+        <div class="active-filters" id="active-filters"></div>
+        <button class="btn btn-outline btn-sm filter-toggle" id="filter-toggle" type="button">筛选</button>
+      </div>
+      <div class="card-list"><a class="content-card" href="1.0.1.html"
+   data-chapter="全课程" data-knowledge="网站使用" data-type="说明"
+   data-difficulty="入门" data-audience="全体修课学生" data-title="网站能做什么">
+  <div class="cc-head">
+    <span class="cc-id">C01</span>
+    <h3 class="cc-title">网站能做什么</h3>
+    <span class="cc-type"><span class="tag">说明</span></span>
+  </div>
+  <p class="cc-abstract">说明修课学生如何在课程定位、资源学习、练习核对、个人记录之间完成一次学习。</p>
+  <div class="cc-meta"><span class="src">来源：元组编写</span><span class="sep">·</span>
+    <span>更新：2026年11月9日</span><span class="sep">·</span><span>难度：入门</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="1.0.2.html"
+   data-chapter="全课程" data-knowledge="课程结构" data-type="说明"
+   data-difficulty="入门" data-audience="全体修课学生" data-title="教材章节与课件对照">
+  <div class="cc-head">
+    <span class="cc-id">C02</span>
+    <h3 class="cc-title">教材章节与课件对照</h3>
+    <span class="cc-type"><span class="tag">说明</span></span>
+  </div>
+  <p class="cc-abstract">按《概率统计讲义》第三版的章节，对照2026年秋季公开课件的讲次列出学习顺序。</p>
+  <div class="cc-meta"><span class="src">来源：元组编写</span><span class="sep">·</span>
+    <span>更新：2026年11月9日</span><span class="sep">·</span><span>难度：入门</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="1.0.3.html"
+   data-chapter="全课程" data-knowledge="学习路径" data-type="说明"
+   data-difficulty="入门" data-audience="基础补足型" data-title="基础补足型学习路径">
+  <div class="cc-head">
+    <span class="cc-id">C03</span>
+    <h3 class="cc-title">基础补足型学习路径</h3>
+    <span class="cc-type"><span class="tag">说明</span></span>
+  </div>
+  <p class="cc-abstract">先修不足时，先补排列组合或积分，再回到当前章节的课件与教材小节。</p>
+  <div class="cc-meta"><span class="src">来源：元组编写</span><span class="sep">·</span>
+    <span>更新：2026年11月9日</span><span class="sep">·</span><span>难度：入门</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="1.0.4.html"
+   data-chapter="全课程" data-knowledge="学习路径" data-type="说明"
+   data-difficulty="入门" data-audience="理解巩固型" data-title="理解巩固型学习路径">
+  <div class="cc-head">
+    <span class="cc-id">C04</span>
+    <h3 class="cc-title">理解巩固型学习路径</h3>
+    <span class="cc-type"><span class="tag">说明</span></span>
+  </div>
+  <p class="cc-abstract">从期中或期末题目进入对应章节，先独立完成，再按错因回到课件中的适用条件。</p>
+  <div class="cc-meta"><span class="src">来源：元组编写</span><span class="sep">·</span>
+    <span>更新：2026年11月9日</span><span class="sep">·</span><span>难度：入门</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="1.0.5.html"
+   data-chapter="全课程" data-knowledge="资料范围" data-type="说明"
+   data-difficulty="入门" data-audience="全体修课学生" data-title="怎样确认材料属于本课程">
+  <div class="cc-head">
+    <span class="cc-id">C05</span>
+    <h3 class="cc-title">怎样确认材料属于本课程</h3>
+    <span class="cc-type"><span class="tag">说明</span></span>
+  </div>
+  <p class="cc-abstract">用教材版次、课件制作信息和试题学期，判断一份材料是否对应当前课程。</p>
+  <div class="cc-meta"><span class="src">来源：元组编写</span><span class="sep">·</span>
+    <span>更新：2026年11月9日</span><span class="sep">·</span><span>难度：入门</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="1.0.6.html"
+   data-chapter="全课程" data-knowledge="网站使用" data-type="说明"
+   data-difficulty="入门" data-audience="全体修课学生" data-title="从一道题目进入">
+  <div class="cc-head">
+    <span class="cc-id">C06</span>
+    <h3 class="cc-title">从一道题目进入</h3>
+    <span class="cc-type"><span class="tag">说明</span></span>
+  </div>
+  <p class="cc-abstract">按题目所属章节检索课件、教材小节、同类例题，并在完成后保存错因。</p>
+  <div class="cc-meta"><span class="src">来源：元组编写</span><span class="sep">·</span>
+    <span>更新：2026年11月9日</span><span class="sep">·</span><span>难度：入门</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="1.0.7.html"
+   data-chapter="全课程" data-knowledge="优选术语" data-type="说明"
+   data-difficulty="入门" data-audience="全体修课学生" data-title="页面用词对照">
+  <div class="cc-head">
+    <span class="cc-id">C44</span>
+    <h3 class="cc-title">页面用词对照</h3>
+    <span class="cc-type"><span class="tag">说明</span></span>
+  </div>
+  <p class="cc-abstract">把贝叶斯公式、全概率、录像等说法，对应到本课程课件使用的优选术语。</p>
+  <div class="cc-meta"><span class="src">来源：元组编写</span><span class="sep">·</span>
+    <span>更新：2026年11月9日</span><span class="sep">·</span><span>难度：入门</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="1.0.8.html"
+   data-chapter="全课程" data-knowledge="网站标志" data-type="图像"
+   data-difficulty="入门" data-audience="全体修课学生" data-title="网站标志">
+  <div class="cc-head">
+    <span class="cc-id">C45</span>
+    <h3 class="cc-title">网站标志</h3>
+    <span class="cc-type"><span class="tag">图像</span></span>
+  </div>
+  <p class="cc-abstract">眼睛形标志，用于页面页眉。</p>
+  <div class="cc-meta"><span class="src">来源：元组制作</span><span class="sep">·</span>
+    <span>更新：2026年11月9日</span><span class="sep">·</span><span>难度：入门</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="1.0.9.html"
+   data-chapter="全课程" data-knowledge="网站使用" data-type="音频"
+   data-difficulty="入门" data-audience="全体修课学生" data-title="进入网站后怎么走">
+  <div class="cc-head">
+    <span class="cc-id">C56</span>
+    <h3 class="cc-title">进入网站后怎么走</h3>
+    <span class="cc-type"><span class="tag">音频</span></span>
+  </div>
+  <p class="cc-abstract">用普通话说明先按章节进入，再读来源，先做题后看解析。</p>
+  <div class="cc-meta"><span class="src">来源：元组制作</span><span class="sep">·</span>
+    <span>更新：2026年11月9日</span><span class="sep">·</span><span>难度：入门</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a></div>
+      <div id="list-empty" class="empty-state" hidden>
+        <div class="es-icon">∅</div><h3>没有符合筛选的内容</h3>
+        <p>清除左侧筛选条件，或换一个知识点后重试。</p>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.png" alt="">
+        <div>
+          <div class="name">概有数</div>
+          <p>北京大学《概率统计（B）》学习网站。把教材、公开课件、公式附表与往年题，按课程本身的章节收在一起。</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>四个模块</h4>
+        <ul>
+          <li><a href="../pages/1.0.0.html">课程定位</a></li>
+          <li><a href="../pages/2.1.0.html">资源学习</a></li>
+          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/4.0.0.html">个人记录</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程资料</h4>
+        <ul>
+          <li><a href="../pages/2.0.3.html">教材解析文本</a></li>
+          <li><a href="../pages/2.0.4.html">公式汇编</a></li>
+          <li><a href="../pages/2.0.5.html">教材附表</a></li>
+          <li><a href="../pages/1.0.7.html">页面用词对照</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程信息</h4>
+        <p>教材：《概率统计讲义》第三版<br>学期：2026 至 2027 学年第一学期<br>课件：2026 年秋季公开课<br>制作：第 1 小组「元组」</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span>元组 · 看见世界的不确定性</span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
+    </div>
+  </div>
+</footer>
+<button class="back-top" id="back-top" type="button" aria-label="回到顶部">↑</button>
+<script>window.GYS_BASE='../';</script>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,1715 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第七章回归课件 · 概有数</title>
+<meta name="description" content="2026年秋季公开课件第七章，包括一元回归、多元回归和逻辑斯蒂回归。">
+<meta name="theme-color" content="#04306b">
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="stylesheet" href="../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body class="">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a class="brand" href="../index.html" aria-label="概有数 首页">
+        <img src="../assets/img/logo.png" alt="概有数标志">
+        <span class="brand-name">概有数</span>
+        <span class="brand-slogan">看见世界的不确定性</span>
+      </a>
+      <div class="header-tools">
+        <div class="search-mini">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <form action="../search.html" role="search">
+            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <kbd>/</kbd>
+          </form>
+        </div>
+        <div id="user-slot"></div>
+      </div>
+    </div>
+    <nav class="header-nav" aria-label="主导航">
+      <a href="../index.html" class="">首页 <span class="no">00</span></a><a href="../pages/1.0.0.html" class="m-locate">课程定位 <span class="no">01</span></a><a href="../pages/2.1.0.html" class="m-resource" aria-current="page">资源学习 <span class="no">02</span></a><a href="../pages/3.1.0.html" class="m-practice">练习核对 <span class="no">03</span></a><a href="../pages/4.0.0.html" class="m-record">个人记录 <span class="no">04</span></a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page-wrap">
+<div id="page-data" hidden data-page="2.7.2" data-title="第七章回归课件" data-module="资源学习" data-chapter="第七章"></div><div class="container">
+  <div class="container">
+  <section class="page-head m-resource">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="2.1.0.html">资源学习</a><span class="sep">/</span><a href="2.7.0.html">第七章列表</a><span class="sep">/</span><span class="here">第七章回归课件</span></nav>
+    <div class="page-head-top">
+      <h1 class="page-title">第七章回归课件</h1>
+      <div class="page-actions">
+        <a class="btn btn-outline btn-sm back-btn" href="2.7.0.html">← 返回第七章列表</a>
+        <div class="page-meta-label">页面编号 2.7.2<br>模板 W3 · 文本内容页<br>内容 C69</div>
+      </div>
+    </div>
+    
+    <div class="summary-panel">
+  <div>
+    <div class="sp-label">摘要 · SUMMARY</div>
+    <p class="sp-text">2026年秋季公开课件第七章，包括一元回归、多元回归和逻辑斯蒂回归。</p>
+    <div class="sp-terms"><a class="term-chip" href="../search.html?q=%E5%9B%9E%E5%BD%92%E5%88%86%E6%9E%90">回归分析</a></div>
+  </div>
+  <aside class="summary-side"><div class="meta-row"><span class="k">知识点</span><span class="v">回归分析</span></div><div class="meta-row"><span class="k">适用对象</span><span class="v">全体修课学生</span></div><div class="meta-row"><span class="k">难度</span><span class="v">课程同步</span></div><div class="meta-row"><span class="k">责任者</span><span class="v">李东风、邓明华</span></div><div class="meta-row"><span class="k">更新</span><span class="v">2026年11月9日</span></div></aside>
+</div>
+  </section>
+</div>
+  <div class="content-layout no-toc">
+    <div>
+      <article class="article-card">
+  <p class="article-sec-label"><span class="cn">课件</span> DECK / C69 · CONTENT</p>
+  <div class="exam-notice"><span class="en-item"><b>讲次</b> Lecture7</span><span class="sep">·</span><span class="en-item"><b>幻灯片</b> 104 页</span><span class="sep">·</span><span class="en-item"><b>来源</b> 2026 年秋季公开课件（李东风、邓明华）</span><span class="en-tip">按 Slide 编号排列</span></div>
+  
+  <div class="prose"><div class="slide-sep" id="slide-1"><span class="no">SLIDE 001</span><span class="line"></span></div><pre class="slide-pre">概率统计B
+        第七章回归分析方法
+
+          原著：陈家鼎、刘婉如、汪仁官
+            制作：李东风，邓明华
+
+                            2026 年秋季</pre>
+<div class="slide-sep" id="slide-2"><span class="no">SLIDE 002</span><span class="line"></span></div><pre class="slide-pre">本章目录
+
+   1 一元线性回归
+
+   2 多元线性回归
+
+   3 逻辑斯蒂(Logistic) 回归</pre>
+<div class="slide-sep" id="slide-3"><span class="no">SLIDE 003</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 一元线性回归
+   经验公式与最小二乘法
+   平方和分解公式与线性相关关系
+   回归模型与检验
+   预报与控制
+
+   2 多元线性回归
+
+   3 逻辑斯蒂(Logistic) 回归</pre>
+<div class="slide-sep" id="slide-4"><span class="no">SLIDE 004</span><span class="line"></span></div><pre class="slide-pre">回归分析方法
+
+   回归分析方法是数理统计的重要工具，是处理多个变量之间相关关
+   系的一种数学方法。
+    函数关系: 确定性关系。如自由落体运动
+
+                             1
+                               s = 2gt2  (0 ≤t ≤T)
+
+   相关关系是给定了x 的值后并不能确定y 的值，但y 的值与x 的
+   值有关。
+
+   即使是确定性关系的变量，其测量值因为含有误差所以也有不确定
+   性。
+
+   回归分析可以建立变量间的关系的数学表达式（经验公式），并可
+   判断这样的公式的有效性，以及如何利用所得到的经验公式去达到
+   预测、控制等目的。</pre>
+<div class="slide-sep" id="slide-5"><span class="no">SLIDE 005</span><span class="line"></span></div><pre class="slide-pre">一元线性回归
+
+   在一元线性回归分析中，考察随机变量Y 与一个普通变量x(非随
+    机) 之间的联系。
+   数据成对观测：
+
+                             (x1, Y1), (x2, Y2), . . . , (xn, Yn)</pre>
+<div class="slide-sep" id="slide-6"><span class="no">SLIDE 006</span><span class="line"></span></div><pre class="slide-pre">例1.1
+
+    例1.1 某种合成纤维的强度与其拉伸倍数有关，有24 个纤维样品的
+   强度与相应的拉伸倍数的实测记录。
+   设拉伸倍数为x，强度为Y，希望根据观测数据找出x 和Y 的关系式。
+   一种直观的考察方式是散点图。
+
+  1 &gt;x&lt;−c ( 1 . 9 , 2 . 0 , 2 . 1 , 2 . 5 , 2 . 7 , 2 . 7 , 3 . 5 , 3 . 5 , 4 . 0 ,  4.0 ,
+  2   4 . 5 , 4 . 6 , 5 . 0 , 5 . 2 , 6 . 0 , 6 . 3 , 6 . 5 , 7 . 1 , 8 . 0 , 8 . 0 ,
+  3   8 . 9 , 9 . 0 , 9 . 5 , 1 0 . 0 )
+  4 &gt;y&lt;−c ( 1 . 4 , 1 . 3 , 1 . 8 , 2 . 5 , 2 . 8 , 2 . 5 , 3 . 0 , 2 . 7 , 4 . 0 , 3 . 5 ,
+  5   4 . 2 , 3 . 5 , 5 . 5 , 5 . 0 , 5 . 5 , 6 . 4 , 6 . 0 , 5 . 3 , 6 . 5 , 7 . 0 ,
+  6   8 . 5 , 8 . 0 , 8 . 1 , 8 . 1 )
+  7 &gt;plot (x , y)</pre>
+<div class="slide-sep" id="slide-7"><span class="no">SLIDE 007</span><span class="line"></span></div><pre class="slide-pre">纤维强度对拉伸倍数的散点图</pre>
+<div class="slide-sep" id="slide-8"><span class="no">SLIDE 008</span><span class="line"></span></div><pre class="slide-pre">纤维强度对拉伸倍数的散点图
+
+   散点图中每个点以x 为横坐标，以y 为纵坐标。
+   从散点图看散点围绕在一条直线周围，有
+
+                                                              ˆy = a + bx                         (1.1)
+
+    其中ˆy 表示建立Y 与x 的关系后用x 对Y 做的预测。
+   于是借助于散点图确定了经验公式的形式。只需要确定(1.1) 中的
+      a 和b。
+       b 叫做回归系数，关系式ˆy = a + bx 叫做回归方程。
+    线性: x 每增加1，Y 的变化量是恒定的。
+    非线性: x 每增加1，Y 的变化量不是恒定的。</pre>
+<div class="slide-sep" id="slide-9"><span class="no">SLIDE 009</span><span class="line"></span></div><pre class="slide-pre">求解回归直线
+
+   要找一条直线与散点图中所有点尽可能最接近。
+
+   直接作图过于粗略，且无法推广到多个自变量的情形。
+
+   定义距离：用
+
+                                  [Yi −(a + bxi)]2
+
+    衡量点(xi, Yi) 到直线ˆy = a + bx 的距离。
+   这是两个纵坐标的距离差的平方，不是点到直线的垂直距离。
+    理由: 需要衡量的是对Y 的预测精度。</pre>
+<div class="slide-sep" id="slide-10"><span class="no">SLIDE 010</span><span class="line"></span></div><pre class="slide-pre">最小二乘原则
+
+   平方和
+
+           Xn
+                       Q(a, b) =    [Yi −(a + bxi)]2               (1.2)
+                                      i=1
+
+    衡量直线ˆy = a + bx 与所有散点的距离远近。
+    求回归直线问题化为：找两个数ˆa,ˆb，使得二元函数Q(a, b) 在
+      a = ˆa, b = ˆb 处达到最小。
+   这种方法叫做最小二乘法。</pre>
+<div class="slide-sep" id="slide-11"><span class="no">SLIDE 011</span><span class="line"></span></div><pre class="slide-pre">最小二乘求解的微分法
+
+    为了求Q(a, b) 的最小值点，求解其一阶偏导数都等于零的方程：
+
+          Xn               ∂Q
+               = −2    [Yi −(a + bxi)] = 0               (1.3)
+                  ∂a
+                                   i=1
+          Xn               ∂Q
+               = −2    [Yi −(a + bxi)] · xi = 0           (1.4)
+                   ∂b
+                                   i=1
+
+     由(1.3) 解得
+
+           Xn  Xn
+                        na =    Yi −b     xi
+                                      i=1        i=1
+                           a =¯Y −b¯x                             (1.5)</pre>
+<div class="slide-sep" id="slide-12"><span class="no">SLIDE 012</span><span class="line"></span></div><pre class="slide-pre">最小二乘法
+
+      由(1.4) 得
+
+         Xn
+                                      xi[Yi −a −bxi] = 0
+                                 i=1
+
+      把(1.5) 代入上式可得
+
+        Xn
+                               xi[Yi −¯y −b(xi −¯x)] = 0
+                           i=1
+        Xn    Xn
+                        b     xi(xi −¯x) =    xi(Yi −¯Y)
+                            i=1              i=1
+        Xn    Xn
+                        b    (xi −¯x)2 =     (xi −¯x)(Yi −¯Y)
+                            i=1             i=1
+                 Pn
+                                   i=1(xi −¯x)(Yi −¯Y)                                           ˆb =   Pn                                       (1.6)
+                                       i=1(xi −¯x)2
+
+     代入(1.5) 可得ˆa = ¯Y −ˆb¯x。</pre>
+<div class="slide-sep" id="slide-13"><span class="no">SLIDE 013</span><span class="line"></span></div><pre class="slide-pre">最小二乘法
+
+     当x1, x2, . . . , xn 不全相等时有解。
+    可以证明这样用微分法求得的(ˆa,ˆb) 是Q(a, b) 的最小值点。
+   事实上，二阶导数矩阵，即海色阵为
+
+                        2n              2n¯x
+            H =       Pn
+                                2n¯x  2    i=1(xi −¯x)2 + n¯x2
+
+   易见其主子式都大于零，H 正定，Q(a, b) 的唯一的一阶偏导数等于
+   零的点一定是全局最小值点。</pre>
+<div class="slide-sep" id="slide-14"><span class="no">SLIDE 014</span><span class="line"></span></div><pre class="slide-pre">最小二乘解的Profiling 方法
+
+   先看a 的估计，由均值的意义得到
+
+          Xn                           1
+                                             ˆa =       (yi −bxi) = y −bx
+                        n
+                                   i=1
+
+   代入得到
+
+           Xn                                                                     2
+                Q(b) = Q(ˆa, b) =     (Yi −Y) −b(xi −x)
+                                      i=1
+
+   求导并令导数为0 得到
+                   Pn
+                                      i=1(xi −x)(Yi −Y)                                                ˆb =   Pn
+                                          i=1(xi −x)2</pre>
+<div class="slide-sep" id="slide-15"><span class="no">SLIDE 015</span><span class="line"></span></div><pre class="slide-pre">最小二乘解的配方法
+
+   拆分平方与交叉项：
+
+       Xn                                                                          2
+            Q(a, b) =     (Yi −¯Y) + [¯Y −(a + b¯x)] −b(xi −¯x)
+                         i=1
+       Xn
+            =    (Yi −¯Y)2 + n[¯Y −(a + b¯x)]2
+                         i=1
+         Xn     Xn
+             + b2     (xi −¯x)2 −2b    (xi −¯x)(Yi −¯Y)
+                              i=1               i=1
+
+    其中[¯Y −(a + b¯x)] 是常数，所以它与xi −¯x 和Yi −¯x 的交叉项为
+   零。</pre>
+<div class="slide-sep" id="slide-16"><span class="no">SLIDE 016</span><span class="line"></span></div><pre class="slide-pre">记
+
+       Xn          Xn
+                        lxx =    (xi −¯x)2                 lYY =    (Yi −¯Y)2
+                         i=1                                   i=1
+       Xn
+                   lxY =    (xi −¯x)(Yi −¯Y)
+                         i=1
+
+   则
+
+                Q(a, b) =lYY + n[¯Y −(a + b¯x)]2 + lxxb2 −2lxYb
+                                                                         2
+                                                                xY                    =lYY + n[¯Y −(a + b¯x)]2 + lxx  b −lxY   −l2
+                                                                                 lxx         lxx
+                    ≥lYY −l2xY
+                                             lxx
+
+   等于号成立当且仅当
+                       Pn
+                                              i=1(xi −¯x)(Yi −¯Y)                           b =lxY =   Pn
+                                            lxx           i=1(xi −¯x)2
+                         a =¯Y −b¯x</pre>
+<div class="slide-sep" id="slide-17"><span class="no">SLIDE 017</span><span class="line"></span></div><pre class="slide-pre">最小二乘法
+
+      Q(a, b) 的最小值为
+
+                     Q(ˆa,ˆb) =lYY −l2xY
+                                             lxx
+                    =lYY −ˆblxY
+        Xn    Xn
+              =    (yi −¯y)2 −ˆb    (xi −¯x)(Yi −¯Y)
+                              i=1              i=1
+
+     得到了ˆa,ˆb 就确定了回归的经验公式，确定了回归直线。
+     易见点(¯x, ¯Y) 落在回归直线上：
+
+                                         ¯Y = ˆa + ˆb¯x
+
+   经验公式也叫回归方程, 相应的直线叫做回归直线。</pre>
+<div class="slide-sep" id="slide-18"><span class="no">SLIDE 018</span><span class="line"></span></div><pre class="slide-pre">线性回归R 代码
+    回归一般使用统计软件计算。比如在R 中, 用lm() 可以计算并显示回归结
+      果，用plot() 画出回归诊断图形。
+     对于例1.1 的数据，R 程序如下
+
+    1 &gt; x&lt;−c ( 1 . 9 , 2 . 0 , 2 . 1 , 2 . 5 , 2 . 7 , 2 . 7 , 3 . 5 , 3 . 5 , 4 . 0 ,  4.0 ,
+    2  +         4 . 5 , 4 . 6 , 5 . 0 , 5 . 2 , 6 . 0 , 6 . 3 , 6 . 5 , 7 . 1 , 8 . 0 , 8 . 0 ,
+    3  +         8 . 9 , 9 . 0 , 9 . 5 , 1 0 . 0 )
+    4 &gt; y&lt;−c ( 1 . 4 , 1 . 3 , 1 . 8 , 2 . 5 , 2 . 8 , 2 . 5 , 3 . 0 , 2 . 7 , 4 . 0 , 3 . 5 ,
+    5  +         4 . 2 , 3 . 5 , 5 . 5 , 5 . 0 , 5 . 5 , 6 . 4 , 6 . 0 , 5 . 3 , 6 . 5 , 7 . 0 ,
+    6  +         8 . 5 , 8 . 0 , 8 . 1 , 8 . 1 )
+    7 &gt;  l m f i t&lt;−lm(y~x)
+    8 &gt; summary( l m f i t )
+    9  Call :
+   10  lm( formula = y ~ x)
+   11  Residuals :
+   12  Min      1Q  Median      3Q     Max
+   13  −0.9475 −0.4006  0.0053   0.2836   1.0558
+   14 C o e f f i c i e n t s :
+   15   Estimate Std .  Error  t value Pr(&gt;| t | )
+   16    ( Intercept )   0.15047     0.24170    0.623      0.54
+   17   x             0.85873     0.04111   20.889  5.36 e−16 ∗∗∗
+   18  −−−
+   19   S i g n i f .  codes :   0 ‘∗∗∗’ 0.001 ‘∗∗’  0.01 ‘ ∗’  0.05 ‘ . ’  0.1 ‘ ’  1
+   20   Residual standard  error :  0.5073 on 22 degrees  of freedom
+   21   Multiple R−squared :   0.952 ,      Adjusted R−squared :   0.9498
+   22  F−s t a t i s t i c :  436.3 on 1 and 22 DF,  p−value :  5.36 e−16</pre>
+<div class="slide-sep" id="slide-19"><span class="no">SLIDE 019</span><span class="line"></span></div><pre class="slide-pre">非线性关系线性化
+
+   某些非线性关系可以通过变换转化为线性关系。
+    例1.2 彩色显影中，染料光学密度Y 与析出银的光学密度x 有如
+   下类型的关系
+
+                  Y ≈Ae−B/x,  B &gt; 0
+
+   这不是线性关系。两边取对数得
+                                 ln Y ≈ln A −B1
+                                             x
+
+   令
+              Y∗= ln Y            x∗=1
+                                                    x
+
+   则
+
+                     Y∗≈ln A −Bx∗
+
+   为线性关系。</pre>
+<div class="slide-sep" id="slide-20"><span class="no">SLIDE 020</span><span class="line"></span></div><pre class="slide-pre">非线性关系线性化
+
+   从n 组数据(x1, y1), (x2, y2), · · · , (xn, yn) 得到变换的数据
+       (x∗1, y∗1), (x∗2, y∗2), · · · , (x∗n, y∗n)。
+   对变换后的数据建立线性回归方程
+
+                              ˆy∗= ˆa + ˆbx∗
+
+   反变换得
+                                      ˆA = eˆa   ˆB = −b
+
+   则有
+
+                                        ˆY = ˆAe−ˆB/x</pre>
+<div class="slide-sep" id="slide-21"><span class="no">SLIDE 021</span><span class="line"></span></div><pre class="slide-pre">例子1.3
+
+    例1.3 炼钢钢包随使用次数增加而容积增大，测得原始数据如下
+
+                 (2, 106.42), (3, 108.20), (4, 109.58), · · · , (19, 111.20)
+
+   画出了散点图（演示）。用双曲线
+
+                               1                     ≈a + b1
+                               y        x
+
+    令x∗= 1/x, y∗= 1/y，化为线性模型
+
+                      y∗≈a + bx∗
+
+     解得ˆ=0.008967, ˆb = 0.0008292, 经验公式为
+
+                       1                = 0.008967 + 0.00082921
+                                               ˆy                       x</pre>
+<div class="slide-sep" id="slide-22"><span class="no">SLIDE 022</span><span class="line"></span></div><pre class="slide-pre">线性相关性
+
+    只要数据中x1, x2, . . . , xn 不全相等，最小二乘法存在唯一解，总可
+   以得到经验公式
+
+                                         ˆY = ˆa + ˆbx
+
+   所以，经验公式并不都能反映实际情况。
+   需要判别x 与Y 之间是否真的具有线性相关关系：Y 是否随着x
+   增大而线性地增大（或者线性地减小）。</pre>
+<div class="slide-sep" id="slide-23"><span class="no">SLIDE 023</span><span class="line"></span></div><pre class="slide-pre">平方和分解公式
+
+   对于任意n 组数据(x1, Y1), (x2, Y2), . . . , (xn, Yn)，只要
+        x1, x2, · · · , xn 不全相等，就有
+
+     Xn    Xn    Xn
+                    (Yi −¯Y)2 =    (Yi −ˆYi)2 +     (ˆYi −¯Y)2       (1.7)
+                   i=1              i=1              i=1
+
+    其中¯Y 是Y1, Y2, · · · , Yn 的平均值，
+
+                                              ˆyi = ˆa + ˆbxi   (i = 1, 2, . . . , n)</pre>
+<div class="slide-sep" id="slide-24"><span class="no">SLIDE 024</span><span class="line"></span></div><pre class="slide-pre">平方和分解
+
+   证
+
+    Xn    Xn
+                 (Yi −¯Y)2 =    [(Yi −ˆYi) + (ˆYi −¯Y)]2
+               i=1              i=1
+    Xn     Xn       Xn
+       =    (Yi −ˆYi)2 + 2    (Yi −ˆYi)(ˆYi −¯Y) +     (ˆYi −¯Y)2
+               i=1                i=1                       i=1
+
+   注意
+
+                                    ˆYi =ˆa + ˆbxi = ¯Y −ˆb¯x + ˆbxi
+                          =¯Y + ˆb(xi −¯x)</pre>
+<div class="slide-sep" id="slide-25"><span class="no">SLIDE 025</span><span class="line"></span></div><pre class="slide-pre">平方和分解
+
+   所以交叉项
+
+        Xn
+                            (Yi −ˆYi)(ˆYi −¯Y)
+                            i=1
+        Xn
+             =    [Yi −¯Y −ˆb(xi −¯x)]ˆb(xi −¯x)
+                            i=1(                   )
+         Xn      Xn
+                         =ˆb     (Yi −¯Y)(xi −¯x) −ˆb    (xi −¯x)2
+                               i=1                      i=1
+                =0
+
+   于是
+
+         Xn
+                                 (Yi −¯Y)2
+                                  i=1
+         Xn    Xn
+                =    (Yi −ˆYi)2 +     (ˆYi −¯Y)2
+                                  i=1              i=1
+
+    即平方和分解公式(1.7) 成立。</pre>
+<div class="slide-sep" id="slide-26"><span class="no">SLIDE 026</span><span class="line"></span></div><pre class="slide-pre">平方和分解公式的解释
+       (1.7) 式坐标的Pni=1(Yi −¯Y)2 是因变量的总偏差平方和（Total Sum
+        of Squares，TSS），描述了因变量的分散程度，是我们要用模型解释的
+    目标。记为lYY。
+   考虑分解的第一项Pn                            i=1(Yi −ˆYi)2。这是用模型得到的因变量拟合值
+         ˆYi 与实际因变量值Yi 之间的差距的一个度量，是最小二乘法最后得到
+   的最小化的目标函数值。这个平方和越小，说明模型与实际数据越相
+   符。
+   记
+
+                                                    ˆεi =Yi −ˆYi   (i = 1, 2, . . . , n)
+
+     称为残差(residual)。记
+
+          Xn    Xn
+                Q =    (Yi −ˆYi)2 =       ˆε2i ,
+                                    i=1               i=1
+
+   称Q 为残差平方和(Residual Sum of Squares, RSS)。</pre>
+<div class="slide-sep" id="slide-27"><span class="no">SLIDE 027</span><span class="line"></span></div><pre class="slide-pre">平方和分解
+
+   分解的第二项：
+
+           Xn
+                   U =     (ˆYi −¯Y)2
+                                       i=1
+
+   易见
+
+         Xn   Xn                         1                                             ˆYi =1      (ˆa + ˆbxi)
+                      n       n
+                                i=1        i=1
+                                      =ˆa + ˆb¯x = ¯Y
+
+   所以U 是拟合值ˆY1, ˆY2, . . . , ˆYn 的离差平方和。
+    U 受什么因素影响呢？</pre>
+<div class="slide-sep" id="slide-28"><span class="no">SLIDE 028</span><span class="line"></span></div><pre class="slide-pre">平方和分解
+
+         Xn
+                U =     (ˆa + ˆbxi −¯Y)2
+                                 i=1
+         Xn
+                =    (¯Y −ˆb¯x + ˆbxi −¯Y)2
+                                 i=1
+          Xn
+                               =ˆb2     (xi −¯x)2
+                                    i=1
+                                  =ˆb2lxx
+
+         lxx 是自变量的离差平方和。所以U 代表了自变量对因变量的变化
+   的解释，在分解中U 越大，残差平方和Q 越小，模型对数据拟合
+   越好。
+    U 叫做回归平方和(Regression sum of square, SSR)。</pre>
+<div class="slide-sep" id="slide-29"><span class="no">SLIDE 029</span><span class="line"></span></div><pre class="slide-pre">平方和分解
+
+   所以，平方和分解公式把因变量总偏差平方和）分解为两部分：
+
+                                               lyy = Q + U
+
+    U 来源于自变量x 的分散程度，通过线性关系影响了因变量Y 造成Y
+   的变差，是模型可以解释的部分；
+    Q 是模型拟合的误差的度量，是自变量和模型不能解释的部分。
+   分解中，U 越大，Q 越小，模型越准确描述自变量和因变量之间的线性
+   相关关系。
+   反之，如果Q 很大，则自变量和因变量之间没有线性相关关系。
+   取统计量
+
+                          U
+                       F =                                    (1.9)
+                               Q/(n −2)
+
+   则当F 相当大时，表明x 对Y 的线性影响越强，两者有线性相关性。
+   否则没有线性相关性。</pre>
+<div class="slide-sep" id="slide-30"><span class="no">SLIDE 030</span><span class="line"></span></div><pre class="slide-pre">一元线性回归模型
+
+     F 值多大才认为线性相关性成立？这是一个假设检验问题。
+   需要对模型进行进一步细化。
+
+   设数据满足如下结构
+
+                       Yi = a + bxi + εi, i = 1, · · · , n.             (1.10)
+
+    其中ε1, ε2, · · · , εn 是独立同分布随机变量列，共同分布为
+      N(0, σ2)(σ2 未知)。
+   这样的模型是单总体模型、两总体模型的进一步推广。这给出了n
+    维随机向量(Y1, Y2, · · · , Yn) 的联合分布。</pre>
+<div class="slide-sep" id="slide-31"><span class="no">SLIDE 031</span><span class="line"></span></div><pre class="slide-pre">一元线性回归模型
+
+    在承认了(1.10) 模型基础上，x 与Y 之间有无线性相关关系的问
+   题变成假设
+
+                           H0 : b = 0
+
+    当H0 成立时，模型(1.10) 退化为
+
+                        Yi =a + εi,    i = 1, 2, . . . , n
+
+   模型中不含自变量x，所以这时x 与Y 没有线性相关关系。
+    当H0 不成立时，Y 与x 有线性相关关系。</pre>
+<div class="slide-sep" id="slide-32"><span class="no">SLIDE 032</span><span class="line"></span></div><pre class="slide-pre">相关性检验
+
+    当H0 成立时，统计量F 服从F(1, n −2) 分布。
+    对检验水平α，取F(1, n −2) 分布的右侧α 临界值λ，H0 的否定
+   域为
+
+               W ={F &gt; λ}
+
+   从样本中计算统计量F 的值，当F &gt; λ 时拒绝H0，认为x 与Y 之
+   间存在线性相关性（有显著的线性相关性）；
+   当F ≤λ 时H0 相容，认为x 与Y 之间没有显著的线性相关性。</pre>
+<div class="slide-sep" id="slide-33"><span class="no">SLIDE 033</span><span class="line"></span></div><pre class="slide-pre">极大似然估计和最小二乘估计
+
+   在一元线性回归模型下，似然函数
+
+                                             n
+                                   1            1 Q(a,b)                      L(a, b, σ2) = √      e− 2σ2
+                               2πσ
+
+    可以得到a, b 的极大似然估计就是最小二乘估计，而且
+
+               Xn                               1         1
+                                                                                                 i                                   ˆσ2MLE = nQ(ˆa,ˆb) = n       ˆϵ2
+                                                    i=1
+
+   在一元线性回归模型下，可以证明（作为习题）：
+                     Pn
+                                                 σ2   i=1 x2i                                           ˆa ∼N(a,             )                                          nlxx                            
+                                   σ2
+                                                      ˆb ∼N(b,    )
+                                        lxx                                                                                     Cov(ˆa,ˆb) = −σ2x
+                                                             lxx</pre>
+<div class="slide-sep" id="slide-34"><span class="no">SLIDE 034</span><span class="line"></span></div><pre class="slide-pre">随机误差方差估计
+
+   可以证明
+
+                             1
+                    Q ∼χ2(n −2)
+                            σ2
+
+   从而
+
+                                 1
+                     E   Q  =n −2
+                                σ2
+                               1
+                   E         =σ2                          n −2Q
+
+   所以
+
+             Xn                          1        1
+                     S2 △=     =          (Yi −ˆYi)2                      n −2Q   n −2
+                                                i=1
+
+    是σ2 的无偏估计，称为一元回归模型的样本方差。</pre>
+<div class="slide-sep" id="slide-35"><span class="no">SLIDE 035</span><span class="line"></span></div><pre class="slide-pre">检验统计量定义
+   类似于单正态总体下，样本方差和样本均值相互独立，可以证明：
+   在一元线性线性模型下，样本方差S2 和a, b 的估计是独立的。
+    对于a, b 的检验，可以定义T 统计量:
+                                                            ˆa −a
+                    Ta = q  ∑n    ∼t(n −2)
+                                       S2   i=1 x2i
+                                                     nlxx
+                                                        ˆb −b
+                     Tb = q   ∼t(n −2)
+                                       S2
+                                                         lxx
+
+   特别地，对于零假设H0 : b = 0, 对应的T 统计量为
+                                        ˆb√lxx
+                        Tb =     ∼t(n −2)
+                             S
+   于是
+                                         ˆb2lxx     U
+             F = T2b =   =         ∼F(1, n −2)                            S2    Q/(n −2)
+   和前面方差分解给出的定义一致。</pre>
+<div class="slide-sep" id="slide-36"><span class="no">SLIDE 036</span><span class="line"></span></div><pre class="slide-pre">样本相关系数
+
+    设U, V 是两个随机变量，其相关系数定义为
+
+                               Cov(U, V)
+                           ρ = p
+                             D(U)D(V)
+
+    若(U, V) 有样本(u1, v1), (u2, v2), . . . , (un, vn)，则可计算样本相关
+   系数
+                   Pn
+                                     i=1(ui −¯u)(vi −¯v)
+              R = pPn      Pn
+                                   i=1(ui −¯u)2   i=1(vi −¯v)2
+
+   在线性回归中虽然x 是非随机的变量，但也可以定义样本相关系数
+   为
+                   Pn
+                                       i=1(xi −¯x)(yi −¯y)
+             R = qPn      Pn
+                                   i=1(xi −¯x)2   i=1(Yi −¯Y)2
+
+     当|R| 相当大时拒绝H0 : b = 0。</pre>
+<div class="slide-sep" id="slide-37"><span class="no">SLIDE 037</span><span class="line"></span></div><pre class="slide-pre">决定系数
+
+   易见
+
+                                              l2xY       l2xY    lxx                     R2 =    =       ·
+                                   lxxlYY       l2xx  lYY
+                        U                                             ˆb2lxx
+                 =                     =                        = 1 −Q
+                              lYY     lyy       lYY
+
+   一般地，定义
+
+                      U                       R2 =   = 1 −Q  ,
+                                 lYY       lYY
+
+    称R2 为决定系数，这个定义在多元回归时照样适用。</pre>
+<div class="slide-sep" id="slide-38"><span class="no">SLIDE 038</span><span class="line"></span></div><pre class="slide-pre">决定系数
+
+     R2 取值于[0, 1]，代表了回归平方和在总平方和中的比例，R2 越接
+   近于1，回归模型对数据拟合得越好。
+    当R2 = 1 时，Q = 0，所有的n 个数据点
+
+                                   (xi, Yi),    i = 1, 2, . . . , n
+
+   都落在直线
+
+                                         ˆY = ˆa + ˆbx
+
+   上。
+     R2 = 1 的情况一般只出现在确定性关系中。</pre>
+<div class="slide-sep" id="slide-39"><span class="no">SLIDE 039</span><span class="line"></span></div><pre class="slide-pre">F 统计量与决定系数
+
+   检验H0 : b = 0 用的F 统计量与R2 一一对应：
+
+                   U          U
+                F =      = (n −2)
+                      Q/(n −2)          lYY −U
+                             R2     n −2
+                    =(n −2)    =
+                               1 −R2     1 −1                                            R2
+
+   两者为一一对应的严格单调递增关系。</pre>
+<div class="slide-sep" id="slide-40"><span class="no">SLIDE 040</span><span class="line"></span></div><pre class="slide-pre">两个平方和的计算公式
+
+   按定义，
+
+           Xn
+                  U =     (ˆYi −¯Y)2
+                                      i=1
+           Xn
+                  Q =    (Yi −ˆYi)2
+                                      i=1
+
+    但是，在有了lYY, lxx，lxY, ˆb 后可简单计算为
+
+                   U =ˆb2lxx = ˆblxY                    (1.11)
+                   Q =lYY −U                        (1.12)</pre>
+<div class="slide-sep" id="slide-41"><span class="no">SLIDE 041</span><span class="line"></span></div><pre class="slide-pre">例1.4
+
+    例1.4 炼钢基本是氧化脱碳的过程，原来碳含量越高，需要的冶
+   炼时间越长。
+   有某平炉34 炉的熔毕碳(x) 与精炼时间(y) 的记录：
+
+  1 &gt;x&lt;−c (180 ,104 ,134 ,141 ,204 ,150 ,121 ,151 ,147 ,
+  2   145 ,141 ,144 ,190 ,190 ,161 ,165 ,154 ,116 ,
+  3   123 ,151 ,110 ,108 ,158 ,107 ,180 ,127 ,115 ,
+  4   191 ,190 ,153 ,155 ,177 ,177 ,143)
+  5 &gt;y&lt;−c (200 ,100 ,135 ,125 ,235 ,170 ,125 ,135 ,155 ,
+  6   165 ,135 ,160 ,190 ,210 ,145 ,195 ,150 ,100 ,
+  7   110 ,180 ,130 ,110 ,130 ,115 ,240 ,135 ,120 ,
+  8   205 ,220 ,145 ,160 ,185 ,205 ,160)</pre>
+<div class="slide-sep" id="slide-42"><span class="no">SLIDE 042</span><span class="line"></span></div><pre class="slide-pre">例1.4 回归结果
+
+   1 &gt;  l m f i t&lt;−lm(y~x)
+   2 &gt; summary( l m f i t )
+   3  Call :
+   4   lm( formula = y ~ x)
+   5   Residuals :
+   6   Min      1Q  Median      3Q     Max
+   7   −38.279 −12.825    2.394   11.013   43.791
+   8  C o e f f i c i e n t s :
+   9   Estimate Std .  Error  t value Pr(&gt;| t | )
+  10    ( Intercept ) −32.3038     16.0844   −2.008    0.0531   .
+  11   x              1.2695      0.1054   12.041    2e−13 ∗∗∗
+  12  −−−
+  13   S i g n i f .  codes :   0 ‘∗∗∗’ 0.001 ‘∗∗’  0.01 ‘ ∗’  0.05
+  14   Residual standard  error :  16.82 on 32 degrees  of freedom
+  15   Multiple R−squared :   0.8192 ,     Adjusted R−squared :
+    0.8136
+  16  F−s t a t i s t i c :    145 on 1 and 32 DF,  p−value :  2.002 e−13</pre>
+<div class="slide-sep" id="slide-43"><span class="no">SLIDE 043</span><span class="line"></span></div><pre class="slide-pre">回归模型的作用
+
+   揭示变量之间的数量关系；
+
+   预报；
+
+   控制。</pre>
+<div class="slide-sep" id="slide-44"><span class="no">SLIDE 044</span><span class="line"></span></div><pre class="slide-pre">预报
+
+   设
+
+               Y = a + bx + ε,   ε ∼N(0, σ2)
+
+    由数据(xi, Yi), i = 1, 2, . . . , n 得到参数最小二乘估计ˆa,ˆb 和方差估
+    计S2。
+   对新的自变量值x0，设
+
+                        Y0 = a + bx0 + ε0
+
+   用
+
+                                       ˆY0 = ˆa + ˆbx0
+
+   预报Y0 的值。</pre>
+<div class="slide-sep" id="slide-45"><span class="no">SLIDE 045</span><span class="line"></span></div><pre class="slide-pre">还需要衡量预报精度。
+     若ε0, ε1, ε2, . . . , εniid ∼N(0, σ2)，则
+
+                          Y0 −ˆY0              T △= q            ∼t(n −2)
+                                        1    (x0−¯x)2
+                      S  1 + n +     lxx
+
+   为了求Y0 的预报区间，由
+                        
+                  Y0 −ˆy0
+        P  q              ≤tα/2(n −2) = 1 −α      (1.13)
+                             1    (x0−¯x)2
+              S  1 + n +     lxx
+
+     其中tα/2(n −2) 是t 分布的α/2 上分位点。
+    得Y0 的置信度1 −α 的预报区间为
+                 s
+                                        1    (x0 −¯x)2
+                         ˆY0 ± tα/2(n −2)S  1 +  +                   (1.14)
+                                   n         lxx
+
+   演示：熔毕碳与精炼时间的预报区间，连线为曲线，但只有单点意
+   义。</pre>
+<div class="slide-sep" id="slide-46"><span class="no">SLIDE 046</span><span class="line"></span></div><pre class="slide-pre">x0 离¯x 越远，预报区间长度越长。
+   注意：回归模型的应用范围不能超出原数据的范围。
+     作为(1.14) 的近似，当n 较大且x0 离¯x 不远的时候，
+            s
+                              1    (x0 −¯x)2
+                           1 +  +      ≈1
+                           n         lxx
+
+   所以预测区间近似为
+
+                           [ˆY0 −tα/2(n −2)S, ˆY0 + tα/2(n −2)S]
+
+   当n 较大时λ 可以用标准正态分布的双侧α 临界值，如α = 0.05
+   时用λ = 1.96。
+   误差标准差估计S 越小，预报区间越短，预报越精确。</pre>
+<div class="slide-sep" id="slide-47"><span class="no">SLIDE 047</span><span class="line"></span></div><pre class="slide-pre">控制问题
+
+   控制问题是：要求控制Y 在区间[A, B] 内，如何选取x 的值？
+    办法是要求(1.14) 得到的上下限都在[A, B] 内，反解符合要求x0
+   的区间。</pre>
+<div class="slide-sep" id="slide-48"><span class="no">SLIDE 048</span><span class="line"></span></div><pre class="slide-pre">回归诊断和残差分析
+
+   即使线性相关性检验否定了H0 : b = 0，也并不说明模型就是合适
+   的。
+
+   常见问题包括：
+
+   缺少重要自变量；
+
+   有非线性相关；
+
+   误差项方差非恒定；
+
+   误差项存在序列相关；
+
+   自变量严重共线（多元回归中）；
+
+   数据有异常值或强影响点。
+
+   可以用残差散点图等进行回归诊断。</pre>
+<div class="slide-sep" id="slide-49"><span class="no">SLIDE 049</span><span class="line"></span></div><pre class="slide-pre">残差分析
+
+   残差
+
+                                                               ˆεi = Yi −ˆYi
+
+   令
+
+                                     hi =1 + (xi −¯x)2
+                            n        lxx
+                r
+                       Q
+                         S =
+                              n −2
+                                                                         ˆεi
+                                          ri = S√1 + hi
+
+     则在(1.10) 模型成立时r1, r2, . . . , rn 近似相互独立，且近似服从标
+   准正态分布。</pre>
+<div class="slide-sep" id="slide-50"><span class="no">SLIDE 050</span><span class="line"></span></div><pre class="slide-pre">有
+
+                                    P(|ri| &gt; 2) ≈0.05
+
+   当n 比较大时，ri, i = 1, 2, . . . , n 应该只有约[0.05n] 个绝对值大于
+    2。
+   这可以用来检验模型关于误差项的假设是否成立，以及发现异常值
+   点。</pre>
+<div class="slide-sep" id="slide-51"><span class="no">SLIDE 051</span><span class="line"></span></div><pre class="slide-pre">R 线性回归实例
+
+   1 &gt;w &lt;−rnorm (20 , 170 ,  10);
+   2 &gt;x &lt;−rnorm (20 , w,     1 ) ; #10 , 20
+   3 &gt;m &lt;−lm(x~w) ;
+   4 &gt;plot (x , w,  xlab=” Predictor ” , ylab=”Response ” ) ;
+   5 &gt;abline (m<span class="katex"><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">coe</span><span class="mord mathnormal" style="margin-right:0.10764em;">ff</span><span class="mord mathnormal">i</span><span class="mord mathnormal">c</span><span class="mord mathnormal">i</span><span class="mord mathnormal">e</span><span class="mord mathnormal">n</span><span class="mord mathnormal">t</span><span class="mopen">[</span><span class="mord">1</span><span class="mclose">]</span><span class="mpunct">,</span><span class="mspace" style="margin-right:0.1667em;"></span><span class="mord mathnormal">m</span></span></span></span> c o e f f i c i e n t [ 2 ] ,
+   6   lwd=3, col=” blue ” ) ;
+   7 &gt;summary(m)
+   8   Call : lm( formula = x ~ w)
+   9   Residuals :
+  10   Min      1Q  Median      3Q     Max
+  11   −2.1846 −0.8773 −0.0320  0.5184   2.6202
+  12  C o e f f i c i e n t s :
+  13   Estimate Std .  Error  t value Pr(&gt;| t | )
+  14    ( Intercept )   1.20900     4.59559    0.263     0.795
+  15  w             0.99291     0.02715   36.575   &lt;2e−16 ∗∗∗
+  16  −−−
+  17   S i g n i f .  codes :   0 ‘∗∗∗’ 0.001 ‘∗∗’  0.01 ‘ ∗’  0.05 ‘ . ’  0.1
+  18   Residual standard  error :  1.241 on 18 degrees  of freedom
+  19   Multiple R−squared :   0.9867 ,     Adjusted R−squared :   0.986
+  20  F−s t a t i s t i c :   1338 on 1 and 18 DF,  p−value : &lt; 2.2 e−16</pre>
+<div class="slide-sep" id="slide-52"><span class="no">SLIDE 052</span><span class="line"></span></div><pre class="slide-pre">R 线性回归实例</pre>
+<div class="slide-sep" id="slide-53"><span class="no">SLIDE 053</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 一元线性回归
+
+   2 多元线性回归
+   模型
+   最小二乘估计与正规方程
+    平方和分解公式与σ2 的无偏估计
+   检验问题
+   多元回归的例子
+
+   3 逻辑斯蒂(Logistic) 回归</pre>
+<div class="slide-sep" id="slide-54"><span class="no">SLIDE 054</span><span class="line"></span></div><pre class="slide-pre">多元线性回归
+
+   考虑多个自变量与因变量的关系。
+
+   要解决的问题与一元回归相同。
+
+   解决方法类似。</pre>
+<div class="slide-sep" id="slide-55"><span class="no">SLIDE 055</span><span class="line"></span></div><pre class="slide-pre">模型
+
+   设因变量Y 与自变量x1, x2, . . . , xp 有关系式
+
+               Y = b0 + b1x1 + · · · + bpxp + ε
+
+    其中自变量x1, x2, . . . , xp 是非随机的变量，ε 是随机项。
+   有n 组数据
+
+                                  (y1;x11, x12, . . . , x1p)
+                                  (y2;x21, x22, . . . , x2p)
+                                                  · · · · · · · · ·
+                                 (yn;xn1, xn2, . . . , xnp)                    (2.1)</pre>
+<div class="slide-sep" id="slide-56"><span class="no">SLIDE 056</span><span class="line"></span></div><pre class="slide-pre">多元线性模型
+
+   假定数据满足
+
+          Xp
+                    Yi = b0 +     bjxij + εi, i = 1, · · · , n.            (2.2)
+                                   j=1
+
+    这里Yi 写成大写是为了强调在模型中它是随机变量。
+    其中b0, b1, · · · , bp 是待估参数，ε1, ε2, · · · , εn 相互独立且服从相同
+     的N(0, σ2) 分布。</pre>
+<div class="slide-sep" id="slide-57"><span class="no">SLIDE 057</span><span class="line"></span></div><pre class="slide-pre">说明
+
+   “多元”是指自变量有多个，但因变量还是只有一个。另外，自变量
+   是非随机的普通变量，因变量是随机变量。
+       (2.1) 中的各个yt 是数据值，(2.2) 中大写的Yt 看作随机变量。把
+        yt 看作Yt 的观测值。
+       (2.2) 表示Y 与x1, x2, . . . , xp 有线性相关关系。对于某些非线性关
+   系，可以通过变换转化为线性。比如一元多项式回归
+
+                             ˆY = b0 + b1x + b2x2 + · · · + bpxp
+
+    只要记x1 = x, x2 = x2, . . . , xp = xp 就变成自变量为x1, x2, . . . , xp
+   的多元线性回归
+
+                            ˆY = b0 + b1x1 + b2x2 + · · · + bpxp</pre>
+<div class="slide-sep" id="slide-58"><span class="no">SLIDE 058</span><span class="line"></span></div><pre class="slide-pre">最小二乘法
+
+   为估计未知参数，最小化误差平方和
+
+                   Q(b0, b1, . . . , bp)
+      Xn
+          =    [Yt −(b0 + b1xt1 + b2xt2 + · · · + bpxtp)]2
+                     t=1
+
+     使Q(b0, b1, . . . , bp) 达到最小值的点ˆb0,ˆb1, . . . , ˆbp 称为参数
+        b0, b1, · · · , bp 的最小二乘估计。</pre>
+<div class="slide-sep" id="slide-59"><span class="no">SLIDE 059</span><span class="line"></span></div><pre class="slide-pre">最小二乘法
+
+   记
+
+       Xn
+                     ¯Y =1    Yt,
+                 n
+                         t=1
+       Xn
+                                ¯xi =1      xti,  i = 1, 2, . . . , p
+                 n
+                         t=1
+        Xn
+                               lij =lji =     (xti −¯xi)(xtj −¯xj),  i, j = 1, 2, . . . , p
+                            t=1
+       Xn
+                    liY =     (xti −¯xi)(Yt −¯Y),  i = 1, 2, . . . , p
+                       t=1</pre>
+<div class="slide-sep" id="slide-60"><span class="no">SLIDE 060</span><span class="line"></span></div><pre class="slide-pre">最小二乘法
+
+       则ˆb1,ˆb2, . . . , ˆbp 为如下n 阶线性方程组的解：
+                                               
+                           l11    l12    · · ·   l1p       b1          l1Y
+                                                           b2    l2Y            l21    l22    · · ·   l2p                                        · · ·    · · ·    · · ·            ... =           ... 
+                           lp1   lp2    · · ·   lpp       bp          lpY
+
+   而
+
+                         b0 = ¯Y −b1¯x1 −b2¯x2 −· · · −bp¯xp
+
+   这k + 1 个方程组成的方程组叫做正规方程。
+   可以证明，最小二乘估计一定存在，而且b0, b1, . . . , bp 是最小二乘
+   估计的充分必要条件为满足正规方程。</pre>
+<div class="slide-sep" id="slide-61"><span class="no">SLIDE 061</span><span class="line"></span></div><pre class="slide-pre">最小二乘法
+
+   当如下矩阵
+                          
+                          1   x11  x12    · · ·   x1p
+             
+                                       1   x21  x22    · · ·   x2p 
+               · · ·    · · ·    · · ·      
+                          1   xn1  xn2   · · ·  xnp
+
+   为满秩矩阵（要求n &gt; p + 1，满秩指列满秩）时正规方程的解唯
+   一，所以最小二乘估计唯一。</pre>
+<div class="slide-sep" id="slide-62"><span class="no">SLIDE 062</span><span class="line"></span></div><pre class="slide-pre">平方和分解公式
+
+   平方和分解公式：
+
+      Xn
+              lYY =    (Yt −¯Y)2 = Q + U
+                       t=1
+      Xn
+         Q =    (Yt −ˆYt)2 (残差平方和)
+                     t=1
+      Xn
+         U =     (ˆYt −¯Y)2 (回归平方和)
+                     t=1
+          = ˆb1l1Y + ˆb2l2Y + · · · + ˆbplpY
+                    ˆYt = ˆb0 + ˆb1xt1 + ˆb2xt2 + · · · + ˆbpxtp,  t = 1, 2, . . . , n</pre>
+<div class="slide-sep" id="slide-63"><span class="no">SLIDE 063</span><span class="line"></span></div><pre class="slide-pre">σ2 的无偏估计
+
+    可以证明：Q/σ2 ∼χ2(n −p −1)，所以
+
+                        E(Q/σ2) = n −p −1
+
+                                1
+                   E         = σ2                          n −p −1Q
+
+   记
+
+                                       1
+                           S2 = ˆσ2 =                               n −p −1Q
+
+      S2 为σ2 的无偏估计，称之为多元回归模型的样本方差。</pre>
+<div class="slide-sep" id="slide-64"><span class="no">SLIDE 064</span><span class="line"></span></div><pre class="slide-pre">回归方程检验
+
+   最小二乘估计总存在，所以不管Y 和x1, x2, · · · , xp 之间有没有线
+   性相关关系总能建立回归方程。
+
+   必须检验线性相关关系是否成立，转化为假设检验问题：
+
+       H0 : b1 = b2 = · · · = bp = 0   v.s  H1 : b1, · · · , bp 至少一个非零
+
+   的检验。
+    当H0 成立时，模型中不出现自变量x1, x2, . . . , xp，所以没有线性
+   相关关系。
+    当H0 不成立时，Y 与x1, x2, . . . , xp 有线性相关关系。</pre>
+<div class="slide-sep" id="slide-65"><span class="no">SLIDE 065</span><span class="line"></span></div><pre class="slide-pre">回归方程检验
+
+   考虑如下检验统计量
+
+                              U/p
+                     F =
+                            Q/(n −p −1)
+
+    在H0 下F ∼F(p, n −p −1)。
+   给定检验水平α 后查F(p, n −p −1) 的临界值表得上α 分位点
+      Fα(p, n −p −1)。
+   计算F 的值后，当且仅当F &gt; Fα(p, n −p −1) 时拒绝H0，认为Y
+     与x1, x2, . . . , xp 有线性相关关系，也称回归方程显著。
+   若F 的观测值为v，可以计算检验的p-值
+
+                             p = P(F &gt; v)
+
+   其中F 为服从F(p, n −p −1) 分布的随机变量，当且仅当p-值小于
+     α 时拒绝H0。</pre>
+<div class="slide-sep" id="slide-66"><span class="no">SLIDE 066</span><span class="line"></span></div><pre class="slide-pre">因素主次的判别
+
+   多元回归时，即使能否定H0 : b1 = b2 = · · · = bp = 0，仍然有可能
+   一部分自变量与Y 没有线性相关关系。
+   或者，虽然某自变量xi 与Y 有线性相关关系，但是其它自变量能
+   够代表它，所以xi 也不需要出现在模型中。
+   另外，即使部分自变量都是在模型中有意义的，也会有因素主次之
+   分。</pre>
+<div class="slide-sep" id="slide-67"><span class="no">SLIDE 067</span><span class="line"></span></div><pre class="slide-pre">部分变量系数的检验
+
+   对两个回归模型
+
+        Y ∼β0 + β1x1 + · · · + βk0xk0
+        Y ∼β0 + β1x1 + · · · + βk0xk0 + βk0+1xk0+1 + · · · + βk1xk1
+
+   如果把第一个模型作为出发点，第二个模型在第一个模型的基础上增加
+    了k1 −k0 个变量，可以考虑检验问题
+
+                  H0 : βk0+1 = βk0+2 = · · · = βk1 = 0
+                  H1 : βk0+1, · · · , βk1至少有一个系数非零
+
+   定义
+
+                 (RSS0 −RSS1)/(k0 −k1)
+          F =                    ∼F(k1 −k0, n −k1 −1)
+                   RSS1/(n −k1 −1)
+
+    其中RSS0 是具有k0 + 1 个参数(即k0 个自变量) 的简单模型的残差
+    平方和，RSS1 是在简单模型下增加了k1 −k0 个变量后模型的残差平
+   方和。该统计量可以用来进行检验</pre>
+<div class="slide-sep" id="slide-68"><span class="no">SLIDE 068</span><span class="line"></span></div><pre class="slide-pre">单变量回归系数检验
+
+   考虑检验问题
+                         Hi0 : βi = 0 ←Hi1 : βi̸ = 0
+    如果误差ϵi 独立同分布ϵi ∼N(0, σ2), 则在Hi0 下，
+         
+                     Pi                   Fi =              ∼F(1, N −p −1)             RSS/(N −p −1)
+                  √
+                                ˆβi/   vii                   ti = p            ∼t(N −p −1)
+                     RSS/(N −p −1)
+
+    其中Fi 的分子是偏回归平方和，是全部变量的回归平方和与去掉
+    第i 个变量之后的回归平方和的差。可以证明：
+
+                       Pi = ˆβ2i /vii = Reg.SS −Reg.SS(i)
+
+          vii 是矩阵L = (lij)−1 的第i 个对角元。</pre>
+<div class="slide-sep" id="slide-69"><span class="no">SLIDE 069</span><span class="line"></span></div><pre class="slide-pre">偏回归平方和
+
+   在平方和分解中，回归平方和U 代表了所有p 个自变量的作用。
+   为了研究某个自变量xi 的贡献，从原来的数据中建立Y 对除去该
+    自变量xi 之后的p −1 个自变量的回归模型，得到一个回归平方和
+        U(i). 可以证明一定有U(i) ≤U。
+   称
+
+                                      ui = U −U(i)
+
+     为x1, x2, . . . , xp 中xi 的偏回归平方和。
+   注意偏回归平方和都是在一个变量集合的前提下讨论的，集合不一
+    样ui 代表的意义是不一样的。</pre>
+<div class="slide-sep" id="slide-70"><span class="no">SLIDE 070</span><span class="line"></span></div><pre class="slide-pre">偏回归平方和的计算
+
+        ui 的计算不需要真的重新拟合回归模型，而是有公式
+
+                                                               ˆb2i
+                                         ui =
+                                                          vii
+
+     其中vii 为
+
+                        L = (lij)p×p
+
+   的逆矩阵中的第i 个主对角线元素。
+   为了检验H0 : bi = 0，可以用统计量
+
+                                               ui
+                                    Fi =
+                                      S2
+
+   可以证明，在H0 下Fi ∼F(1, n −p −1)。</pre>
+<div class="slide-sep" id="slide-71"><span class="no">SLIDE 071</span><span class="line"></span></div><pre class="slide-pre">单个自变量的检验
+
+    设Fi 的观测值为v，则
+
+                             p = P(F &gt; v)
+
+    (其中F 为F(1, n −p −1) 分布随机变量) 是检验的p 值。
+   当p 值小于0.05 时称变量xi 是显著的。
+   当p 值小于0.01 时称变量xi 是高度显著的。
+    当Fi 的值很小时，应该从回归方程中剔除自变量xi。
+    注意：当xi 不显著时，可能有两种原因：
+       ▶xi 对Y 没有线性的影响；
+       ▶xi 对Y 有线性的影响，但存在其它的自变量能够代替xi 对Y 施加
+     相同的影响。
+
+   即使回归方程显著，所有自变量显著，也不能断言模型就是符合实
+   际的，还可能有各种模型设定错误或缺陷（类似一元回归时所述）。</pre>
+<div class="slide-sep" id="slide-72"><span class="no">SLIDE 072</span><span class="line"></span></div><pre class="slide-pre">多元回归的计算
+
+   各统计软件都可以很容易地计算多元回归。
+   比如，在R 软件中输入了自变量x1，x2 和因变量y 后，只要用
+
+        1 &gt;lm1 &lt;−lm(y ~ x1 + x2 )
+        2 &gt;summary( lm1 )
+        3 &gt;plot ( lm1 )
+
+   就可以得到回归结果并绘制回归诊断图形。</pre>
+<div class="slide-sep" id="slide-73"><span class="no">SLIDE 073</span><span class="line"></span></div><pre class="slide-pre">多元回归实例：模拟数据
+
+   随机生成有一定相关性的变量，将其合并在一起作为设计矩阵；给定变
+   量的系数，采用回归模型生成数据。
+     采用scale 函数对x 和Y 都进行标准化。
+
+   1 &gt; p=6
+   2 &gt; n=100
+   3 &gt;l i b r a r y (MASS)
+   4 &gt;Sigma1&lt;−matrix ( c ( 1 , 0 . 3 , 0 . 3 , 1 ) , 2 , 2 )
+   5 &gt;Sigma2&lt;−matrix ( c (1 , −0.5 , −0.5 ,1) ,2 ,2)
+   6 &gt; x1&lt;−mvrnorm(n , rep (0 ,2) , Sigma1 )
+   7 &gt; x2&lt;−mvrnorm(n , rep (0 ,2) , Sigma2 )
+   8 &gt; x3=matrix ( rnorm (n∗(p−4)) , ncol=p−4)
+   9 &gt; x=cbind (x1 , x2 , x3 )
+  10 &gt;  s c a l e (x , center=T, s c a l e=T)
+  11 &gt; beta=c (0.15 ,0.25 , −0.30 , rep (0 ,3))
+  12 &gt; y=x%∗%beta+rnorm (n , sd =0.5)
+  13 &gt; y=s c a l e (y)
+  14 &gt; data = data . frame (y = y ,  x ) ;</pre>
+<div class="slide-sep" id="slide-74"><span class="no">SLIDE 074</span><span class="line"></span></div><pre class="slide-pre">多元回归R 实例
+
+    在多元回归分析之前，最好是检查各变量之间的相关性，采用cor() 函数可
+   以给出变量之间的相关系数；
+   同时，最好将不同变量之间的关系用散点图进行可视化，采用car 包中的
+       scatterplotMatrix() 实现。
+   为了方便回归分析，原矩阵数据转换成数据框方便进行回归处理。
+
+   1 &gt; options ( d i g i t s =1)
+   2 &gt; cor ( data )
+   3            y     X1    X2    X3     X4     X5     X6
+   4   y    1.00   0.282   0.41  −0.46   0.221   0.096   0.024
+   5  X1  0.28   1.000   0.23   0.07  −0.004 −0.068   0.009
+   6  X2  0.41   0.225   1.00  −0.18   0.144   0.059  −0.132
+   7  X3 −0.46   0.068  −0.18   1.00  −0.489 −0.100 −0.058
+   8  X4  0.22  −0.004   0.14  −0.49   1.000   0.006   0.034
+   9  X5  0.10  −0.068   0.06  −0.10   0.006   1.000  −0.211
+  10  X6  0.02   0.009  −0.13 −0.06   0.034  −0.211   1.000
+  11 &gt;
+  12 &gt;   l i b r a r y ( car )
+  13 &gt; scatterplotMatrix ( states  , spread=FALSE,   l t y . smooth=2,
+  14  + main=” Scatter ␣Plot␣Matrix” )</pre>
+<div class="slide-sep" id="slide-76"><span class="no">SLIDE 076</span><span class="line"></span></div><pre class="slide-pre">模拟数据上的回归
+
+   1 &gt;  l m f i t&lt;−lm(y~ . ,  data = data ) ;
+   2 &gt; summary( l m f i t )
+   3  Call :
+   4   lm( formula = y ~   . ,  data = data )
+   5   Residuals :
+   6   Min      1Q  Median      3Q     Max
+   7   −1.7291 −0.6083 −0.0542   0.41 61  2.2755
+   8  C o e f f i c i e n t s :
+   9   Estimate Std .  Error  t value Pr(&gt;| t | )
+  10    ( Intercept )   0.00267     0.08116     0.03    0.9738
+  11  X1            0.25783     0.08683     2.97    0.0038 ∗∗
+  12  X2            0.30276     0.09166     3.30    0.0014 ∗∗
+  13  X3           −0.41453     0.09180    −4.52   1.8 e−05 ∗∗∗
+  14  X4           −0.03605     0.10561    −0.34    0.7336
+  15  X5            0.05878     0.07780     0.76    0.4519
+  16  X6            0.04695     0.08106     0.58    0.5639
+  17  −−−
+  18   S i g n i f .  codes :   0 ‘∗∗∗’ 0.001 ‘∗∗’  0.01 ‘ ∗’  0.05 ‘ . ’  0.1 ‘
+  19   Residual standard  error :  0.8 on 93 degrees  of freedom
+  20   Multiple R−squared :   0.385 ,      Adjusted R−squared :   0.346
+  21  F−s t a t i s t i c :  9.72 on 6 and 93 DF,  p−value :  2.72 e−08</pre>
+<div class="slide-sep" id="slide-77"><span class="no">SLIDE 077</span><span class="line"></span></div><pre class="slide-pre">多元回归R 实例
+
+     命令confint() 可以给出各个回归系数的置信区间。如果区间包含
+        0, 说明的该参数不是显著非0.
+   对于上面的模拟数据，可以看出前三个变量显著影响，其它两个变
+   量没有影响。
+
+  1 &gt; confint ( l m f i t )
+  2   2.5 % 97.5 %
+  3    ( Intercept ) −0.16     0.2
+  4  X1            0.09     0.4
+  5  X2            0.12     0.5
+  6  X3           −0.60    −0.2
+  7  X4           −0.25     0.2
+  8  X5           −0.10     0.2
+  9  X6           −0.11     0.2
+ 10 &gt;</pre>
+<div class="slide-sep" id="slide-78"><span class="no">SLIDE 078</span><span class="line"></span></div><pre class="slide-pre">多元回归R 实例: 回归诊断图
+
+  1 &gt; par (mfrow=c (2 ,2))
+  2 &gt; plot ( l m f i t )</pre>
+<div class="slide-sep" id="slide-79"><span class="no">SLIDE 079</span><span class="line"></span></div><pre class="slide-pre">多元回归R 实例: 回归诊断图
+
+   检验自变量与因变量是否有线性关系：如果散点看不出什么规律，
+   则表示线性关系良好，若有明显关系，则说明非线性关系明显(左
+   上交图)。
+   残差基本呈正态分布：QQ 图(右上角图)
+   残差的方差是否随均值变化而发生变化(左下角图)；
+   右下角图主要是针对异常点的检验。</pre>
+<div class="slide-sep" id="slide-80"><span class="no">SLIDE 080</span><span class="line"></span></div><pre class="slide-pre">例2.1（广告策略）
+
+   例2.1（广告策略）研究广告费用x 与纯利润y 之间的关系，以
+   确定最佳的广告策略。
+
+   数据：
+        x    1      1      2      2      2      3
+       y  14.80  15.90  20.20  20.00  18.55  22.20
+        x    3      4      4      4      5      5
+       y  20.90  21.00  18.30  20.70  16.10  14.75
+   试找出y 与x 的相关关系是并确定最优的广告策略。</pre>
+<div class="slide-sep" id="slide-81"><span class="no">SLIDE 081</span><span class="line"></span></div><pre class="slide-pre">例2.1（广告策略）
+
+   画出散点图：
+
+   可以看出y 与x 不是线性关系。</pre>
+<div class="slide-sep" id="slide-82"><span class="no">SLIDE 082</span><span class="line"></span></div><pre class="slide-pre">例2.1（广告策略）
+
+   最简单的非线性关系是一元二次多项式，设
+
+                   Y = b0 + b1x + b2x2 + ε
+
+   其中ε 是随机项。
+    若令x1 = x, x2 = x2，则方程化为
+
+                   Y = b0 + b1x1 + b2x2 + ε
+
+   但是，在多项式回归时为了避免共线性问题，令
+
+                           x1 =x                    x2 =(x −3)2
+
+   用统计软件计算得
+
+                               ˆY =21.26 + 0.07045x −1.504(x −3)2
+                         =7.627 −9.094x −1.504x2
+                     S =0.9788
+                  F =35.08,  p 值&lt; 0.0001</pre>
+<div class="slide-sep" id="slide-83"><span class="no">SLIDE 083</span><span class="line"></span></div><pre class="slide-pre">为了求ˆY 的最大值（纯利润最大值），求导得
+
+                              −9.093
+                          x =        = 3.02
+                            2 × (−1.504)
+
+   时达到最大值。</pre>
+<div class="slide-sep" id="slide-84"><span class="no">SLIDE 084</span><span class="line"></span></div><pre class="slide-pre">例2.2（生理节律模型）
+
+   例2.2（生理节律模型）为了测定一个人在24 小时内的生理节律（例如
+   血压如何随时间变化），一些学者提出了如下模型：
+
+                                        f(t) = M + A cos(ωt + ϕ)
+
+   其中M 是基准值，A 是振幅，ϕ 是相位，ω 是角频率（周期T = 2π/ω）。
+   问：设有观测值
+
+                           Yj = f(tj) + εj,  j = 1, 2, . . . , n
+
+    这里tj 是第j 个观测时刻，ε1, ε2, · · · , εn 是相互独立的随机项，
+         εj ∼N(0, σ2)(σ2 未知)。
+   如何估计M, A, ϕ(0 ≤ϕ &lt; 2π)?</pre>
+<div class="slide-sep" id="slide-85"><span class="no">SLIDE 085</span><span class="line"></span></div><pre class="slide-pre">例2.2（生理节律模型）
+
+   解模型是非线性的，设法转换为线性。
+
+   易见
+
+              Yj =M + A cos ϕ · cos(ωtj) −A sin ϕ · sin(ωtj) + εj
+
+   记
+
+                         xj = cos(ωtj),                  zj = sin(ωtj)
+                β =A cos ϕ,             γ = −A sin ϕ
+
+   则
+
+                  Yj = M + βxj + γzj + εj, (j = 1, 2, . . . , n)
+
+   化为线性模型。</pre>
+<div class="slide-sep" id="slide-86"><span class="no">SLIDE 086</span><span class="line"></span></div><pre class="slide-pre">例2.2（生理节律模型）
+
+   计算正规方程中各项：
+
+     Xn         Xn
+                l11 =    (xj −¯x)2,                 l22 =     (zj −¯z)2
+                    j=1                              j=1
+     Xn
+                l12 =    (xj −¯x)(zj −¯z)
+                    j=1
+     Xn         Xn
+             l1Y =    (xj −¯x)(Yj −¯Y),      l2Y =     (zj −¯z)(Yj −¯Y)
+                    j=1                              j=1</pre>
+<div class="slide-sep" id="slide-87"><span class="no">SLIDE 087</span><span class="line"></span></div><pre class="slide-pre">解正规方程得
+
+                         −l12l2Y            + l11l2Y                       ˆβ =l22l1y             ,                ˆγ =−l12l1Y
+                            l11l22 −l212                       l11l22 −l212
+        M =¯Y −ˆβ¯x −ˆγ¯z
+
+   反推得到原始模型参数估计
+          q
+                       ˆA =   ˆβ2 + ˆγ2                 ˆϕ = Arg(ˆβ −iˆγ)
+
+    (这里i 表示虚数单位，ˆϕ 是平面直角坐标系中坐标为(ˆβ, ˆγ) 的点的
+    辐角)</pre>
+<div class="slide-sep" id="slide-88"><span class="no">SLIDE 088</span><span class="line"></span></div><pre class="slide-pre">例2.2（生理节律模型）
+
+   检验Y 与t 是否有指定的非线性关系，可检验H0 : A = 0，等同于
+   检验
+
+                          H0 : β = γ = 0
+
+   仍使用统计量
+
+                              U/2
+                      F =
+                             Q/(n −3)
+
+     取F(2, n −3) 的右侧α 水平临界值λ，当且仅当F &gt; λ 时拒绝H0，
+   认为回归方程显著。</pre>
+<div class="slide-sep" id="slide-89"><span class="no">SLIDE 089</span><span class="line"></span></div><pre class="slide-pre">例2.2（生理节律模型）
+    实际中tj 一般是等间隔的，
+
+                                                     j −1
+                                                 tj =         ,  j = 1, 2, · · · , n
+                              n
+
+   且ω = 2π(周期为1)，常用n = 24 或n = 12。
+   这时公式可以化简：
+
+       Xn  Xn
+                                   xj =    cos(ωtj) = 0
+                          j=1      j=1
+       Xn  Xn
+                                      zj =    sin(ωtj) = 0
+                          j=1      j=1
+       Xn  Xn
+                                 xjzj =    cos(ωtj) sin(ωtj) = 0
+                         j=1       j=1
+       Xn  Xn−1 1 + cos(2kθ)   n       2π
+                             x2j =          =      θ =
+                                     2        2        n
+                          j=1     k=0
+       Xn
+                               z2j =n
+                             2
+                          j=1</pre>
+<div class="slide-sep" id="slide-90"><span class="no">SLIDE 090</span><span class="line"></span></div><pre class="slide-pre">例2.2（生理节律模型）
+
+   于是得
+
+                                ˆM =¯Y
+            Xn
+                                              ˆβ =1    xjYj
+                             n
+                                          j=1
+            Xn
+                                                       ˆγ =1     zjYj
+                             n
+                                          j=1
+                                      nˆA2/2
+                      F =
+                              Q/(n −3)</pre>
+<div class="slide-sep" id="slide-91"><span class="no">SLIDE 091</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 一元线性回归
+
+   2 多元线性回归
+
+   3 逻辑斯蒂(Logistic) 回归</pre>
+<div class="slide-sep" id="slide-92"><span class="no">SLIDE 092</span><span class="line"></span></div><pre class="slide-pre">二值因变量的问题
+
+   经典线性回归分析中因变量和自变量都是连续取值的。
+
+   实际工作中经常需要处理因变量为二分类值的情况。
+   比如，x 表示一个家庭年收入，Y = 1 表示该家庭在某段时间购买
+   某种耐用消费品（如汽车），Y = 0 表示不购买。
+    研究P(Y = 1) 与x 的关系。
+   更一般地，若随机变量Y 只取值0 或1，有若干个变量
+        x1, x2, . . . , xp 影响Y 的取值，关心P(Y = 1) 如何依赖于
+        x1, x2, . . . , xp。</pre>
+<div class="slide-sep" id="slide-93"><span class="no">SLIDE 093</span><span class="line"></span></div><pre class="slide-pre">优比和logit 函数
+
+   对0 &lt; P(Y = 1) &lt; 1，有  P(Y=1)  ∈(0, ∞) 为P(Y = 1) 的严格单                               1−P(Y=1)
+   调递增函数， P(Y=1) 叫做发生比或优比(odds ratio)。                    1−P(Y=1)
+   定义函数
+
+                          P(Y = 1)
+             logit(P(Y = 1)) = ln              0 &lt; P(Y = 1) &lt; 1                              1 −P(Y = 1),
+
+     则logit(P(Y = 1)) ∈(−∞, ∞) 是P(Y = 1) 的严格单调递增函数,
+     叫做logit 函数。</pre>
+<div class="slide-sep" id="slide-94"><span class="no">SLIDE 094</span><span class="line"></span></div><pre class="slide-pre">逻辑斯蒂回归模型
+
+   设因变量和自变量间的关系为
+
+               Xp
+                        logit(P(Y = 1)) = β0 +     βixi              (3.1)
+                                                    i=1
+
+    其中β0, β1, . . . , βp 是常数，这时称二分类变量Y 与自变量
+        x1, x2, · · · , xp 的关系符合逻辑斯蒂回归模型。
+     易见(3.1) 等同于
+                                Pp
+                                       exp(β0 +   i=1 βixi)           P(Y = 1|x1, x2, . . . , xp) =         Pp
+                                    1 + exp(β0 +   i=1 βixi)</pre>
+<div class="slide-sep" id="slide-95"><span class="no">SLIDE 095</span><span class="line"></span></div><pre class="slide-pre">逻辑斯蒂回归参数估计
+
+     模型(3.1) 中的常数β0, β1, · · · , βp 通常是未知的，需要从数据中估
+   计。这个模型中没有方差项。
+   下面只考虑k = 1，即只有一个自变量的情形，用x 表示x1。
+       (3.1) 化为
+
+                       P(Y = 1)
+                            ln           =β0 + β1x                (3.2)
+                          1 −P(Y = 1)
+
+     令p(x) = P(Y = 1|x)，则
+
+                                  exp(β0 + β1x)
+                            p(x) =                                     (3.3)
+                               1 + exp(β0 + β1x)
+
+   参数估计可以用最大似然法和最小二乘法。</pre>
+<div class="slide-sep" id="slide-96"><span class="no">SLIDE 096</span><span class="line"></span></div><pre class="slide-pre">最大似然估计
+
+    设数据为(xi, yi), i = 1, 2, . . . , n。
+   则
+
+                P(Y = yi|xi) = [p(xi)]yi[1 −p(xi)]1−yi
+
+    观测值(xi, yi), i = 1, 2, . . . , n 对应的似然函数为
+
+            Yn
+                     L(β0, β1) =    [p(xi)]yi[1 −p(xi)]1−yi
+                                    i=1
+
+   对数似然函数为
+
+         Xn     Xn
+               ln L(β0, β1) =    yi(β0 + β1xi) −    ln(1 + eβ0+β1xi)
+                              i=1                 i=1</pre>
+<div class="slide-sep" id="slide-97"><span class="no">SLIDE 097</span><span class="line"></span></div><pre class="slide-pre">最大似然估计
+
+   令一阶偏导数都等于零的似然方程组
+
+        Xn          eβ0+β1x
+                                        yi −          =0
+                                 1 + eβ0+β1x
+                              i=1
+        Xn          eβ0+β1x
+                                      yi −                  xi =0
+                                1 + eβ0+β1x
+                            i=1
+
+      若(ˆβ0, ˆβ1) 是似然方程组的根且x1, x2, . . . , xn 不全相等，则似然方
+    程组的根是惟一的，而且(ˆβ0, ˆβ1) 是L(β0, β1) 的最大值点从而是模
+   型参数的最大似然估计。
+   可以证明ln L(β0, β1) 是二元严格凹函数。
+   似然方程组有时无解，如所有yi 都等于1 时。</pre>
+<div class="slide-sep" id="slide-98"><span class="no">SLIDE 098</span><span class="line"></span></div><pre class="slide-pre">加权最小二乘估计
+
+   数据有特殊要求。
+   设x = xi 时共有ni 次观测，ni 较大，其中事件{Y = 1} 发生了γi
+    次(i = 1, 2, . . . , m)（x1, x2, . . . , xm) 两两不同）。
+   用
+
+                                              γi + 0.5
+                                         zi = ln                                  (3.4)
+                                         ni −γi + 0.5
+
+    作为ln  p(xi) 的估计值(i = 1, 2, . . . , m)。                 1−p(xi)
+   令
+
+                              (ni + 1)(ni + 2))
+                        νi =                             (i = 1, 2, . . . , m)      (3.5)
+                           ni(γi + 1)(ni −γi + 1)
+       Xm                         1
+              ˜Q(β0, β1) =        (zi −β0 −β1xi)2
+                                  νi
+                           i=1</pre>
+<div class="slide-sep" id="slide-99"><span class="no">SLIDE 099</span><span class="line"></span></div><pre class="slide-pre">使˜Q(β0, β1) 达到最小值的˜β0, ˜β1 称为β0, β1 的加权最小二乘估计。
+   可以证明加权最小二乘估计存在且惟一。
+
+   令两个一阶偏导数都等于零的方程组
+
+         Xm   Xm  Xm                             1            xi          zi
+                        β0    + β1    =
+                                        νi            νi         νi
+                                i=1         i=1       i=1
+        Xm                                       xi  Xm  x2i Xm  xizi
+                       β0    + β1    =
+                                     νi            νi          νi
+                              i=1         i=1       i=1</pre>
+<div class="slide-sep" id="slide-100"><span class="no">SLIDE 100</span><span class="line"></span></div><pre class="slide-pre">记
+
+        Xm       Xm                          1                              xi
+                             l1 =          ,                    l2 =
+                                    νi                             νi
+                            i=1                        i=1
+        Xm  x2i      Xm  xizi
+                             l3 =                             l4 =
+                                    νi                             νi
+                            i=1                        i=1
+        Xm                                        zi
+                             l5 =
+                                    νi
+                            i=1
+
+   则
+
+                                       −l2l4                                              ˜β0 =l5l3                              (3.6)
+                                                   l1l3 −l22
+                                       −l2l5                                              ˜β1 =l1l4                              (3.7)
+                                                   l1l3 −l22</pre>
+<div class="slide-sep" id="slide-101"><span class="no">SLIDE 101</span><span class="line"></span></div><pre class="slide-pre">加权最小二乘法的理由
+
+   应该用    γi 作为   p(xi) 的估计，为避免分子和分母出现零，做连
+                 ni−γi        1−p(xi)
+   续型修正变成 ni−γi+0.5。γi+0.5
+   可以证明，
+
+                                              γi + 0.5
+                                         zi = ln
+                                         ni −γi + 0.5
+
+   近似服从正态分布
+
+                                 p(xi)          1
+             N  ln                          1 −p(xi), nip(xi)[1 −p(xi)]
+
+    利用(3.2)，有
+
+                               zi = β0 + β1xi + εi,  i = 1, 2, . . . , m
+
+   其中ε 近似服从N(0, νi)。</pre>
+<div class="slide-sep" id="slide-102"><span class="no">SLIDE 102</span><span class="line"></span></div><pre class="slide-pre">令
+
+                                    1
+                                                                  ˜εi = √νi εi
+
+   则
+
+                  1      1
+                √νi zi = √νi (β0 + β1xi) + ˜εi, i = 1, 2, . . . , n
+
+     其中˜ε1, ˜ε2, . . . , ˜εn 的方差相等，仿照最小二乘法思想令
+
+        Xm                               2                           1      1
+                         √νi zi − √νi (β0 + β1xi)
+                           i=1
+
+    达到最小，即˜Q(β0, β1) 达到最小。</pre>
+<div class="slide-sep" id="slide-103"><span class="no">SLIDE 103</span><span class="line"></span></div><pre class="slide-pre">例3.1（社会调查）
+
+   例3.1（社会调查）一个人在家是否害怕生人来？
+   研究人的文化程度对此问题的影响。
+   因变量Y = 1 表示害怕，0 表示不害怕。
+   自变量x 是文化程度，x1 = 0 表示文盲，x2 = 1 表示小学，x3 = 2
+    表示中学，x4 = 3 表示大专以上。
+   根据一项社会调查有如下数据：
+             自变量(x) 不害怕人数 害怕人数
+                        0          11          7
+                        1          45         32
+                        2          664        422
+                        3          168         72</pre>
+<div class="slide-sep" id="slide-104"><span class="no">SLIDE 104</span><span class="line"></span></div><pre class="slide-pre">逻辑斯蒂回归模型
+
+   用逻辑斯蒂回归模型分析。用p(x) 表示文化程度为x 的人害怕生
+   人的概率。设模型
+
+                                  p(x)
+                               ln     = β0 + β1x
+                            1 −p(x)
+
+   用加权最小二乘法估计β0, β1。
+    计算得z1 = −0.3847, z2 = −0.3269, z3 = −0.4515, z4 = −0.8425,
+       ν1 = 0.2199, ν2 = 0.0527, ν3 = 0.00387, ν4 = 0.0197。
+     用(3.6) 和(3.7) 得˜β0 = 0.013, β1 = −0.25。
+   回归方程为
+
+                               p(x)
+                            ln       ≈0.013 −0.25x
+                          1 −p(x)
+
+   可见文化程度越高，害怕生人的概率越低。</pre>
+<div class="slide-sep" id="slide-105"><span class="no">SLIDE 105</span><span class="line"></span></div><pre class="slide-pre">在统计软件中计算逻辑斯蒂回归
+
+   一般用统计软件计算逻辑斯蒂回归。
+   如上例的R 程序：
+
+         1 &gt;x &lt;−0:3
+         2 &gt;n1 &lt;−c (11 , 45 , 664 , 168)
+         3 &gt;n0 &lt;−c (7 ,  32 , 422 ,  72)
+         4 &gt;y &lt;−cbind (n1 , n0 )
+         5 &gt;glm1 &lt;−glm (y ~ x ,  family=binomial )
+         6 &gt;print (summary( glm1 ))
+         7  Call :
+         8   glm ( formula = y ~ x ,  family = binomial )
+         9  C o e f f i c i e n t s :
+        10   Estimate Std .  Error  z value Pr(&gt;|z | )
+        11    ( Intercept ) 0.001297    0.228175    0.006     0.995
+        12   x            0.244600    0.106777    2.291     0.022  ∗
+        13  −−−
+        14   S i g n i f .  codes :   0 ‘ ∗∗∗’ 0.001 ‘ ∗∗’  0.01 ‘ ∗’  0.05 ‘ . ’  0.1 ‘ ’
+        15    ( Dispersion parameter   f o r  binomial  family taken  to be  1)
+        16   Null deviance :  7.3453  on 3  degrees  of freedom
+        17   Residual deviance :  2.0611  on 2  degrees  of freedom
+        18  AIC :  27.307
+        19   Number  of  Fisher  Scoring   i t e r a t i o n s :  3
+        20 &gt;</pre></div>
+  <div class="file-note">
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
+  内容文件 课件/C69_第七章回归课件.txt · 元数据 v1.0 · 更新 2026年11月9日
+</div>
+  <div class="content-actions"><button class="action-btn" type="button" data-fav="C69"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏与错因只保存在本机浏览器</span></div>
+</article>
+      <a class="chapter-banner" href="3.7.0.html"><span class="bn-label">本章练习</span><span class="bn-text">读完第七章的材料，到练习核对里先做后对，解析末尾回链讲解编号。</span><span class="bn-arrow">3.7.0 →</span></a><section class="related-card">
+  <div class="related-head"><h3>相关条目</h3><a class="btn btn-ghost btn-sm" href="2.7.0.html">本章列表 →</a></div>
+  <div class="related-list"><p class="related-empty">本页暂无关联条目。可返回本章列表或使用检索继续查找。</p></div>
+</section><nav class="pager" aria-label="翻页"><a class="prev" href="2.7.1.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  回归分析</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
+    </div>
+    
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.png" alt="">
+        <div>
+          <div class="name">概有数</div>
+          <p>北京大学《概率统计（B）》学习网站。把教材、公开课件、公式附表与往年题，按课程本身的章节收在一起。</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>四个模块</h4>
+        <ul>
+          <li><a href="../pages/1.0.0.html">课程定位</a></li>
+          <li><a href="../pages/2.1.0.html">资源学习</a></li>
+          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/4.0.0.html">个人记录</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程资料</h4>
+        <ul>
+          <li><a href="../pages/2.0.3.html">教材解析文本</a></li>
+          <li><a href="../pages/2.0.4.html">公式汇编</a></li>
+          <li><a href="../pages/2.0.5.html">教材附表</a></li>
+          <li><a href="../pages/1.0.7.html">页面用词对照</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程信息</h4>
+        <p>教材：《概率统计讲义》第三版<br>学期：2026 至 2027 学年第一学期<br>课件：2026 年秋季公开课<br>制作：第 1 小组「元组」</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span>元组 · 看见世界的不确定性</span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
+    </div>
+  </div>
+</footer>
+<button class="back-top" id="back-top" type="button" aria-label="回到顶部">↑</button>
+<script>window.GYS_BASE='../';</script>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

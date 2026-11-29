@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>检索结果页 · 概有数</title>
+<meta name="description" content="按关键词检索并按章节、知识点、内容类型、难度、适用对象筛选，结果以标题、摘要、来源、学期展示。">
+<meta name="theme-color" content="#04306b">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body class="">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a class="brand" href="index.html" aria-label="概有数 首页">
+        <img src="assets/img/logo.png" alt="概有数标志">
+        <span class="brand-name">概有数</span>
+        <span class="brand-slogan">看见世界的不确定性</span>
+      </a>
+      <div class="header-tools">
+        <div class="search-mini">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <form action="search.html" role="search">
+            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <kbd>/</kbd>
+          </form>
+        </div>
+        <div id="user-slot"></div>
+      </div>
+    </div>
+    <nav class="header-nav" aria-label="主导航">
+      <a href="index.html" class="">首页 <span class="no">00</span></a><a href="pages/1.0.0.html" class="m-locate">课程定位 <span class="no">01</span></a><a href="pages/2.1.0.html" class="m-resource">资源学习 <span class="no">02</span></a><a href="pages/3.1.0.html" class="m-practice">练习核对 <span class="no">03</span></a><a href="pages/4.0.0.html" class="m-record">个人记录 <span class="no">04</span></a><a href="search.html" class="" aria-current="page">检索 <span class="no">⌕</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page-wrap">
+<div class="container">
+  <div class="search-hero">
+    <p class="article-sec-label"><span class="cn">检索</span> SEARCH · 0.0.3</p>
+    <h1 class="page-title">先找到说法，再找到内容</h1>
+    <p class="page-lede">检索框按用词对照表中的优选术语匹配；输入口头说法时，会先提示对应的优选术语再检索。结果还可以按章节、知识点、内容类型、难度与适用对象继续收窄。</p>
+    <div class="search-panel">
+      <form class="search-form-main" id="search-form" role="search">
+        <div class="search-input-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="search-input" name="q" type="search" autocomplete="off" placeholder="输入术语、章节、知识点或内容编号，如「贝叶斯公式」「C80」" aria-label="检索内容">
+        </div>
+        <button class="btn btn-primary" type="submit">检索</button>
+      </form>
+      <div class="search-suggest"><span>试试：</span><a href="search.html?q=%E5%85%A8%E6%A6%82%E5%85%AC%E5%BC%8F">全概公式</a><a href="search.html?q=%E9%80%86%E6%A6%82%E5%85%AC%E5%BC%8F">逆概公式</a><a href="search.html?q=%E4%BA%8C%E9%A1%B9%E5%88%86%E5%B8%83">二项分布</a><a href="search.html?q=%E6%AD%A3%E6%80%81%E5%88%86%E5%B8%83">正态分布</a><a href="search.html?q=%E5%A4%A7%E6%95%B0%E5%AE%9A%E5%BE%8B">大数定律</a></div>
+      <div class="term-note" id="term-note" hidden></div>
+    </div>
+  </div>
+  <div class="list-layout">
+    <aside class="sidebar" id="filter-drawer">
+      <div id="search-facets">
+        <div class="sidebar-head"><h3>筛选</h3>
+          <button class="clear" id="search-clear" type="button">清除</button>
+          <button class="filter-drawer-close" type="button" aria-label="关闭筛选">×</button>
+        </div>
+        <div class="facet-group" style="--fc:var(--navy)"><div id="sf-chapter"></div></div>
+        <div class="facet-group" style="--fc:var(--resource)"><div id="sf-knowledge"></div></div>
+        <div class="facet-group" style="--fc:var(--practice)"><div id="sf-type"></div></div>
+        <div class="facet-group" style="--fc:var(--accent)"><div id="sf-difficulty"></div></div>
+        <div class="facet-group" style="--fc:var(--record)"><div id="sf-audience"></div></div>
+      </div>
+      <div class="checklist-tools"><button class="btn btn-primary btn-sm" id="filter-done" type="button">查看结果</button></div>
+    </aside>
+    <div class="list-main">
+      <div class="list-toolbar">
+        <div class="search-summary" id="search-summary">正在统计内容…</div>
+        <button class="btn btn-outline btn-sm filter-toggle" id="filter-toggle" type="button">筛选</button>
+      </div>
+      <div class="card-list" id="search-results"></div>
+      <noscript><div class="empty-state" style="margin-top:16px"><h3>检索需要浏览器脚本</h3>
+        <p>当前浏览器未启用脚本。公共内容仍可从资源学习与练习核对的列表页进入；个人记录功能需要脚本。</p></div></noscript>
+      <p class="search-rule">检索范围：87 条内容记录，含课件、试题、图像、音视频与拓展链接。输入内容编号可直接命中对应页面；结果按内容编号排序，术语完全匹配者优先。</p>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="assets/img/logo.png" alt="">
+        <div>
+          <div class="name">概有数</div>
+          <p>北京大学《概率统计（B）》学习网站。把教材、公开课件、公式附表与往年题，按课程本身的章节收在一起。</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>四个模块</h4>
+        <ul>
+          <li><a href="pages/1.0.0.html">课程定位</a></li>
+          <li><a href="pages/2.1.0.html">资源学习</a></li>
+          <li><a href="pages/3.1.0.html">练习核对</a></li>
+          <li><a href="pages/4.0.0.html">个人记录</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程资料</h4>
+        <ul>
+          <li><a href="pages/2.0.3.html">教材解析文本</a></li>
+          <li><a href="pages/2.0.4.html">公式汇编</a></li>
+          <li><a href="pages/2.0.5.html">教材附表</a></li>
+          <li><a href="pages/1.0.7.html">页面用词对照</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程信息</h4>
+        <p>教材：《概率统计讲义》第三版<br>学期：2026 至 2027 学年第一学期<br>课件：2026 年秋季公开课<br>制作：第 1 小组「元组」</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span>元组 · 看见世界的不确定性</span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
+    </div>
+  </div>
+</footer>
+<button class="back-top" id="back-top" type="button" aria-label="回到顶部">↑</button>
+<script>window.GYS_BASE='';</script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

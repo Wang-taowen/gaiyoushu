@@ -1,0 +1,4810 @@
+{
+ "contents": {
+  "C01": {
+   "id": "C01",
+   "title": "网站能做什么",
+   "summary": "说明修课学生如何在课程定位、资源学习、练习核对、个人记录之间完成一次学习。",
+   "keywords": [
+    "课程定位",
+    "学习路径"
+   ],
+   "knowledge": "网站使用",
+   "audience": "全体修课学生",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "说明",
+   "format": "txt",
+   "module": "课程定位",
+   "chapter": "全课程",
+   "path": "课程定位 / 全课程 / 网站能做什么",
+   "related": [
+    "C02",
+    "C06"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C01_网站能做什么.txt",
+   "inv_type": "说明",
+   "file_display": "文本/C01_网站能做什么.txt",
+   "has_body": true
+  },
+  "C02": {
+   "id": "C02",
+   "title": "教材章节与课件对照",
+   "summary": "按《概率统计讲义》第三版的章节，对照2026年秋季公开课件的讲次列出学习顺序。",
+   "keywords": [
+    "教材章节",
+    "课件"
+   ],
+   "knowledge": "课程结构",
+   "audience": "全体修课学生",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "说明",
+   "format": "txt",
+   "module": "课程定位",
+   "chapter": "全课程",
+   "path": "课程定位 / 全课程 / 教材章节与课件对照",
+   "related": [
+    "C61",
+    "C80"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C02_教材章节与课件对照.txt",
+   "inv_type": "说明",
+   "file_display": "文本/C02_教材章节与课件对照.txt",
+   "has_body": true
+  },
+  "C03": {
+   "id": "C03",
+   "title": "基础补足型学习路径",
+   "summary": "先修不足时，先补排列组合或积分，再回到当前章节的课件与教材小节。",
+   "keywords": [
+    "基础补足型",
+    "先修知识"
+   ],
+   "knowledge": "学习路径",
+   "audience": "基础补足型",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "说明",
+   "format": "txt",
+   "module": "课程定位",
+   "chapter": "全课程",
+   "path": "课程定位 / 全课程 / 基础补足型学习路径",
+   "related": [
+    "C23",
+    "C41"
+   ],
+   "order": "3",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C03_基础补足型学习路径.txt",
+   "inv_type": "说明",
+   "file_display": "文本/C03_基础补足型学习路径.txt",
+   "has_body": true
+  },
+  "C04": {
+   "id": "C04",
+   "title": "理解巩固型学习路径",
+   "summary": "从期中或期末题目进入对应章节，先独立完成，再按错因回到课件中的适用条件。",
+   "keywords": [
+    "理解巩固型",
+    "错因"
+   ],
+   "knowledge": "学习路径",
+   "audience": "理解巩固型",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "说明",
+   "format": "txt",
+   "module": "课程定位",
+   "chapter": "全课程",
+   "path": "课程定位 / 全课程 / 理解巩固型学习路径",
+   "related": [
+    "C17",
+    "C22",
+    "C42"
+   ],
+   "order": "4",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C04_理解巩固型学习路径.txt",
+   "inv_type": "说明",
+   "file_display": "文本/C04_理解巩固型学习路径.txt",
+   "has_body": true
+  },
+  "C05": {
+   "id": "C05",
+   "title": "怎样确认材料属于本课程",
+   "summary": "用教材版次、课件制作信息和试题学期，判断一份材料是否对应当前课程。",
+   "keywords": [
+    "适用学期",
+    "来源"
+   ],
+   "knowledge": "资料范围",
+   "audience": "全体修课学生",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "说明",
+   "format": "txt",
+   "module": "课程定位",
+   "chapter": "全课程",
+   "path": "课程定位 / 全课程 / 怎样确认材料属于本课程",
+   "related": [
+    "C02"
+   ],
+   "order": "5",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C05_怎样确认材料属于本课程.txt",
+   "inv_type": "说明",
+   "file_display": "文本/C05_怎样确认材料属于本课程.txt",
+   "has_body": true
+  },
+  "C06": {
+   "id": "C06",
+   "title": "从一道题目进入",
+   "summary": "按题目所属章节检索课件、教材小节、同类例题，并在完成后保存错因。",
+   "keywords": [
+    "检索",
+    "同类题"
+   ],
+   "knowledge": "网站使用",
+   "audience": "全体修课学生",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "说明",
+   "format": "txt",
+   "module": "课程定位",
+   "chapter": "全课程",
+   "path": "课程定位 / 全课程 / 从一道题目进入",
+   "related": [
+    "C44"
+   ],
+   "order": "6",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C06_从一道题目进入.txt",
+   "inv_type": "说明",
+   "file_display": "文本/C06_从一道题目进入.txt",
+   "has_body": true
+  },
+  "C07": {
+   "id": "C07",
+   "title": "第零章序言导读",
+   "summary": "概括课程信息、选用教材、参考书，以及公开课件第零章在网站中的位置。",
+   "keywords": [
+    "序言",
+    "教材"
+   ],
+   "knowledge": "序言",
+   "audience": "全体修课学生",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第零章",
+   "path": "资源学习 / 第零章 / 第零章序言导读",
+   "related": [
+    "C61",
+    "C80"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C07_第零章序言导读.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C07_第零章序言导读.txt",
+   "has_body": true
+  },
+  "C08": {
+   "id": "C08",
+   "title": "事件、古典概型与加法公式",
+   "summary": "对应教材1.1至1.4，以及课件第一章前半，说明事件运算、古典概型和概率加法公式。",
+   "keywords": [
+    "随机事件",
+    "古典概型"
+   ],
+   "knowledge": "古典概型",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第一章",
+   "path": "资源学习 / 第一章 / 事件、古典概型与加法公式",
+   "related": [
+    "C62",
+    "C25",
+    "C46"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C08_事件、古典概型与加法公式.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C08_事件、古典概型与加法公式.txt",
+   "has_body": true
+  },
+  "C09": {
+   "id": "C09",
+   "title": "条件概率、全概公式与逆概公式",
+   "summary": "对应教材1.5与1.6，说明乘法公式、独立性、全概公式和逆概公式。",
+   "keywords": [
+    "条件概率",
+    "全概公式",
+    "逆概公式"
+   ],
+   "knowledge": "逆概公式",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第一章",
+   "path": "资源学习 / 第一章 / 条件概率、全概公式与逆概公式",
+   "related": [
+    "C62",
+    "C24",
+    "C52",
+    "C55"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C09_条件概率、全概公式与逆概公式.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C09_条件概率、全概公式与逆概公式.txt",
+   "has_body": true
+  },
+  "C10": {
+   "id": "C10",
+   "title": "独立试验序列概型",
+   "summary": "对应教材1.7，说明重复独立试验中成功次数的概率，以及它与二项分布的关系。",
+   "keywords": [
+    "独立试验序列概型",
+    "二项分布"
+   ],
+   "knowledge": "独立试验序列概型",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第一章",
+   "path": "资源学习 / 第一章 / 独立试验序列概型",
+   "related": [
+    "C62",
+    "C31"
+   ],
+   "order": "3",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C10_独立试验序列概型.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C10_独立试验序列概型.txt",
+   "has_body": true
+  },
+  "C11": {
+   "id": "C11",
+   "title": "离散型随机变量",
+   "summary": "对应教材2.1与2.2，整理两点分布、二项分布、泊松分布和超几何分布的使用条件。",
+   "keywords": [
+    "二项分布",
+    "泊松分布",
+    "超几何分布"
+   ],
+   "knowledge": "离散型随机变量",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第二章",
+   "path": "资源学习 / 第二章 / 离散型随机变量",
+   "related": [
+    "C63",
+    "C48",
+    "C49"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C11_离散型随机变量.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C11_离散型随机变量.txt",
+   "has_body": true
+  },
+  "C12": {
+   "id": "C12",
+   "title": "连续型分布与分布函数",
+   "summary": "对应教材2.3与2.4，整理均匀分布、指数分布、正态分布、伽玛分布、威布尔分布，以及随机变量函数的分布。",
+   "keywords": [
+    "正态分布",
+    "分布函数"
+   ],
+   "knowledge": "正态分布",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第二章",
+   "path": "资源学习 / 第二章 / 连续型分布与分布函数",
+   "related": [
+    "C63",
+    "C47",
+    "C53",
+    "C54"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C12_连续型分布与分布函数.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C12_连续型分布与分布函数.txt",
+   "has_body": true
+  },
+  "C13": {
+   "id": "C13",
+   "title": "期望、方差与切比雪夫不等式",
+   "summary": "对应教材第三章，说明期望、方差的性质，以及切比雪夫不等式的含义。",
+   "keywords": [
+    "期望",
+    "方差",
+    "切比雪夫不等式"
+   ],
+   "knowledge": "期望与方差",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第三章",
+   "path": "资源学习 / 第三章 / 期望、方差与切比雪夫不等式",
+   "related": [
+    "C64",
+    "C32"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C13_期望、方差与切比雪夫不等式.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C13_期望、方差与切比雪夫不等式.txt",
+   "has_body": true
+  },
+  "C14": {
+   "id": "C14",
+   "title": "联合分布、独立性与二维正态",
+   "summary": "对应教材4.1与4.2，说明联合分布、边缘分布、独立性，以及二维正态分布。",
+   "keywords": [
+    "联合分布",
+    "二维正态分布"
+   ],
+   "knowledge": "随机向量",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第四章",
+   "path": "资源学习 / 第四章 / 联合分布、独立性与二维正态",
+   "related": [
+    "C65"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C14_联合分布、独立性与二维正态.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C14_联合分布、独立性与二维正态.txt",
+   "has_body": true
+  },
+  "C15": {
+   "id": "C15",
+   "title": "协方差、相关系数与条件期望",
+   "summary": "对应教材4.3至4.5，说明协方差、相关系数、线性预测和条件期望。",
+   "keywords": [
+    "协方差",
+    "相关系数",
+    "条件期望"
+   ],
+   "knowledge": "相关系数",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第四章",
+   "path": "资源学习 / 第四章 / 协方差、相关系数与条件期望",
+   "related": [
+    "C65",
+    "C51"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C15_协方差、相关系数与条件期望.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C15_协方差、相关系数与条件期望.txt",
+   "has_body": true
+  },
+  "C16": {
+   "id": "C16",
+   "title": "大数定律与中心极限定理",
+   "summary": "对应教材4.6，说明样本平均靠近期望的含义，以及样本均值标准化后的正态近似。",
+   "keywords": [
+    "大数定律",
+    "中心极限定理"
+   ],
+   "knowledge": "中心极限定理",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第四章",
+   "path": "资源学习 / 第四章 / 大数定律与中心极限定理",
+   "related": [
+    "C65",
+    "C50",
+    "C33"
+   ],
+   "order": "3",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C16_大数定律与中心极限定理.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C16_大数定律与中心极限定理.txt",
+   "has_body": true
+  },
+  "C17": {
+   "id": "C17",
+   "title": "期中复习范围",
+   "summary": "按课件第四加章，把期中范围收在第一章至第四章，并指向期中往年题。",
+   "keywords": [
+    "期中复习"
+   ],
+   "knowledge": "期中复习",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "期中",
+   "path": "资源学习 / 期中 / 期中复习范围",
+   "related": [
+    "C66"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C17_期中复习范围.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C17_期中复习范围.txt",
+   "has_body": true
+  },
+  "C18": {
+   "id": "C18",
+   "title": "最大似然估计与矩估计",
+   "summary": "对应教材5.3与5.4，说明最大似然估计、期望和方差的点估计，以及矩估计。",
+   "keywords": [
+    "最大似然估计",
+    "矩估计"
+   ],
+   "knowledge": "最大似然估计",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第五章",
+   "path": "资源学习 / 第五章 / 最大似然估计与矩估计",
+   "related": [
+    "C67",
+    "C26"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C18_最大似然估计与矩估计.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C18_最大似然估计与矩估计.txt",
+   "has_body": true
+  },
+  "C19": {
+   "id": "C19",
+   "title": "期望与方差的置信区间",
+   "summary": "对应教材5.5与5.6，区分总体方差已知和未知时均值区间的做法，并列出方差区间所用的分布。",
+   "keywords": [
+    "置信区间"
+   ],
+   "knowledge": "置信区间",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第五章",
+   "path": "资源学习 / 第五章 / 期望与方差的置信区间",
+   "related": [
+    "C67",
+    "C27",
+    "C82"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C19_期望与方差的置信区间.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C19_期望与方差的置信区间.txt",
+   "has_body": true
+  },
+  "C20": {
+   "id": "C20",
+   "title": "假设检验",
+   "summary": "对应教材第六章，说明检验的提法、一个正态总体、两个正态总体、比率和拟合优度。",
+   "keywords": [
+    "假设检验",
+    "p值"
+   ],
+   "knowledge": "假设检验",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第六章",
+   "path": "资源学习 / 第六章 / 假设检验",
+   "related": [
+    "C68",
+    "C28",
+    "C34"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C20_假设检验.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C20_假设检验.txt",
+   "has_body": true
+  },
+  "C21": {
+   "id": "C21",
+   "title": "回归分析",
+   "summary": "对应教材第七章，说明一元线性回归、多元线性回归和逻辑斯蒂回归在课件中的位置。",
+   "keywords": [
+    "回归分析"
+   ],
+   "knowledge": "回归分析",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第七章",
+   "path": "资源学习 / 第七章 / 回归分析",
+   "related": [
+    "C69"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C21_回归分析.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C21_回归分析.txt",
+   "has_body": true
+  },
+  "C22": {
+   "id": "C22",
+   "title": "期末复习范围",
+   "summary": "按课件第七加章，把期末范围收到估值、检验和回归，并指向期末往年题。",
+   "keywords": [
+    "期末复习"
+   ],
+   "knowledge": "期末复习",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "讲解",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "期末",
+   "path": "资源学习 / 期末 / 期末复习范围",
+   "related": [
+    "C70"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C22_期末复习范围.txt",
+   "inv_type": "讲解",
+   "file_display": "文本/C22_期末复习范围.txt",
+   "has_body": true
+  },
+  "C23": {
+   "id": "C23",
+   "title": "先修回顾排列组合与积分",
+   "summary": "为古典概型、二项系数和连续型期望准备排列组合与定积分，服务基础补足型学生。",
+   "keywords": [
+    "先修知识"
+   ],
+   "knowledge": "先修知识",
+   "audience": "基础补足型",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "先修",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "课前",
+   "path": "资源学习 / 课前 / 先修回顾排列组合与积分",
+   "related": [
+    "C08",
+    "C13"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C23_先修回顾排列组合与积分.txt",
+   "inv_type": "先修",
+   "file_display": "文本/C23_先修回顾排列组合与积分.txt",
+   "has_body": true
+  },
+  "C24": {
+   "id": "C24",
+   "title": "例题逆概公式",
+   "summary": "用产量与次品率计算全概公式，再按逆概公式求次品来自某一来源的概率。",
+   "keywords": [
+    "全概公式",
+    "逆概公式",
+    "例题"
+   ],
+   "knowledge": "逆概公式",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "例题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第一章",
+   "path": "练习核对 / 第一章 / 例题逆概公式",
+   "related": [
+    "C09"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C24_例题逆概公式.txt",
+   "inv_type": "例题",
+   "file_display": "文本/C24_例题逆概公式.txt",
+   "has_body": true
+  },
+  "C25": {
+   "id": "C25",
+   "title": "例题古典概型的有放回与无放回",
+   "summary": "用同一组字母比较有放回与无放回时，按顺序抽到指定结果的概率。",
+   "keywords": [
+    "古典概型",
+    "例题"
+   ],
+   "knowledge": "古典概型",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "例题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第一章",
+   "path": "练习核对 / 第一章 / 例题古典概型的有放回与无放回",
+   "related": [
+    "C08"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C25_例题古典概型的有放回与无放回.txt",
+   "inv_type": "例题",
+   "file_display": "文本/C25_例题古典概型的有放回与无放回.txt",
+   "has_body": true
+  },
+  "C26": {
+   "id": "C26",
+   "title": "例题正态总体的最大似然估计",
+   "summary": "在正态总体均值已知时，写出标准差的似然函数并求最大似然估计。",
+   "keywords": [
+    "最大似然估计",
+    "例题"
+   ],
+   "knowledge": "最大似然估计",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "例题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第五章",
+   "path": "练习核对 / 第五章 / 例题正态总体的最大似然估计",
+   "related": [
+    "C18"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C26_例题正态总体的最大似然估计.txt",
+   "inv_type": "例题",
+   "file_display": "文本/C26_例题正态总体的最大似然估计.txt",
+   "has_body": true
+  },
+  "C27": {
+   "id": "C27",
+   "title": "例题均值的置信区间",
+   "summary": "分别演示方差已知时用正态分位点、方差未知时用t分位点求均值区间。",
+   "keywords": [
+    "置信区间",
+    "例题"
+   ],
+   "knowledge": "置信区间",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "例题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第五章",
+   "path": "练习核对 / 第五章 / 例题均值的置信区间",
+   "related": [
+    "C19",
+    "C82"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C27_例题均值的置信区间.txt",
+   "inv_type": "例题",
+   "file_display": "文本/C27_例题均值的置信区间.txt",
+   "has_body": true
+  },
+  "C28": {
+   "id": "C28",
+   "title": "例题已知方差时检验均值",
+   "summary": "按教材6.2的步骤，在方差已知时对正态总体均值做双侧检验。",
+   "keywords": [
+    "假设检验",
+    "例题"
+   ],
+   "knowledge": "假设检验",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "例题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第六章",
+   "path": "练习核对 / 第六章 / 例题已知方差时检验均值",
+   "related": [
+    "C20"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C28_例题已知方差时检验均值.txt",
+   "inv_type": "例题",
+   "file_display": "文本/C28_例题已知方差时检验均值.txt",
+   "has_body": true
+  },
+  "C29": {
+   "id": "C29",
+   "title": "练习条件概率",
+   "summary": "在不放回抽取并且已知至少一名女生的条件下，求三人全为女生的概率。",
+   "keywords": [
+    "条件概率",
+    "同类题"
+   ],
+   "knowledge": "条件概率",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "练习",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第一章",
+   "path": "练习核对 / 第一章 / 练习条件概率",
+   "related": [
+    "C09"
+   ],
+   "order": "3",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C29_练习条件概率.txt",
+   "inv_type": "练习",
+   "file_display": "文本/C29_练习条件概率.txt",
+   "has_body": true
+  },
+  "C30": {
+   "id": "C30",
+   "title": "练习全概公式与逆概公式",
+   "summary": "用两类邮件的占比和含链接的比例，计算含链接的概率以及来自广告邮件的逆概率。",
+   "keywords": [
+    "全概公式",
+    "逆概公式",
+    "同类题"
+   ],
+   "knowledge": "逆概公式",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "练习",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第一章",
+   "path": "练习核对 / 第一章 / 练习全概公式与逆概公式",
+   "related": [
+    "C09"
+   ],
+   "order": "4",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C30_练习全概公式与逆概公式.txt",
+   "inv_type": "练习",
+   "file_display": "文本/C30_练习全概公式与逆概公式.txt",
+   "has_body": true
+  },
+  "C31": {
+   "id": "C31",
+   "title": "练习独立试验序列",
+   "summary": "在命中概率不变且各次独立时，计算恰好命中三次的概率、期望和方差。",
+   "keywords": [
+    "独立试验序列概型",
+    "同类题"
+   ],
+   "knowledge": "独立试验序列概型",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "练习",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第一章",
+   "path": "练习核对 / 第一章 / 练习独立试验序列",
+   "related": [
+    "C10"
+   ],
+   "order": "5",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C31_练习独立试验序列.txt",
+   "inv_type": "练习",
+   "file_display": "文本/C31_练习独立试验序列.txt",
+   "has_body": true
+  },
+  "C32": {
+   "id": "C32",
+   "title": "练习期望与方差",
+   "summary": "对取值为0、1、2的离散变量计算期望和方差。",
+   "keywords": [
+    "期望",
+    "方差",
+    "同类题"
+   ],
+   "knowledge": "期望与方差",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "练习",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第三章",
+   "path": "练习核对 / 第三章 / 练习期望与方差",
+   "related": [
+    "C13"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C32_练习期望与方差.txt",
+   "inv_type": "练习",
+   "file_display": "文本/C32_练习期望与方差.txt",
+   "has_body": true
+  },
+  "C33": {
+   "id": "C33",
+   "title": "练习中心极限定理",
+   "summary": "在独立同分布且方差有限时，近似计算样本均值小于某一界限的概率。",
+   "keywords": [
+    "中心极限定理",
+    "同类题"
+   ],
+   "knowledge": "中心极限定理",
+   "audience": "理解巩固型",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "练习",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第四章",
+   "path": "练习核对 / 第四章 / 练习中心极限定理",
+   "related": [
+    "C16"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C33_练习中心极限定理.txt",
+   "inv_type": "练习",
+   "file_display": "文本/C33_练习中心极限定理.txt",
+   "has_body": true
+  },
+  "C34": {
+   "id": "C34",
+   "title": "练习一个正态总体的均值检验",
+   "summary": "方差已知时，判断样本均值是否落入给定水平的拒绝域。",
+   "keywords": [
+    "假设检验",
+    "同类题"
+   ],
+   "knowledge": "假设检验",
+   "audience": "理解巩固型",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "练习",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第六章",
+   "path": "练习核对 / 第六章 / 练习一个正态总体的均值检验",
+   "related": [
+    "C20"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C34_练习一个正态总体的均值检验.txt",
+   "inv_type": "练习",
+   "file_display": "文本/C34_练习一个正态总体的均值检验.txt",
+   "has_body": true
+  },
+  "C35": {
+   "id": "C35",
+   "title": "练习两枚骰子至少出现一枚六点",
+   "summary": "用36个等可能结果计算至少一枚六点的概率，用来练习古典概型。",
+   "keywords": [
+    "古典概型",
+    "同类题"
+   ],
+   "knowledge": "古典概型",
+   "audience": "基础补足型",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "练习",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第一章",
+   "path": "练习核对 / 第一章 / 练习两枚骰子至少出现一枚六点",
+   "related": [
+    "C08"
+   ],
+   "order": "6",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C35_练习两枚骰子至少出现一枚六点.txt",
+   "inv_type": "练习",
+   "file_display": "文本/C35_练习两枚骰子至少出现一枚六点.txt",
+   "has_body": true
+  },
+  "C36": {
+   "id": "C36",
+   "title": "练习正态区间概率",
+   "summary": "把正态分布的一个区间标准化后，用附表读出概率。",
+   "keywords": [
+    "正态分布",
+    "同类题"
+   ],
+   "knowledge": "正态分布",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "练习",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第二章",
+   "path": "练习核对 / 第二章 / 练习正态区间概率",
+   "related": [
+    "C12",
+    "C82"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C36_练习正态区间概率.txt",
+   "inv_type": "练习",
+   "file_display": "文本/C36_练习正态区间概率.txt",
+   "has_body": true
+  },
+  "C37": {
+   "id": "C37",
+   "title": "练习二维样本的相关系数",
+   "summary": "要求先分别计算两个变量的均值和标准差，再计算样本相关系数。",
+   "keywords": [
+    "相关系数",
+    "同类题"
+   ],
+   "knowledge": "相关系数",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "练习",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第四章",
+   "path": "练习核对 / 第四章 / 练习二维样本的相关系数",
+   "related": [
+    "C15",
+    "C51"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C37_练习二维样本的相关系数.txt",
+   "inv_type": "练习",
+   "file_display": "文本/C37_练习二维样本的相关系数.txt",
+   "has_body": true
+  },
+  "C38": {
+   "id": "C38",
+   "title": "练习矩估计",
+   "summary": "对参数分布写出一阶矩方程，并解出参数的矩估计。",
+   "keywords": [
+    "矩估计",
+    "同类题"
+   ],
+   "knowledge": "矩估计",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "练习",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第五章",
+   "path": "练习核对 / 第五章 / 练习矩估计",
+   "related": [
+    "C18"
+   ],
+   "order": "3",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C38_练习矩估计.txt",
+   "inv_type": "练习",
+   "file_display": "文本/C38_练习矩估计.txt",
+   "has_body": true
+  },
+  "C39": {
+   "id": "C39",
+   "title": "练习方差未知时的均值区间",
+   "summary": "使用样本标准差和t分布临界值，写出均值的区间端点。",
+   "keywords": [
+    "置信区间",
+    "同类题"
+   ],
+   "knowledge": "置信区间",
+   "audience": "理解巩固型",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "练习",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第五章",
+   "path": "练习核对 / 第五章 / 练习方差未知时的均值区间",
+   "related": [
+    "C19",
+    "C82"
+   ],
+   "order": "4",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C39_练习方差未知时的均值区间.txt",
+   "inv_type": "练习",
+   "file_display": "文本/C39_练习方差未知时的均值区间.txt",
+   "has_body": true
+  },
+  "C40": {
+   "id": "C40",
+   "title": "练习回归直线的斜率检验",
+   "summary": "根据平方和分解，判断一元线性回归的斜率是否可以看作零。",
+   "keywords": [
+    "回归分析",
+    "同类题"
+   ],
+   "knowledge": "回归分析",
+   "audience": "理解巩固型",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "练习",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "第七章",
+   "path": "练习核对 / 第七章 / 练习回归直线的斜率检验",
+   "related": [
+    "C21"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "随课表修订",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C40_练习回归直线的斜率检验.txt",
+   "inv_type": "练习",
+   "file_display": "文本/C40_练习回归直线的斜率检验.txt",
+   "has_body": true
+  },
+  "C41": {
+   "id": "C41",
+   "title": "错因记录写哪些内容",
+   "summary": "规定错因只保留章节、错的步骤和对应课件编号，具体笔记仅本人可见。",
+   "keywords": [
+    "错因"
+   ],
+   "knowledge": "错因",
+   "audience": "全体修课学生",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "模板",
+   "format": "txt",
+   "module": "个人记录",
+   "chapter": "全课程",
+   "path": "个人记录 / 全课程 / 错因记录写哪些内容",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "静态",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C41_错因记录写哪些内容.txt",
+   "inv_type": "模板",
+   "file_display": "文本/C41_错因记录写哪些内容.txt",
+   "has_body": true
+  },
+  "C42": {
+   "id": "C42",
+   "title": "考前回访清单",
+   "summary": "复习时只重做尚未订正的错因，期中之前优先第一章至第四章，期末之前优先第五章至第七章。",
+   "keywords": [
+    "错因",
+    "期中复习",
+    "期末复习"
+   ],
+   "knowledge": "回访",
+   "audience": "理解巩固型",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "模板",
+   "format": "txt",
+   "module": "个人记录",
+   "chapter": "全课程",
+   "path": "个人记录 / 全课程 / 考前回访清单",
+   "related": [
+    "C17",
+    "C22"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "静态",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C42_考前回访清单.txt",
+   "inv_type": "模板",
+   "file_display": "文本/C42_考前回访清单.txt",
+   "has_body": true
+  },
+  "C43": {
+   "id": "C43",
+   "title": "收藏与学习位置",
+   "summary": "收藏只保存内容编号，学习位置用于回到上次打开的课件或练习。",
+   "keywords": [
+    "收藏",
+    "学习位置"
+   ],
+   "knowledge": "收藏与学习位置",
+   "audience": "全体修课学生",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "模板",
+   "format": "txt",
+   "module": "个人记录",
+   "chapter": "全课程",
+   "path": "个人记录 / 全课程 / 收藏与学习位置",
+   "related": [],
+   "order": "3",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "静态",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C43_收藏与学习位置.txt",
+   "inv_type": "模板",
+   "file_display": "文本/C43_收藏与学习位置.txt",
+   "has_body": true
+  },
+  "C44": {
+   "id": "C44",
+   "title": "页面用词对照",
+   "summary": "把贝叶斯公式、全概率、录像等说法，对应到本课程课件使用的优选术语。",
+   "keywords": [
+    "优选术语"
+   ],
+   "knowledge": "优选术语",
+   "audience": "全体修课学生",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "说明",
+   "format": "txt",
+   "module": "课程定位",
+   "chapter": "全课程",
+   "path": "课程定位 / 全课程 / 页面用词对照",
+   "related": [],
+   "order": "7",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "文本\\C44_页面用词对照.txt",
+   "inv_type": "说明",
+   "file_display": "文本/C44_页面用词对照.txt",
+   "has_body": true
+  },
+  "C45": {
+   "id": "C45",
+   "title": "网站标志",
+   "summary": "眼睛形标志，用于页面页眉。",
+   "keywords": [
+    "课程定位"
+   ],
+   "knowledge": "网站标志",
+   "audience": "全体修课学生",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "图像",
+   "format": "png",
+   "module": "课程定位",
+   "chapter": "全课程",
+   "path": "课程定位 / 全课程 / 网站标志",
+   "related": [],
+   "order": "8",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "跟随所解释的讲解",
+   "status": "已纳入当前版本",
+   "source": "开发小组确定的网站标志",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "图像\\C45_网站标志.png",
+   "inv_type": "图像",
+   "file_display": "图像/C45_网站标志.png",
+   "has_body": false
+  },
+  "C46": {
+   "id": "C46",
+   "title": "事件交与并示意图",
+   "summary": "用两个圆表示事件的交、并，以及二者都不发生。",
+   "keywords": [
+    "随机事件"
+   ],
+   "knowledge": "随机事件",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "图像",
+   "format": "png",
+   "module": "资源学习",
+   "chapter": "第一章",
+   "path": "资源学习 / 第一章 / 事件交与并示意图",
+   "related": [
+    "C08"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "跟随所解释的讲解",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "图像\\C46_事件交与并示意图.png",
+   "inv_type": "图像",
+   "file_display": "图像/C46_事件交与并示意图.png",
+   "has_body": false
+  },
+  "C47": {
+   "id": "C47",
+   "title": "正态密度曲线",
+   "summary": "对照不同标准差下的正态密度，说明概率看的是曲线下的面积。",
+   "keywords": [
+    "正态分布"
+   ],
+   "knowledge": "正态分布",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "图像",
+   "format": "png",
+   "module": "资源学习",
+   "chapter": "第二章",
+   "path": "资源学习 / 第二章 / 正态密度曲线",
+   "related": [
+    "C12"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "跟随所解释的讲解",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "图像\\C47_正态密度曲线.png",
+   "inv_type": "图像",
+   "file_display": "图像/C47_正态密度曲线.png",
+   "has_body": false
+  },
+  "C48": {
+   "id": "C48",
+   "title": "二项分布条形图",
+   "summary": "画出十次独立试验、每次成功概率0.3时的概率质量。",
+   "keywords": [
+    "二项分布"
+   ],
+   "knowledge": "二项分布",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "图像",
+   "format": "png",
+   "module": "资源学习",
+   "chapter": "第二章",
+   "path": "资源学习 / 第二章 / 二项分布条形图",
+   "related": [
+    "C11"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "跟随所解释的讲解",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "图像\\C48_二项分布条形图.png",
+   "inv_type": "图像",
+   "file_display": "图像/C48_二项分布条形图.png",
+   "has_body": false
+  },
+  "C49": {
+   "id": "C49",
+   "title": "泊松分布条形图",
+   "summary": "画出参数为2的泊松分布在0到10上的概率。",
+   "keywords": [
+    "泊松分布"
+   ],
+   "knowledge": "泊松分布",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "图像",
+   "format": "png",
+   "module": "资源学习",
+   "chapter": "第二章",
+   "path": "资源学习 / 第二章 / 泊松分布条形图",
+   "related": [
+    "C11"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "跟随所解释的讲解",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "图像\\C49_泊松分布条形图.png",
+   "inv_type": "图像",
+   "file_display": "图像/C49_泊松分布条形图.png",
+   "has_body": false
+  },
+  "C50": {
+   "id": "C50",
+   "title": "样本均值趋向对称的示意",
+   "summary": "以指数分布为总体，展示样本均值的直方图向正态曲线靠近。",
+   "keywords": [
+    "中心极限定理"
+   ],
+   "knowledge": "中心极限定理",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "图像",
+   "format": "png",
+   "module": "资源学习",
+   "chapter": "第四章",
+   "path": "资源学习 / 第四章 / 样本均值趋向对称的示意",
+   "related": [
+    "C16"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "跟随所解释的讲解",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "图像\\C50_样本均值趋向对称的示意.png",
+   "inv_type": "图像",
+   "file_display": "图像/C50_样本均值趋向对称的示意.png",
+   "has_body": false
+  },
+  "C51": {
+   "id": "C51",
+   "title": "线性相关散点图",
+   "summary": "用固定种子生成的样本观察线性趋势，图题给出样本相关系数。",
+   "keywords": [
+    "相关系数"
+   ],
+   "knowledge": "相关系数",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "图像",
+   "format": "png",
+   "module": "资源学习",
+   "chapter": "第四章",
+   "path": "资源学习 / 第四章 / 线性相关散点图",
+   "related": [
+    "C15"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "跟随所解释的讲解",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "图像\\C51_线性相关散点图.png",
+   "inv_type": "图像",
+   "file_display": "图像/C51_线性相关散点图.png",
+   "has_body": false
+  },
+  "C52": {
+   "id": "C52",
+   "title": "逆概公式更新前后对照",
+   "summary": "对照机床例题里两个来源在看到次品之前和之后的概率。",
+   "keywords": [
+    "逆概公式"
+   ],
+   "knowledge": "逆概公式",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "图像",
+   "format": "png",
+   "module": "资源学习",
+   "chapter": "第一章",
+   "path": "资源学习 / 第一章 / 逆概公式更新前后对照",
+   "related": [
+    "C09",
+    "C24"
+   ],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "跟随所解释的讲解",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "图像\\C52_逆概公式更新前后对照.png",
+   "inv_type": "图像",
+   "file_display": "图像/C52_逆概公式更新前后对照.png",
+   "has_body": false
+  },
+  "C53": {
+   "id": "C53",
+   "title": "正态密度随标准差变化",
+   "summary": "短视频里均值固定，标准差增大时正态密度变扁。",
+   "keywords": [
+    "正态分布"
+   ],
+   "knowledge": "正态分布",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "视频",
+   "format": "mp4",
+   "module": "资源学习",
+   "chapter": "第二章",
+   "path": "资源学习 / 第二章 / 正态密度随标准差变化",
+   "related": [
+    "C12"
+   ],
+   "order": "3",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "跟随所解释的讲解",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "视频\\C53_正态密度随标准差变化.mp4",
+   "inv_type": "视频",
+   "file_display": "视频/C53_正态密度随标准差变化.mp4",
+   "has_body": false
+  },
+  "C54": {
+   "id": "C54",
+   "title": "标准化的四步演示",
+   "summary": "按写出区间、减去均值、除以标准差、查阅附表四步演示标准化。",
+   "keywords": [
+    "正态分布"
+   ],
+   "knowledge": "正态分布",
+   "audience": "基础补足型",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "视频",
+   "format": "mp4",
+   "module": "资源学习",
+   "chapter": "第二章",
+   "path": "资源学习 / 第二章 / 标准化的四步演示",
+   "related": [
+    "C12"
+   ],
+   "order": "4",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "跟随所解释的讲解",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "视频\\C54_标准化的四步演示.mp4",
+   "inv_type": "视频",
+   "file_display": "视频/C54_标准化的四步演示.mp4",
+   "has_body": false
+  },
+  "C55": {
+   "id": "C55",
+   "title": "逆概公式口语讲解",
+   "summary": "用普通话说明划分、乘积和归一，并复述机床例题的逆概率。",
+   "keywords": [
+    "逆概公式"
+   ],
+   "knowledge": "逆概公式",
+   "audience": "基础补足型",
+   "difficulty": "课程同步",
+   "creator": "元组",
+   "type": "音频",
+   "format": "wav",
+   "module": "资源学习",
+   "chapter": "第一章",
+   "path": "资源学习 / 第一章 / 逆概公式口语讲解",
+   "related": [
+    "C09",
+    "C24"
+   ],
+   "order": "3",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "跟随所解释的讲解",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "音频\\C55_逆概公式口语讲解.wav",
+   "inv_type": "音频",
+   "file_display": "音频/C55_逆概公式口语讲解.wav",
+   "has_body": false
+  },
+  "C56": {
+   "id": "C56",
+   "title": "进入网站后怎么走",
+   "summary": "用普通话说明先按章节进入，再读来源，先做题后看解析。",
+   "keywords": [
+    "课程定位"
+   ],
+   "knowledge": "网站使用",
+   "audience": "全体修课学生",
+   "difficulty": "入门",
+   "creator": "元组",
+   "type": "音频",
+   "format": "wav",
+   "module": "课程定位",
+   "chapter": "全课程",
+   "path": "课程定位 / 全课程 / 进入网站后怎么走",
+   "related": [
+    "C01",
+    "C06"
+   ],
+   "order": "9",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "跟随所解释的讲解",
+   "status": "已纳入当前版本",
+   "source": "开发小组结合修课学生访谈、用户画像与学习情境编写",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "音频\\C56_进入网站后怎么走.wav",
+   "inv_type": "音频",
+   "file_display": "音频/C56_进入网站后怎么走.wav",
+   "has_body": false
+  },
+  "C57": {
+   "id": "C57",
+   "title": "Seeing Theory可视化",
+   "summary": "布朗大学托管的概率统计交互图，用作拓展阅读。",
+   "keywords": [
+    "拓展",
+    "正态分布",
+    "贝叶斯公式"
+   ],
+   "knowledge": "拓展阅读",
+   "audience": "全体修课学生",
+   "difficulty": "拓展",
+   "creator": "Brown University",
+   "type": "链接",
+   "format": "txt内含网址",
+   "module": "资源学习",
+   "chapter": "拓展",
+   "path": "资源学习 / 拓展 / Seeing Theory可视化",
+   "related": [
+    "C14",
+    "C18"
+   ],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期核查一次",
+   "status": "地址已核，正文随源网站变化",
+   "source": "Brown University, Seeing Theory",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "链接\\C57_Seeing Theory可视化.txt",
+   "inv_type": "链接",
+   "file_display": "链接/C57_Seeing Theory可视化.txt",
+   "has_body": true
+  },
+  "C58": {
+   "id": "C58",
+   "title": "STAT 414公开讲义",
+   "summary": "宾夕法尼亚州立大学的概率论公开讲义，章节不必与本站周次相同。",
+   "keywords": [
+    "拓展"
+   ],
+   "knowledge": "拓展阅读",
+   "audience": "理解巩固型",
+   "difficulty": "拓展",
+   "creator": "The Pennsylvania State University",
+   "type": "链接",
+   "format": "txt内含网址",
+   "module": "资源学习",
+   "chapter": "拓展",
+   "path": "资源学习 / 拓展 / STAT 414公开讲义",
+   "related": [],
+   "order": "2",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期核查一次",
+   "status": "地址已核，正文随源网站变化",
+   "source": "The Pennsylvania State University, STAT 414",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "链接\\C58_STAT 414公开讲义.txt",
+   "inv_type": "链接",
+   "file_display": "链接/C58_STAT 414公开讲义.txt",
+   "has_body": true
+  },
+  "C59": {
+   "id": "C59",
+   "title": "概率统计开放教材",
+   "summary": "Pishro-Nik的在线教材，供需要完整推导时按主题查阅。",
+   "keywords": [
+    "拓展"
+   ],
+   "knowledge": "拓展阅读",
+   "audience": "理解巩固型",
+   "difficulty": "拓展",
+   "creator": "Hossein Pishro-Nik",
+   "type": "链接",
+   "format": "txt内含网址",
+   "module": "资源学习",
+   "chapter": "拓展",
+   "path": "资源学习 / 拓展 / 概率统计开放教材",
+   "related": [],
+   "order": "3",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期核查一次",
+   "status": "地址已核，正文随源网站变化",
+   "source": "Hossein Pishro-Nik, Introduction to Probability, Statistics, and Random Processes",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "链接\\C59_概率统计开放教材.txt",
+   "inv_type": "链接",
+   "file_display": "链接/C59_概率统计开放教材.txt",
+   "has_body": true
+  },
+  "C60": {
+   "id": "C60",
+   "title": "SciPy统计函数文档",
+   "summary": "用于复核分布函数和分位点，不替代题目要求的书写步骤。",
+   "keywords": [
+    "拓展",
+    "正态分布"
+   ],
+   "knowledge": "拓展阅读",
+   "audience": "理解巩固型",
+   "difficulty": "拓展",
+   "creator": "SciPy community",
+   "type": "链接",
+   "format": "txt内含网址",
+   "module": "资源学习",
+   "chapter": "拓展",
+   "path": "资源学习 / 拓展 / SciPy统计函数文档",
+   "related": [
+    "C18"
+   ],
+   "order": "4",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期核查一次",
+   "status": "地址已核，正文随源网站变化",
+   "source": "SciPy community, statistical functions",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "链接\\C60_SciPy统计函数文档.txt",
+   "inv_type": "链接",
+   "file_display": "链接/C60_SciPy统计函数文档.txt",
+   "has_body": true
+  },
+  "C61": {
+   "id": "C61",
+   "title": "第零章序言课件",
+   "summary": "2026年秋季公开课件第零章的文字整理，共约一百页。",
+   "keywords": [
+    "序言"
+   ],
+   "knowledge": "序言",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "李东风、邓明华",
+   "type": "课件",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第零章",
+   "path": "资源学习 / 第零章 / 第零章序言课件",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "课件\\C61_第零章序言课件.txt",
+   "inv_type": "课件",
+   "file_display": "课件/C61_第零章序言课件.txt",
+   "has_body": true
+  },
+  "C62": {
+   "id": "C62",
+   "title": "第一章随机事件与概率课件",
+   "summary": "2026年秋季公开课件第一章，目录从随机事件讲到独立试验序列概型。",
+   "keywords": [
+    "随机事件"
+   ],
+   "knowledge": "随机事件",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "李东风、邓明华",
+   "type": "课件",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第一章",
+   "path": "资源学习 / 第一章 / 第一章随机事件与概率课件",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "课件\\C62_第一章随机事件与概率课件.txt",
+   "inv_type": "课件",
+   "file_display": "课件/C62_第一章随机事件与概率课件.txt",
+   "has_body": true
+  },
+  "C63": {
+   "id": "C63",
+   "title": "第二章随机变量课件",
+   "summary": "2026年秋季公开课件第二章，包括离散型分布、连续型分布和分布函数。",
+   "keywords": [
+    "随机变量"
+   ],
+   "knowledge": "随机变量",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "李东风、邓明华",
+   "type": "课件",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第二章",
+   "path": "资源学习 / 第二章 / 第二章随机变量课件",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "课件\\C63_第二章随机变量课件.txt",
+   "inv_type": "课件",
+   "file_display": "课件/C63_第二章随机变量课件.txt",
+   "has_body": true
+  },
+  "C64": {
+   "id": "C64",
+   "title": "第三章数字特征课件",
+   "summary": "2026年秋季公开课件第三章，中心是期望、方差和切比雪夫不等式。",
+   "keywords": [
+    "期望与方差"
+   ],
+   "knowledge": "期望与方差",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "李东风、邓明华",
+   "type": "课件",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第三章",
+   "path": "资源学习 / 第三章 / 第三章数字特征课件",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "课件\\C64_第三章数字特征课件.txt",
+   "inv_type": "课件",
+   "file_display": "课件/C64_第三章数字特征课件.txt",
+   "has_body": true
+  },
+  "C65": {
+   "id": "C65",
+   "title": "第四章随机向量课件",
+   "summary": "2026年秋季公开课件第四章，从联合分布讲到大数定律与中心极限定理。",
+   "keywords": [
+    "随机向量"
+   ],
+   "knowledge": "随机向量",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "李东风、邓明华",
+   "type": "课件",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第四章",
+   "path": "资源学习 / 第四章 / 第四章随机向量课件",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "课件\\C65_第四章随机向量课件.txt",
+   "inv_type": "课件",
+   "file_display": "课件/C65_第四章随机向量课件.txt",
+   "has_body": true
+  },
+  "C66": {
+   "id": "C66",
+   "title": "期中复习课件",
+   "summary": "2026年秋季公开课件第四加章，用于第一章至第四章的期中复习。",
+   "keywords": [
+    "期中复习"
+   ],
+   "knowledge": "期中复习",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "李东风、邓明华",
+   "type": "课件",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "期中",
+   "path": "资源学习 / 期中 / 期中复习课件",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "课件\\C66_期中复习课件.txt",
+   "inv_type": "课件",
+   "file_display": "课件/C66_期中复习课件.txt",
+   "has_body": true
+  },
+  "C67": {
+   "id": "C67",
+   "title": "第五章统计估值课件",
+   "summary": "2026年秋季公开课件第五章，包括估计和置信区间。",
+   "keywords": [
+    "统计估值"
+   ],
+   "knowledge": "统计估值",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "李东风、邓明华",
+   "type": "课件",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第五章",
+   "path": "资源学习 / 第五章 / 第五章统计估值课件",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "课件\\C67_第五章统计估值课件.txt",
+   "inv_type": "课件",
+   "file_display": "课件/C67_第五章统计估值课件.txt",
+   "has_body": true
+  },
+  "C68": {
+   "id": "C68",
+   "title": "第六章假设检验课件",
+   "summary": "2026年秋季公开课件第六章，从一个正态总体讲到拟合优度。",
+   "keywords": [
+    "假设检验"
+   ],
+   "knowledge": "假设检验",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "李东风、邓明华",
+   "type": "课件",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第六章",
+   "path": "资源学习 / 第六章 / 第六章假设检验课件",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "课件\\C68_第六章假设检验课件.txt",
+   "inv_type": "课件",
+   "file_display": "课件/C68_第六章假设检验课件.txt",
+   "has_body": true
+  },
+  "C69": {
+   "id": "C69",
+   "title": "第七章回归课件",
+   "summary": "2026年秋季公开课件第七章，包括一元回归、多元回归和逻辑斯蒂回归。",
+   "keywords": [
+    "回归分析"
+   ],
+   "knowledge": "回归分析",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "李东风、邓明华",
+   "type": "课件",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "第七章",
+   "path": "资源学习 / 第七章 / 第七章回归课件",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "课件\\C69_第七章回归课件.txt",
+   "inv_type": "课件",
+   "file_display": "课件/C69_第七章回归课件.txt",
+   "has_body": true
+  },
+  "C70": {
+   "id": "C70",
+   "title": "期末复习课件",
+   "summary": "2026年秋季公开课件第七加章，用于期末复习。",
+   "keywords": [
+    "期末复习"
+   ],
+   "knowledge": "期末复习",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "李东风、邓明华",
+   "type": "课件",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "期末",
+   "path": "资源学习 / 期末 / 期末复习课件",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "课件\\C70_期末复习课件.txt",
+   "inv_type": "课件",
+   "file_display": "课件/C70_期末复习课件.txt",
+   "has_body": true
+  },
+  "C80": {
+   "id": "C80",
+   "title": "概率统计讲义第三版解析文本",
+   "summary": "选用教材的章节文本，目录从第一章随机事件与概率排到后面的统计章节。",
+   "keywords": [
+    "教材"
+   ],
+   "knowledge": "教材",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "陈家鼎、刘婉如、汪仁官",
+   "type": "教材",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "全课程",
+   "path": "资源学习 / 全课程 / 概率统计讲义第三版解析文本",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "陈家鼎、刘婉如、汪仁官，《概率统计讲义》第三版，高等教育出版社，2004年",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "教材\\C80_概率统计讲义第三版解析文本.txt",
+   "inv_type": "教材",
+   "file_display": "教材/C80_概率统计讲义第三版解析文本.txt",
+   "has_body": true
+  },
+  "C81": {
+   "id": "C81",
+   "title": "概率统计B公式汇编",
+   "summary": "2025年秋季整理的公式汇编，按教材章节列出分布、期望、方差和主要公式。",
+   "keywords": [
+    "公式"
+   ],
+   "knowledge": "公式",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "2025年秋季课程整理",
+   "type": "笔记",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "全课程",
+   "path": "资源学习 / 全课程 / 概率统计B公式汇编",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "2025年秋季概率统计B公式汇编",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "笔记\\C81_概率统计B公式汇编.txt",
+   "inv_type": "笔记",
+   "file_display": "笔记/C81_概率统计B公式汇编.txt",
+   "has_body": true
+  },
+  "C82": {
+   "id": "C82",
+   "title": "教材附表",
+   "summary": "教材所附正态分布表、t分布临界值表、卡方分布临界值表等，供区间估计和检验查表。",
+   "keywords": [
+    "附表"
+   ],
+   "knowledge": "附表",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "陈家鼎、刘婉如、汪仁官",
+   "type": "数表",
+   "format": "txt",
+   "module": "资源学习",
+   "chapter": "全课程",
+   "path": "资源学习 / 全课程 / 教材附表",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "陈家鼎、刘婉如、汪仁官，《概率统计讲义》第三版，高等教育出版社，2004年",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "数表\\C82_教材附表.txt",
+   "inv_type": "数表",
+   "file_display": "数表/C82_教材附表.txt",
+   "has_body": true
+  },
+  "C90": {
+   "id": "C90",
+   "title": "21秋期中试题",
+   "summary": "21秋期中试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期中试题"
+   ],
+   "knowledge": "期中试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期中",
+   "path": "练习核对 / 期中 / 21秋期中试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C90_21秋期中试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C90_21秋期中试题.txt",
+   "has_body": true
+  },
+  "C91": {
+   "id": "C91",
+   "title": "22某期中试题",
+   "summary": "22某期中试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期中试题"
+   ],
+   "knowledge": "期中试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期中",
+   "path": "练习核对 / 期中 / 22某期中试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C91_22某期中试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C91_22某期中试题.txt",
+   "has_body": true
+  },
+  "C92": {
+   "id": "C92",
+   "title": "23春期中试题",
+   "summary": "23春期中试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期中试题"
+   ],
+   "knowledge": "期中试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期中",
+   "path": "练习核对 / 期中 / 23春期中试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C92_23春期中试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C92_23春期中试题.txt",
+   "has_body": true
+  },
+  "C93": {
+   "id": "C93",
+   "title": "24春期中试题",
+   "summary": "24春期中试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期中试题"
+   ],
+   "knowledge": "期中试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期中",
+   "path": "练习核对 / 期中 / 24春期中试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C93_24春期中试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C93_24春期中试题.txt",
+   "has_body": true
+  },
+  "C94": {
+   "id": "C94",
+   "title": "24秋期中试题",
+   "summary": "24秋期中试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期中试题"
+   ],
+   "knowledge": "期中试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期中",
+   "path": "练习核对 / 期中 / 24秋期中试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C94_24秋期中试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C94_24秋期中试题.txt",
+   "has_body": true
+  },
+  "C95": {
+   "id": "C95",
+   "title": "25春期中试题",
+   "summary": "25春期中试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期中试题"
+   ],
+   "knowledge": "期中试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期中",
+   "path": "练习核对 / 期中 / 25春期中试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C95_25春期中试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C95_25春期中试题.txt",
+   "has_body": true
+  },
+  "C96": {
+   "id": "C96",
+   "title": "某年期中试题",
+   "summary": "某年期中试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期中试题"
+   ],
+   "knowledge": "期中试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期中",
+   "path": "练习核对 / 期中 / 某年期中试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C96_某年期中试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C96_某年期中试题.txt",
+   "has_body": true
+  },
+  "C97": {
+   "id": "C97",
+   "title": "20春期末试题",
+   "summary": "20春期末试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期末试题"
+   ],
+   "knowledge": "期末试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期末",
+   "path": "练习核对 / 期末 / 20春期末试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C97_20春期末试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C97_20春期末试题.txt",
+   "has_body": true
+  },
+  "C98": {
+   "id": "C98",
+   "title": "22春期末试题",
+   "summary": "22春期末试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期末试题"
+   ],
+   "knowledge": "期末试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期末",
+   "path": "练习核对 / 期末 / 22春期末试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C98_22春期末试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C98_22春期末试题.txt",
+   "has_body": true
+  },
+  "C99": {
+   "id": "C99",
+   "title": "22秋期末试题",
+   "summary": "22秋期末试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期末试题"
+   ],
+   "knowledge": "期末试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期末",
+   "path": "练习核对 / 期末 / 22秋期末试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C99_22秋期末试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C99_22秋期末试题.txt",
+   "has_body": true
+  },
+  "C100": {
+   "id": "C100",
+   "title": "23春期末试题",
+   "summary": "23春期末试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期末试题"
+   ],
+   "knowledge": "期末试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期末",
+   "path": "练习核对 / 期末 / 23春期末试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C100_23春期末试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C100_23春期末试题.txt",
+   "has_body": true
+  },
+  "C101": {
+   "id": "C101",
+   "title": "24春期末试题",
+   "summary": "24春期末试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期末试题"
+   ],
+   "knowledge": "期末试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期末",
+   "path": "练习核对 / 期末 / 24春期末试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C101_24春期末试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C101_24春期末试题.txt",
+   "has_body": true
+  },
+  "C102": {
+   "id": "C102",
+   "title": "25春期末试题",
+   "summary": "25春期末试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期末试题"
+   ],
+   "knowledge": "期末试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期末",
+   "path": "练习核对 / 期末 / 25春期末试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C102_25春期末试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C102_25春期末试题.txt",
+   "has_body": true
+  },
+  "C103": {
+   "id": "C103",
+   "title": "25秋期末试题",
+   "summary": "25秋期末试题的公开回忆整理，打开后按题目模型回到对应教材章节。",
+   "keywords": [
+    "期末试题"
+   ],
+   "knowledge": "期末试题",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
+   "creator": "公开回忆整理",
+   "type": "试题",
+   "format": "txt",
+   "module": "练习核对",
+   "chapter": "期末",
+   "path": "练习核对 / 期末 / 25秋期末试题",
+   "related": [],
+   "order": "1",
+   "created": "2026年11月9日",
+   "updated": "2026年11月9日",
+   "frequency": "每学期",
+   "status": "已纳入当前版本",
+   "source": "概率统计B往年试题的公开回忆整理",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "试题\\C103_25秋期末试题.txt",
+   "inv_type": "试题",
+   "file_display": "试题/C103_25秋期末试题.txt",
+   "has_body": true
+  }
+ },
+ "vocab": [
+  {
+   "id": "L01",
+   "term": "课程定位",
+   "variants": [
+    "找内容",
+    "从哪进"
+   ],
+   "parent": "概有数",
+   "children": "章节、检索、学习路径、适用学期",
+   "scope": "打开某一章之前用来确认范围和入口的类目。",
+   "use": "主导航"
+  },
+  {
+   "id": "L02",
+   "term": "资源学习",
+   "variants": [
+    "看讲解",
+    "学资料"
+   ],
+   "parent": "概有数",
+   "children": "先修知识、课件页码、课堂回放、教材章节",
+   "scope": "阅读讲解、示意图、样表和拓展链接的类目。",
+   "use": "主导航"
+  },
+  {
+   "id": "L03",
+   "term": "练习核对",
+   "variants": [
+    "做题",
+    "对答案"
+   ],
+   "parent": "概有数",
+   "children": "例题、同类题、解析",
+   "scope": "先独立完成、再展开解析的类目。",
+   "use": "主导航"
+  },
+  {
+   "id": "L04",
+   "term": "个人记录",
+   "variants": [
+    "我的笔记"
+   ],
+   "parent": "概有数",
+   "children": "错因、收藏、学习位置",
+   "scope": "只提供模板。学生写入的内容仅本人可见。",
+   "use": "主导航"
+  },
+  {
+   "id": "L05",
+   "term": "章节",
+   "variants": [
+    "第几章",
+    "教材第几节"
+   ],
+   "parent": "课程定位",
+   "children": "第零章到第七章、期中复习、期末复习",
+   "scope": "按《概率统计讲义》第三版和2026年秋季课件排列的顺序。",
+   "use": "筛选、面包屑"
+  },
+  {
+   "id": "L06",
+   "term": "知识点",
+   "variants": [
+    "考点",
+    "知识主题"
+   ],
+   "parent": "章节",
+   "children": "逆概公式、正态分布等课程概念",
+   "scope": "一个可以单独讲解、也可以单独出题的主题。",
+   "use": "筛选、标题"
+  },
+  {
+   "id": "L07",
+   "term": "检索",
+   "variants": [
+    "搜索",
+    "查找"
+   ],
+   "parent": "课程定位",
+   "children": "无",
+   "scope": "按优选术语查找内容的入口。",
+   "use": "课程定位"
+  },
+  {
+   "id": "L08",
+   "term": "学习路径",
+   "variants": [
+    "怎么学"
+   ],
+   "parent": "课程定位",
+   "children": "基础补足型、理解巩固型",
+   "scope": "按画像建议的阅读顺序，不另做两套网站。",
+   "use": "课程定位"
+  },
+  {
+   "id": "L09",
+   "term": "基础补足型",
+   "variants": [
+    "补基础"
+   ],
+   "parent": "适用对象",
+   "children": "先修知识",
+   "scope": "先修不足、需要分步例题的学生。",
+   "use": "筛选、路径说明"
+  },
+  {
+   "id": "L10",
+   "term": "理解巩固型",
+   "variants": [
+    "巩固"
+   ],
+   "parent": "适用对象",
+   "children": "错因",
+   "scope": "关注适用条件和错题回链的学生。",
+   "use": "筛选、路径说明"
+  },
+  {
+   "id": "L11",
+   "term": "适用对象",
+   "variants": [
+    "适合谁"
+   ],
+   "parent": "课程定位",
+   "children": "全体修课学生、基础补足型、理解巩固型",
+   "scope": "描述型字段的取值范围，只允许这三项。",
+   "use": "筛选"
+  },
+  {
+   "id": "L12",
+   "term": "全体修课学生",
+   "variants": [
+    "所有修课同学"
+   ],
+   "parent": "适用对象",
+   "children": "无",
+   "scope": "不按画像拆开的公共讲解和练习。",
+   "use": "筛选"
+  },
+  {
+   "id": "L13",
+   "term": "难度",
+   "variants": [
+    "难易程度"
+   ],
+   "parent": "课程定位",
+   "children": "入门、课程同步、拓展",
+   "scope": "只用于筛选，不替代章节。",
+   "use": "筛选"
+  },
+  {
+   "id": "L14",
+   "term": "入门",
+   "variants": [
+    "预备"
+   ],
+   "parent": "难度",
+   "children": "无",
+   "scope": "先修回顾和网站使用说明。",
+   "use": "筛选"
+  },
+  {
+   "id": "L15",
+   "term": "课程同步",
+   "variants": [
+    "跟课",
+    "本周内容"
+   ],
+   "parent": "难度",
+   "children": "无",
+   "scope": "按周授课的讲解、例题、练习。默认列表只显示这一档。",
+   "use": "筛选"
+  },
+  {
+   "id": "L16",
+   "term": "拓展",
+   "variants": [
+    "选读",
+    "课外"
+   ],
+   "parent": "难度",
+   "children": "无",
+   "scope": "公开网页等不计入当周必读的材料。",
+   "use": "筛选"
+  },
+  {
+   "id": "L17",
+   "term": "先修知识",
+   "variants": [
+    "前置知识",
+    "以前学的",
+    "高数"
+   ],
+   "parent": "资源学习",
+   "children": "排列与组合、定积分、极限",
+   "scope": "当前课程之前已经学过、证明里又会用到的数学。",
+   "use": "资源学习起始"
+  },
+  {
+   "id": "L18",
+   "term": "课件页码",
+   "variants": [
+    "课件",
+    "PPT",
+    "讲义",
+    "幻灯片"
+   ],
+   "parent": "资源学习",
+   "children": "无",
+   "scope": "只指任课教师课件上的页。小组讲解用内容编号，不叫课件页码。",
+   "use": "样表、页眉"
+  },
+  {
+   "id": "L19",
+   "term": "课件",
+   "variants": [
+    "PPT",
+    "讲义幻灯",
+    "录像"
+   ],
+   "parent": "资源学习",
+   "children": "第零章到第七加章",
+   "scope": "李东风、邓明华制作的2026年秋季公开课件。口头说的录像若指这份课件，页面上称为课件。",
+   "use": "资源学习"
+  },
+  {
+   "id": "L20",
+   "term": "回放时间段",
+   "variants": [
+    "时间点",
+    "几分几秒"
+   ],
+   "parent": "课堂回放",
+   "children": "无",
+   "scope": "某一知识点在回放文件中的起止时间。",
+   "use": "样表"
+  },
+  {
+   "id": "L21",
+   "term": "教材章节",
+   "variants": [
+    "教材",
+    "课本",
+    "书上第几节"
+   ],
+   "parent": "资源学习",
+   "children": "无",
+   "scope": "课程组指定教材里的章和节。指定前不预填。",
+   "use": "样表"
+  },
+  {
+   "id": "L22",
+   "term": "例题",
+   "variants": [
+    "带步骤的题"
+   ],
+   "parent": "练习核对",
+   "children": "无",
+   "scope": "解析与题目写在一起、用来看步骤的题。",
+   "use": "练习核对"
+  },
+  {
+   "id": "L23",
+   "term": "同类题",
+   "variants": [
+    "练习",
+    "模拟题",
+    "配套题"
+   ],
+   "parent": "练习核对",
+   "children": "解析",
+   "scope": "小组按知识点编写、用来检验能否独立完成的题。教师当周作业、未经授权的往年试卷不使用这个名称。",
+   "use": "练习核对、摘要"
+  },
+  {
+   "id": "L24",
+   "term": "解析",
+   "variants": [
+    "题解",
+    "详解"
+   ],
+   "parent": "同类题",
+   "children": "无",
+   "scope": "学生确认已做完之后才展开的解答。末尾要写讲解编号。",
+   "use": "练习页"
+  },
+  {
+   "id": "L25",
+   "term": "错因",
+   "variants": [
+    "错题",
+    "错在哪",
+    "错题笔记"
+   ],
+   "parent": "个人记录",
+   "children": "无",
+   "scope": "错在哪一步、对应哪条讲解。不要求抄写整段解析。",
+   "use": "个人记录"
+  },
+  {
+   "id": "L26",
+   "term": "收藏",
+   "variants": [
+    "星标",
+    "稍后看"
+   ],
+   "parent": "个人记录",
+   "children": "无",
+   "scope": "只保存内容编号，不复制文件。",
+   "use": "个人记录"
+  },
+  {
+   "id": "L27",
+   "term": "学习位置",
+   "variants": [
+    "历史记录",
+    "上次看到哪"
+   ],
+   "parent": "个人记录",
+   "children": "无",
+   "scope": "上次停在哪一条内容、停在讲解还是练习。",
+   "use": "课程定位的恢复入口"
+  },
+  {
+   "id": "L28",
+   "term": "适用学期",
+   "variants": [
+    "哪一学期"
+   ],
+   "parent": "课程定位",
+   "children": "无",
+   "scope": "材料准备服务的那一学期。跨学期不自动继承。",
+   "use": "页眉"
+  },
+  {
+   "id": "L29",
+   "term": "来源",
+   "variants": [
+    "出自哪"
+   ],
+   "parent": "课程定位",
+   "children": "无",
+   "scope": "小组起草、作业1过程改写，或公开网页及其机构。",
+   "use": "页眉"
+  },
+  {
+   "id": "L30",
+   "term": "审核状态",
+   "variants": [
+    "审过没有"
+   ],
+   "parent": "课程定位",
+   "children": "无",
+   "scope": "初稿待复核、结构已定原件待补、地址已核，或沿用作业1成稿。",
+   "use": "页眉"
+  },
+  {
+   "id": "L31",
+   "term": "条件概率",
+   "variants": [
+    "在某条件下的概率"
+   ],
+   "parent": "知识点",
+   "children": "无",
+   "scope": "已知某事件发生后另一事件的概率。",
+   "use": "第3周"
+  },
+  {
+   "id": "L32",
+   "term": "全概公式",
+   "variants": [
+    "全概率",
+    "全概率公式"
+   ],
+   "parent": "知识点",
+   "children": "无",
+   "scope": "按划分把各块的贡献相加得到的总体概率。教材1.6与课件第一章使用这个名称。",
+   "use": "第一章"
+  },
+  {
+   "id": "L33",
+   "term": "逆概公式",
+   "variants": [
+    "贝叶斯公式",
+    "贝叶斯",
+    "后验"
+   ],
+   "parent": "知识点",
+   "children": "先验",
+   "scope": "看到结果之后，结果来自划分中某一块的概率。本课程课件使用逆概公式这个名称。",
+   "use": "第一章"
+  },
+  {
+   "id": "L34",
+   "term": "随机变量",
+   "variants": [
+    "随机变数"
+   ],
+   "parent": "知识点",
+   "children": "分布函数",
+   "scope": "把样本点对应到实数的函数。",
+   "use": "第6周"
+  },
+  {
+   "id": "L35",
+   "term": "二项分布",
+   "variants": [
+    "二项",
+    "n次独立试验"
+   ],
+   "parent": "知识点",
+   "children": "无",
+   "scope": "次数固定、每次成功概率相同且独立时的成功次数分布。",
+   "use": "第7周"
+  },
+  {
+   "id": "L36",
+   "term": "泊松分布",
+   "variants": [
+    "泊松"
+   ],
+   "parent": "知识点",
+   "children": "无",
+   "scope": "以平均次数为参数的稀有事件次数分布。",
+   "use": "第8周"
+  },
+  {
+   "id": "L37",
+   "term": "正态分布",
+   "variants": [
+    "正态",
+    "高斯分布"
+   ],
+   "parent": "知识点",
+   "children": "无",
+   "scope": "由均值和标准差决定的对称连续分布。",
+   "use": "第9周"
+  },
+  {
+   "id": "L38",
+   "term": "联合分布",
+   "variants": [
+    "联合概率"
+   ],
+   "parent": "知识点",
+   "children": "边缘分布",
+   "scope": "同时描述两个随机变量取值的分布。",
+   "use": "第10周"
+  },
+  {
+   "id": "L39",
+   "term": "期望",
+   "variants": [
+    "均值",
+    "平均数"
+   ],
+   "parent": "知识点",
+   "children": "无",
+   "scope": "取值按概率加权后的和或积分。页面可以写出运算式，不为符号另设入口。",
+   "use": "第11周"
+  },
+  {
+   "id": "L40",
+   "term": "方差",
+   "variants": [
+    "波动",
+    "离散程度"
+   ],
+   "parent": "知识点",
+   "children": "无",
+   "scope": "离差平方的期望。",
+   "use": "第11周"
+  },
+  {
+   "id": "L41",
+   "term": "协方差",
+   "variants": [
+    "是否一起变化"
+   ],
+   "parent": "知识点",
+   "children": "相关系数",
+   "scope": "两个离差乘积的期望。",
+   "use": "第12周"
+  },
+  {
+   "id": "L42",
+   "term": "相关系数",
+   "variants": [
+    "相关",
+    "线性相关"
+   ],
+   "parent": "知识点",
+   "children": "无",
+   "scope": "协方差除以两个标准差，范围在负1到1。为0只表示没有线性关系。",
+   "use": "第12周"
+  },
+  {
+   "id": "L43",
+   "term": "大数定律",
+   "variants": [
+    "大数法则"
+   ],
+   "parent": "知识点",
+   "children": "无",
+   "scope": "样本平均在概率意义上靠近总体期望。",
+   "use": "第13周"
+  },
+  {
+   "id": "L44",
+   "term": "中心极限定理",
+   "variants": [
+    "中心极限",
+    "CLT"
+   ],
+   "parent": "知识点",
+   "children": "无",
+   "scope": "样本均值标准化后的分布随样本量增大接近标准正态。",
+   "use": "第14周"
+  },
+  {
+   "id": "L45",
+   "term": "抽样分布",
+   "variants": [
+    "统计量的分布"
+   ],
+   "parent": "知识点",
+   "children": "无",
+   "scope": "样本统计量自己的概率分布。区间估计使用它的分位点。",
+   "use": "第15周"
+  },
+  {
+   "id": "L46",
+   "term": "区间估计",
+   "variants": [
+    "置信区间"
+   ],
+   "parent": "知识点",
+   "children": "无",
+   "scope": "在给定置信度下为总体均值给出的区间。本站正文先处理方差已知的情形。",
+   "use": "第15周"
+  },
+  {
+   "id": "L47",
+   "term": "样本空间",
+   "variants": [
+    "所有可能结果"
+   ],
+   "parent": "知识点",
+   "children": "随机事件",
+   "scope": "一次试验的全部结果。",
+   "use": "第1周"
+  },
+  {
+   "id": "L48",
+   "term": "随机事件",
+   "variants": [
+    "事件"
+   ],
+   "parent": "样本空间",
+   "children": "无",
+   "scope": "样本空间的子集。",
+   "use": "第1周"
+  }
+ ],
+ "pages": [
+  {
+   "seq": "1",
+   "id": "0.0.1",
+   "name": "首页",
+   "module": "全局",
+   "type": "特殊页",
+   "template": "W0",
+   "objects": [
+    "C01",
+    "C03",
+    "C04",
+    "C43"
+   ],
+   "desc": "网站入口，课程定位、资源学习、练习核对、个人记录四功能的总入口，并提供学习位置恢复与两类画像入口。"
+  },
+  {
+   "seq": "2",
+   "id": "0.0.2",
+   "name": "登录页",
+   "module": "全局",
+   "type": "特殊页",
+   "template": "W1",
+   "objects": [
+    "—"
+   ],
+   "desc": "以学号登录；登录后可见网站内容，个人记录仅本人可见。"
+  },
+  {
+   "seq": "3",
+   "id": "0.0.3",
+   "name": "检索结果页",
+   "module": "全局",
+   "type": "特殊页",
+   "template": "W2",
+   "objects": [
+    "C09",
+    "C24",
+    "C30",
+    "C52"
+   ],
+   "desc": "按关键词检索并按章节、知识点、内容类型、难度、适用对象筛选，结果以标题、摘要、来源、学期展示。"
+  },
+  {
+   "seq": "4",
+   "id": "1.0.0",
+   "name": "全课程列表",
+   "module": "课程定位",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "课程定位模块全课程的内容列表页。"
+  },
+  {
+   "seq": "5",
+   "id": "1.0.1",
+   "name": "网站能做什么",
+   "module": "课程定位",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C01"
+   ],
+   "desc": "展示网站能做什么的内容页。"
+  },
+  {
+   "seq": "6",
+   "id": "1.0.2",
+   "name": "教材章节与课件对照",
+   "module": "课程定位",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C02"
+   ],
+   "desc": "展示教材章节与课件对照的内容页。"
+  },
+  {
+   "seq": "7",
+   "id": "1.0.3",
+   "name": "基础补足型学习路径",
+   "module": "课程定位",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C03"
+   ],
+   "desc": "展示基础补足型学习路径的内容页。"
+  },
+  {
+   "seq": "8",
+   "id": "1.0.4",
+   "name": "理解巩固型学习路径",
+   "module": "课程定位",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C04"
+   ],
+   "desc": "展示理解巩固型学习路径的内容页。"
+  },
+  {
+   "seq": "9",
+   "id": "1.0.5",
+   "name": "怎样确认材料属于本课程",
+   "module": "课程定位",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C05"
+   ],
+   "desc": "展示怎样确认材料属于本课程的内容页。"
+  },
+  {
+   "seq": "10",
+   "id": "1.0.6",
+   "name": "从一道题目进入",
+   "module": "课程定位",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C06"
+   ],
+   "desc": "展示从一道题目进入的内容页。"
+  },
+  {
+   "seq": "11",
+   "id": "1.0.7",
+   "name": "页面用词对照",
+   "module": "课程定位",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C44"
+   ],
+   "desc": "展示页面用词对照的内容页。"
+  },
+  {
+   "seq": "12",
+   "id": "1.0.8",
+   "name": "网站标志",
+   "module": "课程定位",
+   "type": "内容页",
+   "template": "W4",
+   "objects": [
+    "C45"
+   ],
+   "desc": "展示网站标志的内容页。"
+  },
+  {
+   "seq": "13",
+   "id": "1.0.9",
+   "name": "进入网站后怎么走",
+   "module": "课程定位",
+   "type": "内容页",
+   "template": "W6",
+   "objects": [
+    "C56"
+   ],
+   "desc": "展示进入网站后怎么走的内容页。"
+  },
+  {
+   "seq": "14",
+   "id": "2.0.0",
+   "name": "第零章·全课程列表",
+   "module": "资源学习",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "资源学习模块第零章的内容列表页。"
+  },
+  {
+   "seq": "15",
+   "id": "2.00.0",
+   "name": "课前列表",
+   "module": "资源学习",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "资源学习模块课前的内容列表页。"
+  },
+  {
+   "seq": "16",
+   "id": "2.0.1",
+   "name": "第零章序言导读",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C07"
+   ],
+   "desc": "展示第零章序言导读的内容页。"
+  },
+  {
+   "seq": "17",
+   "id": "2.00.1",
+   "name": "先修回顾排列组合与积分",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C23"
+   ],
+   "desc": "展示先修回顾排列组合与积分的内容页。"
+  },
+  {
+   "seq": "18",
+   "id": "2.0.2",
+   "name": "第零章序言课件",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C61"
+   ],
+   "desc": "展示第零章序言课件的内容页。"
+  },
+  {
+   "seq": "19",
+   "id": "2.0.3",
+   "name": "概率统计讲义第三版解析文本",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C80"
+   ],
+   "desc": "展示概率统计讲义第三版解析文本的内容页。"
+  },
+  {
+   "seq": "20",
+   "id": "2.0.4",
+   "name": "概率统计B公式汇编",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C81"
+   ],
+   "desc": "展示概率统计B公式汇编的内容页。"
+  },
+  {
+   "seq": "21",
+   "id": "2.0.5",
+   "name": "教材附表",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C82"
+   ],
+   "desc": "展示教材附表的内容页。"
+  },
+  {
+   "seq": "22",
+   "id": "2.1.0",
+   "name": "第一章列表",
+   "module": "资源学习",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "资源学习模块第一章的内容列表页。"
+  },
+  {
+   "seq": "23",
+   "id": "2.1.1",
+   "name": "事件、古典概型与加法公式",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C08"
+   ],
+   "desc": "展示事件、古典概型与加法公式的内容页。"
+  },
+  {
+   "seq": "24",
+   "id": "2.1.2",
+   "name": "条件概率、全概公式与逆概公式",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C09"
+   ],
+   "desc": "展示条件概率、全概公式与逆概公式的内容页。"
+  },
+  {
+   "seq": "25",
+   "id": "2.1.3",
+   "name": "独立试验序列概型 + 事件交与并示意图",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W4",
+   "objects": [
+    "C10",
+    "C46"
+   ],
+   "desc": "展示独立试验序列概型 + 事件交与并示意图的内容页。"
+  },
+  {
+   "seq": "26",
+   "id": "2.1.4",
+   "name": "逆概公式更新前后对照",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W4",
+   "objects": [
+    "C52"
+   ],
+   "desc": "展示逆概公式更新前后对照的内容页。"
+  },
+  {
+   "seq": "27",
+   "id": "2.1.5",
+   "name": "逆概公式口语讲解",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W6",
+   "objects": [
+    "C55"
+   ],
+   "desc": "展示逆概公式口语讲解的内容页。"
+  },
+  {
+   "seq": "28",
+   "id": "2.1.6",
+   "name": "第一章随机事件与概率课件",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C62"
+   ],
+   "desc": "展示第一章随机事件与概率课件的内容页。"
+  },
+  {
+   "seq": "29",
+   "id": "2.2.0",
+   "name": "第二章列表",
+   "module": "资源学习",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "资源学习模块第二章的内容列表页。"
+  },
+  {
+   "seq": "30",
+   "id": "2.2.1",
+   "name": "离散型随机变量",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C11"
+   ],
+   "desc": "展示离散型随机变量的内容页。"
+  },
+  {
+   "seq": "31",
+   "id": "2.2.2",
+   "name": "连续型分布与分布函数",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C12"
+   ],
+   "desc": "展示连续型分布与分布函数的内容页。"
+  },
+  {
+   "seq": "32",
+   "id": "2.2.3",
+   "name": "正态密度曲线",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W4",
+   "objects": [
+    "C47"
+   ],
+   "desc": "展示正态密度曲线的内容页。"
+  },
+  {
+   "seq": "33",
+   "id": "2.2.4",
+   "name": "二项分布条形图",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W4",
+   "objects": [
+    "C48"
+   ],
+   "desc": "展示二项分布条形图的内容页。"
+  },
+  {
+   "seq": "34",
+   "id": "2.2.5",
+   "name": "泊松分布条形图",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W4",
+   "objects": [
+    "C49"
+   ],
+   "desc": "展示泊松分布条形图的内容页。"
+  },
+  {
+   "seq": "35",
+   "id": "2.2.6",
+   "name": "正态密度随标准差变化",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W5",
+   "objects": [
+    "C53"
+   ],
+   "desc": "展示正态密度随标准差变化的内容页。"
+  },
+  {
+   "seq": "36",
+   "id": "2.2.7",
+   "name": "标准化的四步演示",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W5",
+   "objects": [
+    "C54"
+   ],
+   "desc": "展示标准化的四步演示的内容页。"
+  },
+  {
+   "seq": "37",
+   "id": "2.2.8",
+   "name": "第二章随机变量课件",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C63"
+   ],
+   "desc": "展示第二章随机变量课件的内容页。"
+  },
+  {
+   "seq": "38",
+   "id": "2.3.0",
+   "name": "第三章列表",
+   "module": "资源学习",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "资源学习模块第三章的内容列表页。"
+  },
+  {
+   "seq": "39",
+   "id": "2.3.1",
+   "name": "期望、方差与切比雪夫不等式",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C13"
+   ],
+   "desc": "展示期望、方差与切比雪夫不等式的内容页。"
+  },
+  {
+   "seq": "40",
+   "id": "2.3.2",
+   "name": "第三章数字特征课件",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C64"
+   ],
+   "desc": "展示第三章数字特征课件的内容页。"
+  },
+  {
+   "seq": "41",
+   "id": "2.4.0",
+   "name": "第四章列表",
+   "module": "资源学习",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "资源学习模块第四章的内容列表页。"
+  },
+  {
+   "seq": "42",
+   "id": "2.4.1",
+   "name": "联合分布、独立性与二维正态",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C14"
+   ],
+   "desc": "展示联合分布、独立性与二维正态的内容页。"
+  },
+  {
+   "seq": "43",
+   "id": "2.4.2",
+   "name": "协方差、相关系数与条件期望",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C15"
+   ],
+   "desc": "展示协方差、相关系数与条件期望的内容页。"
+  },
+  {
+   "seq": "44",
+   "id": "2.4.3",
+   "name": "大数定律与中心极限定理",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C16"
+   ],
+   "desc": "展示大数定律与中心极限定理的内容页。"
+  },
+  {
+   "seq": "45",
+   "id": "2.4.4",
+   "name": "样本均值趋向对称的示意",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W4",
+   "objects": [
+    "C50"
+   ],
+   "desc": "展示样本均值趋向对称的示意的内容页。"
+  },
+  {
+   "seq": "46",
+   "id": "2.4.5",
+   "name": "线性相关散点图",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W4",
+   "objects": [
+    "C51"
+   ],
+   "desc": "展示线性相关散点图的内容页。"
+  },
+  {
+   "seq": "47",
+   "id": "2.4.6",
+   "name": "第四章随机向量课件",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C65"
+   ],
+   "desc": "展示第四章随机向量课件的内容页。"
+  },
+  {
+   "seq": "48",
+   "id": "2.4b.0",
+   "name": "期中列表",
+   "module": "资源学习",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "资源学习模块期中的内容列表页。"
+  },
+  {
+   "seq": "49",
+   "id": "2.4b.1",
+   "name": "期中复习范围",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C17"
+   ],
+   "desc": "展示期中复习范围的内容页。"
+  },
+  {
+   "seq": "50",
+   "id": "2.4b.2",
+   "name": "期中复习课件",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C66"
+   ],
+   "desc": "展示期中复习课件的内容页。"
+  },
+  {
+   "seq": "51",
+   "id": "2.5.0",
+   "name": "第五章列表",
+   "module": "资源学习",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "资源学习模块第五章的内容列表页。"
+  },
+  {
+   "seq": "52",
+   "id": "2.5.1",
+   "name": "最大似然估计与矩估计",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C18"
+   ],
+   "desc": "展示最大似然估计与矩估计的内容页。"
+  },
+  {
+   "seq": "53",
+   "id": "2.5.2",
+   "name": "期望与方差的置信区间",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C19"
+   ],
+   "desc": "展示期望与方差的置信区间的内容页。"
+  },
+  {
+   "seq": "54",
+   "id": "2.5.3",
+   "name": "第五章统计估值课件",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C67"
+   ],
+   "desc": "展示第五章统计估值课件的内容页。"
+  },
+  {
+   "seq": "55",
+   "id": "2.6.0",
+   "name": "第六章列表",
+   "module": "资源学习",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "资源学习模块第六章的内容列表页。"
+  },
+  {
+   "seq": "56",
+   "id": "2.6.1",
+   "name": "假设检验",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C20"
+   ],
+   "desc": "展示假设检验的内容页。"
+  },
+  {
+   "seq": "57",
+   "id": "2.6.2",
+   "name": "第六章假设检验课件",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C68"
+   ],
+   "desc": "展示第六章假设检验课件的内容页。"
+  },
+  {
+   "seq": "58",
+   "id": "2.7.0",
+   "name": "第七章列表",
+   "module": "资源学习",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "资源学习模块第七章的内容列表页。"
+  },
+  {
+   "seq": "59",
+   "id": "2.7.1",
+   "name": "回归分析",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C21"
+   ],
+   "desc": "展示回归分析的内容页。"
+  },
+  {
+   "seq": "60",
+   "id": "2.7.2",
+   "name": "第七章回归课件",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C69"
+   ],
+   "desc": "展示第七章回归课件的内容页。"
+  },
+  {
+   "seq": "61",
+   "id": "2.7b.0",
+   "name": "期末列表",
+   "module": "资源学习",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "资源学习模块期末的内容列表页。"
+  },
+  {
+   "seq": "62",
+   "id": "2.7b.1",
+   "name": "期末复习范围",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C22"
+   ],
+   "desc": "展示期末复习范围的内容页。"
+  },
+  {
+   "seq": "63",
+   "id": "2.7b.2",
+   "name": "期末复习课件",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C70"
+   ],
+   "desc": "展示期末复习课件的内容页。"
+  },
+  {
+   "seq": "64",
+   "id": "2.9.0",
+   "name": "拓展列表",
+   "module": "资源学习",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "资源学习模块拓展的内容列表页。"
+  },
+  {
+   "seq": "65",
+   "id": "2.9.1",
+   "name": "Seeing Theory可视化",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C57"
+   ],
+   "desc": "展示Seeing Theory可视化的内容页。"
+  },
+  {
+   "seq": "66",
+   "id": "2.9.2",
+   "name": "STAT 414公开讲义",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C58"
+   ],
+   "desc": "展示STAT 414公开讲义的内容页。"
+  },
+  {
+   "seq": "67",
+   "id": "2.9.3",
+   "name": "概率统计开放教材",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C59"
+   ],
+   "desc": "展示概率统计开放教材的内容页。"
+  },
+  {
+   "seq": "68",
+   "id": "2.9.4",
+   "name": "SciPy统计函数文档",
+   "module": "资源学习",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C60"
+   ],
+   "desc": "展示SciPy统计函数文档的内容页。"
+  },
+  {
+   "seq": "69",
+   "id": "3.1.0",
+   "name": "第一章列表",
+   "module": "练习核对",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "练习核对模块第一章的内容列表页。"
+  },
+  {
+   "seq": "70",
+   "id": "3.1.1",
+   "name": "例题逆概公式",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C24"
+   ],
+   "desc": "展示例题逆概公式的内容页。"
+  },
+  {
+   "seq": "71",
+   "id": "3.1.2",
+   "name": "例题古典概型的有放回与无放回",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C25"
+   ],
+   "desc": "展示例题古典概型的有放回与无放回的内容页。"
+  },
+  {
+   "seq": "72",
+   "id": "3.1.3",
+   "name": "练习条件概率",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C29"
+   ],
+   "desc": "展示练习条件概率的内容页。"
+  },
+  {
+   "seq": "73",
+   "id": "3.1.4",
+   "name": "练习全概公式与逆概公式",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C30"
+   ],
+   "desc": "展示练习全概公式与逆概公式的内容页。"
+  },
+  {
+   "seq": "74",
+   "id": "3.1.5",
+   "name": "练习独立试验序列",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C31"
+   ],
+   "desc": "展示练习独立试验序列的内容页。"
+  },
+  {
+   "seq": "75",
+   "id": "3.1.6",
+   "name": "练习两枚骰子至少出现一枚六点",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C35"
+   ],
+   "desc": "展示练习两枚骰子至少出现一枚六点的内容页。"
+  },
+  {
+   "seq": "76",
+   "id": "3.2.0",
+   "name": "第二章列表",
+   "module": "练习核对",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "练习核对模块第二章的内容列表页。"
+  },
+  {
+   "seq": "77",
+   "id": "3.2.1",
+   "name": "练习正态区间概率",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C36"
+   ],
+   "desc": "展示练习正态区间概率的内容页。"
+  },
+  {
+   "seq": "78",
+   "id": "3.3.0",
+   "name": "第三章列表",
+   "module": "练习核对",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "练习核对模块第三章的内容列表页。"
+  },
+  {
+   "seq": "79",
+   "id": "3.3.1",
+   "name": "练习期望与方差",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C32"
+   ],
+   "desc": "展示练习期望与方差的内容页。"
+  },
+  {
+   "seq": "80",
+   "id": "3.4.0",
+   "name": "第四章列表",
+   "module": "练习核对",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "练习核对模块第四章的内容列表页。"
+  },
+  {
+   "seq": "81",
+   "id": "3.4.1",
+   "name": "练习中心极限定理",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C33"
+   ],
+   "desc": "展示练习中心极限定理的内容页。"
+  },
+  {
+   "seq": "82",
+   "id": "3.4.2",
+   "name": "练习二维样本的相关系数",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C37"
+   ],
+   "desc": "展示练习二维样本的相关系数的内容页。"
+  },
+  {
+   "seq": "83",
+   "id": "3.4b.0",
+   "name": "期中列表",
+   "module": "练习核对",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "练习核对模块期中的内容列表页。"
+  },
+  {
+   "seq": "84",
+   "id": "3.4b.1",
+   "name": "21秋期中试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C90"
+   ],
+   "desc": "展示21秋期中试题的内容页。"
+  },
+  {
+   "seq": "85",
+   "id": "3.4b.2",
+   "name": "22某期中试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C91"
+   ],
+   "desc": "展示22某期中试题的内容页。"
+  },
+  {
+   "seq": "86",
+   "id": "3.4b.3",
+   "name": "23春期中试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C92"
+   ],
+   "desc": "展示23春期中试题的内容页。"
+  },
+  {
+   "seq": "87",
+   "id": "3.4b.4",
+   "name": "24春期中试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C93"
+   ],
+   "desc": "展示24春期中试题的内容页。"
+  },
+  {
+   "seq": "88",
+   "id": "3.4b.5",
+   "name": "24秋期中试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C94"
+   ],
+   "desc": "展示24秋期中试题的内容页。"
+  },
+  {
+   "seq": "89",
+   "id": "3.4b.6",
+   "name": "25春期中试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C95"
+   ],
+   "desc": "展示25春期中试题的内容页。"
+  },
+  {
+   "seq": "90",
+   "id": "3.4b.7",
+   "name": "某年期中试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C96"
+   ],
+   "desc": "展示某年期中试题的内容页。"
+  },
+  {
+   "seq": "91",
+   "id": "3.5.0",
+   "name": "第五章列表",
+   "module": "练习核对",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "练习核对模块第五章的内容列表页。"
+  },
+  {
+   "seq": "92",
+   "id": "3.5.1",
+   "name": "例题正态总体的最大似然估计",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C26"
+   ],
+   "desc": "展示例题正态总体的最大似然估计的内容页。"
+  },
+  {
+   "seq": "93",
+   "id": "3.5.2",
+   "name": "例题均值的置信区间",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C27"
+   ],
+   "desc": "展示例题均值的置信区间的内容页。"
+  },
+  {
+   "seq": "94",
+   "id": "3.5.3",
+   "name": "练习矩估计",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C38"
+   ],
+   "desc": "展示练习矩估计的内容页。"
+  },
+  {
+   "seq": "95",
+   "id": "3.5.4",
+   "name": "练习方差未知时的均值区间",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C39"
+   ],
+   "desc": "展示练习方差未知时的均值区间的内容页。"
+  },
+  {
+   "seq": "96",
+   "id": "3.6.0",
+   "name": "第六章列表",
+   "module": "练习核对",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "练习核对模块第六章的内容列表页。"
+  },
+  {
+   "seq": "97",
+   "id": "3.6.1",
+   "name": "例题已知方差时检验均值",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C28"
+   ],
+   "desc": "展示例题已知方差时检验均值的内容页。"
+  },
+  {
+   "seq": "98",
+   "id": "3.6.2",
+   "name": "练习一个正态总体的均值检验",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C34"
+   ],
+   "desc": "展示练习一个正态总体的均值检验的内容页。"
+  },
+  {
+   "seq": "99",
+   "id": "3.7.0",
+   "name": "第七章列表",
+   "module": "练习核对",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "练习核对模块第七章的内容列表页。"
+  },
+  {
+   "seq": "100",
+   "id": "3.7.1",
+   "name": "练习回归直线的斜率检验",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W7",
+   "objects": [
+    "C40"
+   ],
+   "desc": "展示练习回归直线的斜率检验的内容页。"
+  },
+  {
+   "seq": "101",
+   "id": "3.7b.0",
+   "name": "期末列表",
+   "module": "练习核对",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "练习核对模块期末的内容列表页。"
+  },
+  {
+   "seq": "102",
+   "id": "3.7b.1",
+   "name": "20春期末试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C97"
+   ],
+   "desc": "展示20春期末试题的内容页。"
+  },
+  {
+   "seq": "103",
+   "id": "3.7b.2",
+   "name": "22春期末试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C98"
+   ],
+   "desc": "展示22春期末试题的内容页。"
+  },
+  {
+   "seq": "104",
+   "id": "3.7b.3",
+   "name": "22秋期末试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C99"
+   ],
+   "desc": "展示22秋期末试题的内容页。"
+  },
+  {
+   "seq": "105",
+   "id": "3.7b.4",
+   "name": "23春期末试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C100"
+   ],
+   "desc": "展示23春期末试题的内容页。"
+  },
+  {
+   "seq": "106",
+   "id": "3.7b.5",
+   "name": "24春期末试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C101"
+   ],
+   "desc": "展示24春期末试题的内容页。"
+  },
+  {
+   "seq": "107",
+   "id": "3.7b.6",
+   "name": "25春期末试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C102"
+   ],
+   "desc": "展示25春期末试题的内容页。"
+  },
+  {
+   "seq": "108",
+   "id": "3.7b.7",
+   "name": "25秋期末试题",
+   "module": "练习核对",
+   "type": "内容页",
+   "template": "W8",
+   "objects": [
+    "C103"
+   ],
+   "desc": "展示25秋期末试题的内容页。"
+  },
+  {
+   "seq": "109",
+   "id": "4.0.0",
+   "name": "个人记录列表",
+   "module": "个人记录",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "个人记录模块全课程的内容列表页。"
+  },
+  {
+   "seq": "110",
+   "id": "4.0.1",
+   "name": "错因记录写哪些内容",
+   "module": "个人记录",
+   "type": "内容页",
+   "template": "W9",
+   "objects": [
+    "C41"
+   ],
+   "desc": "展示错因记录写哪些内容的内容页。"
+  },
+  {
+   "seq": "111",
+   "id": "4.0.2",
+   "name": "考前回访清单",
+   "module": "个人记录",
+   "type": "内容页",
+   "template": "W9",
+   "objects": [
+    "C42"
+   ],
+   "desc": "展示考前回访清单的内容页。"
+  },
+  {
+   "seq": "112",
+   "id": "4.0.3",
+   "name": "收藏与学习位置",
+   "module": "个人记录",
+   "type": "内容页",
+   "template": "W9",
+   "objects": [
+    "C43"
+   ],
+   "desc": "展示收藏与学习位置的内容页。"
+  }
+ ]
+}

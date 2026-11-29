@@ -1,0 +1,5 @@
+概率统计开放教材
+
+Hossein Pishro-Nik 编写的 Introduction to Probability, Statistics, and Random Processes 可以在线阅读，覆盖概率公理、随机变量、极限定理和推断入门。本网站不摘录其中的段落。需要更完整的推导时，从这里按主题查找。
+地址 https://www.probabilitycourse.com/
+难度为拓展。

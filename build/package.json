@@ -1,0 +1,9 @@
+{
+  "name": "gaiyoushu-build",
+  "private": true,
+  "version": "1.0.0",
+  "description": "KaTeX prerendering helper for the Gaiyoushu static site builder",
+  "dependencies": {
+    "katex": "^0.16.11"
+  }
+}

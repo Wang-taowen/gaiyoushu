@@ -1,0 +1,5 @@
+SciPy统计函数文档
+
+SciPy 的统计模块提供常见分布的概率质量、密度、分布函数和分位点。标准化以后的数值若不想只靠表上的三位近似，可以用它复核。软件输出不能代替题目要求的书写步骤。
+地址 https://docs.scipy.org/doc/scipy/reference/stats.html
+难度为拓展。

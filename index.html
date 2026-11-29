@@ -1,10 +1,196 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="概有数 · 北京大学《概率统计（B）》课程学习工作台"><title>概有数 · 看见世界的不确定性</title><link rel="icon" href="logo.png"><link rel="stylesheet" href="style.css"><script src="data.js" defer></script><script src="app.js" defer></script></head>
-<body>
-<header class="top"><div class="top-inner"><a class="brand" href="#course"><img src="logo.png" alt=""><span>概有数<small>GAI YOU SHU</small></span></a><nav id="nav" aria-label="主导航"></nav><button class="term" data-action="scope"><span></span> 课程范围 <b>⌄</b></button></div></header>
-<main class="shell" id="main"></main>
-<footer class="footer"><div><strong>概有数</strong> <span>看见世界的不确定性</span></div><span>元组 · 概率统计（B）学习原型</span></footer>
-<dialog id="modal"><div id="modal-content"></div></dialog>
-<div id="toast" role="status"></div>
-</body></html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>概有数 · 看见世界的不确定性 · 概有数</title>
+<meta name="description" content="北京大学《概率统计（B）》学习网站：课程定位、资源学习、练习核对与个人记录。">
+<meta name="theme-color" content="#04306b">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="stylesheet" href="assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="assets/css/site.css">
+
+</head>
+<body class="">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a class="brand" href="index.html" aria-label="概有数 首页">
+        <img src="assets/img/logo.png" alt="概有数标志">
+        <span class="brand-name">概有数</span>
+        <span class="brand-slogan">看见世界的不确定性</span>
+      </a>
+      <div class="header-tools">
+        <div class="search-mini">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <form action="search.html" role="search">
+            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <kbd>/</kbd>
+          </form>
+        </div>
+        <div id="user-slot"></div>
+      </div>
+    </div>
+    <nav class="header-nav" aria-label="主导航">
+      <a href="index.html" class="" aria-current="page">首页 <span class="no">00</span></a><a href="pages/1.0.0.html" class="m-locate">课程定位 <span class="no">01</span></a><a href="pages/2.1.0.html" class="m-resource">资源学习 <span class="no">02</span></a><a href="pages/3.1.0.html" class="m-practice">练习核对 <span class="no">03</span></a><a href="pages/4.0.0.html" class="m-record">个人记录 <span class="no">04</span></a><a href="search.html" class="">检索 <span class="no">⌕</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="">
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="eyebrow">北京大学 · 概率统计（B）· 2026 秋季</span>
+      <h1>把一门课，<br><span class="thin">收进一个网站。</span></h1>
+      <p class="hero-lede">概有数把《概率统计讲义》第三版的章节、2026 年秋季公开课件、公式与附表、往年试题，以及你的错因记录，按课程本身的顺序放在一起：先在课程定位确认范围，再进入资源学习，做完练习回来核对，最后把错的步骤留给自己。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary btn-lg" href="pages/2.1.1.html">从第一章开始 <span class="arr">→</span></a>
+        <a class="btn btn-outline btn-lg" href="search.html">检索材料</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>112</b><span>页面 / PAGES</span></div>
+        <div class="stat"><b>87</b><span>内容条目 / ITEMS</span></div>
+        <div class="stat"><b>48</b><span>受控术语 / TERMS</span></div>
+        <div class="stat"><b>10</b><span>公开课件 / DECKS</span></div>
+      </div>
+    </div>
+    <div class="hero-plate">
+      <span class="plate-badge">PAPER &amp; PROBABILITY</span>
+      <div class="plate">
+        <svg viewBox="0 0 460 300" role="img" aria-label="标准正态密度曲线，标注负一到一的区间约占 68.3%">
+  <defs>
+    <linearGradient id="gys-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#04306b" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#04306b" stop-opacity="0.05"/>
+    </linearGradient>
+  </defs>
+  <line x1="46" y1="199.8" x2="430" y2="199.8" stroke="#e5dfd2" stroke-width="1"/><line x1="46" y1="151.5" x2="430" y2="151.5" stroke="#e5dfd2" stroke-width="1"/><line x1="46" y1="103.2" x2="430" y2="103.2" stroke="#e5dfd2" stroke-width="1"/><line x1="46" y1="55.0" x2="430" y2="55.0" stroke="#e5dfd2" stroke-width="1"/><line x1="46.0" y1="55" x2="46.0" y2="248" stroke="#efeadd" stroke-width="1"/><line x1="183.1" y1="55" x2="183.1" y2="248" stroke="#efeadd" stroke-width="1"/><line x1="238.0" y1="55" x2="238.0" y2="248" stroke="#efeadd" stroke-width="1"/><line x1="292.9" y1="55" x2="292.9" y2="248" stroke="#efeadd" stroke-width="1"/><line x1="430.0" y1="55" x2="430.0" y2="248" stroke="#efeadd" stroke-width="1"/>
+  <line x1="46" y1="248" x2="430" y2="248" stroke="#434c59" stroke-width="1.2"/>
+  <line x1="46" y1="55" x2="46" y2="248" stroke="#434c59" stroke-width="1.2"/>
+  <path d="M 183.1 248.0 L 183.1,130.9 L 185.9,125.1 L 188.6,119.3 L 191.4,113.5 L 194.1,107.9 L 196.9,102.3 L 199.6,96.9 L 202.3,91.8 L 205.1,86.8 L 207.8,82.1 L 210.6,77.7 L 213.3,73.6 L 216.1,69.8 L 218.8,66.5 L 221.5,63.5 L 224.3,60.9 L 227.0,58.8 L 229.8,57.2 L 232.5,56.0 L 235.3,55.2 L 238.0,55.0 L 240.7,55.2 L 243.5,56.0 L 246.2,57.2 L 249.0,58.8 L 251.7,60.9 L 254.5,63.5 L 257.2,66.5 L 259.9,69.8 L 262.7,73.6 L 265.4,77.7 L 268.2,82.1 L 270.9,86.8 L 273.7,91.8 L 276.4,96.9 L 279.1,102.3 L 281.9,107.9 L 284.6,113.5 L 287.4,119.3 L 290.1,125.1 L 292.9,130.9 L 292.9 248.0 Z" fill="url(#gys-fill)"/>
+  <path d="M 46.0,247.6 L 50.8,247.4 L 55.6,247.2 L 60.4,247.0 L 65.2,246.6 L 70.0,246.2 L 74.8,245.7 L 79.6,245.0 L 84.4,244.2 L 89.2,243.1 L 94.0,241.8 L 98.8,240.3 L 103.6,238.4 L 108.4,236.2 L 113.2,233.5 L 118.0,230.4 L 122.8,226.7 L 127.6,222.5 L 132.4,217.7 L 137.2,212.3 L 142.0,206.3 L 146.8,199.5 L 151.6,192.2 L 156.4,184.2 L 161.2,175.6 L 166.0,166.4 L 170.8,156.9 L 175.6,146.9 L 180.4,136.8 L 185.2,126.6 L 190.0,116.4 L 194.8,106.5 L 199.6,96.9 L 204.4,88.0 L 209.2,79.8 L 214.0,72.6 L 218.8,66.5 L 223.6,61.5 L 228.4,57.9 L 233.2,55.7 L 238.0,55.0 L 242.8,55.7 L 247.6,57.9 L 252.4,61.5 L 257.2,66.5 L 262.0,72.6 L 266.8,79.8 L 271.6,88.0 L 276.4,96.9 L 281.2,106.5 L 286.0,116.4 L 290.8,126.6 L 295.6,136.8 L 300.4,146.9 L 305.2,156.9 L 310.0,166.4 L 314.8,175.6 L 319.6,184.2 L 324.4,192.2 L 329.2,199.5 L 334.0,206.3 L 338.8,212.3 L 343.6,217.7 L 348.4,222.5 L 353.2,226.7 L 358.0,230.4 L 362.8,233.5 L 367.6,236.2 L 372.4,238.4 L 377.2,240.3 L 382.0,241.8 L 386.8,243.1 L 391.6,244.2 L 396.4,245.0 L 401.2,245.7 L 406.0,246.2 L 410.8,246.6 L 415.6,247.0 L 420.4,247.2 L 425.2,247.4 L 430.0,247.6" fill="none" stroke="#04306b" stroke-width="2.2"/>
+  <line x1="183.1" y1="248" x2="183.1" y2="130.9" stroke="#d9731f" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="292.9" y1="248" x2="292.9" y2="130.9" stroke="#d9731f" stroke-width="1" stroke-dasharray="4 4"/>
+  <text x="238.0" y="236" text-anchor="middle" font-size="11" fill="#737c88">0</text>
+  <text x="183.1" y="264" text-anchor="middle" font-size="11" fill="#a8520f">−1</text>
+  <text x="292.9" y="264" text-anchor="middle" font-size="11" fill="#a8520f">1</text>
+  <text x="348.0" y="88" font-size="12" fill="#04306b" font-family="Cascadia Mono, monospace">N(0, 1)</text>
+  <text x="238.0" y="210" text-anchor="middle" font-size="15" font-weight="600" fill="#04306b">68.3%</text>
+  <circle cx="323.0" cy="189.9" r="5" fill="#d9731f"/>
+  <line x1="323.0" y1="189.9" x2="323.0" y2="248" stroke="#d9731f" stroke-width="1"/>
+  <text x="331.9" y="205.9" font-size="10.5" fill="#a8520f">观测值</text>
+  <text x="46" y="288" font-size="10.5" fill="#9aa1ab">−3.5</text>
+  <text x="418.0" y="288" font-size="10.5" fill="#9aa1ab">3.5</text>
+</svg>
+        <div class="plate-caption"><span>图 0.0.1 · 标准正态密度与 68.3% 区间</span><span class="fig">Φ(1) − Φ(−1)</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="continue-wrap"><div class="container">
+  <div class="continue-card">
+    <div class="cc-label">继续学习<br>LEARNING POSITION</div>
+    <div class="cc-body">
+      <div class="cc-title" id="home-continue-title"><span class="no">2.1.1</span>从第一章开始</div>
+      <div class="cc-desc" id="home-continue-desc">登录后自动记录学习位置；未登录时，从第一章第一节进入。</div>
+    </div>
+    <div class="cc-action"><a class="btn btn-primary btn-sm" id="home-continue-link" href="pages/2.1.1.html">进入 →</a></div>
+  </div>
+</div></section>
+<section class="home-section"><div class="container">
+  <div class="section-label">四个模块 · INFORMATION ARCHITECTURE</div>
+  <div class="module-grid"><a class="module-card m-locate" href="pages/1.0.0.html">
+  <div class="mc-top"><span class="mc-no">01 / LOCATE</span><span class="mc-count">10 个页面</span></div>
+  <h3>课程定位</h3><p>开课之前先确认范围：教材与课件对照、两类学习路径、页面用词。</p>
+  <span class="mc-link">进入模块 <span class="arr">→</span></span>
+</a><a class="module-card m-resource" href="pages/2.1.0.html">
+  <div class="mc-top"><span class="mc-no">02 / STUDY</span><span class="mc-count">55 个页面</span></div>
+  <h3>资源学习</h3><p>从先修回顾到七章导读，收齐公开课件、教材解析、公式汇编与附表。</p>
+  <span class="mc-link">进入模块 <span class="arr">→</span></span>
+</a><a class="module-card m-practice" href="pages/3.1.0.html">
+  <div class="mc-top"><span class="mc-no">03 / PRACTICE</span><span class="mc-count">40 个页面</span></div>
+  <h3>练习核对</h3><p>17 组例题与练习、14 套期中期末题。先做后对，解析回链讲解编号。</p>
+  <span class="mc-link">进入模块 <span class="arr">→</span></span>
+</a><a class="module-card m-record" href="pages/4.0.0.html">
+  <div class="mc-top"><span class="mc-no">04 / RECORD</span><span class="mc-count">4 个页面</span></div>
+  <h3>个人记录</h3><p>收藏、错因、考前回访清单与学习位置；只保存编号，仅本人可见。</p>
+  <span class="mc-link">进入模块 <span class="arr">→</span></span>
+</a></div>
+</div></section>
+<section class="home-section persona-section"><div class="container">
+  <div class="section-label">两类画像 · PERSONAS</div>
+  <div class="persona-grid">
+    <a class="persona-card" href="pages/1.0.3.html">
+      <span class="p-tag">PERSONA 01 · 基础补足型</span>
+      <h3>先补先修，再回本章</h3>
+      <p>卡在排列组合或积分时，先读先修回顾，再回到当前章节的导读与课件，最后做该节同类题。错因里把所缺先修与当前小节分开写。</p>
+      <span class="p-link">查看学习路径 <span class="arr">→</span></span>
+    </a>
+    <a class="persona-card" href="pages/1.0.4.html">
+      <span class="p-tag">PERSONA 02 · 理解巩固型</span>
+      <h3>从往年题倒推条件</h3>
+      <p>先独立写出步骤，再展开解析或对照公式汇编。若错在适用条件，就回到该节导读，把误判与正确条件一起写入错因。</p>
+      <span class="p-link">查看学习路径 <span class="arr">→</span></span>
+    </a>
+  </div>
+</div></section>
+<section class="home-section"><div class="container">
+  <div class="section-label">常用入口 · SHORTCUTS</div>
+  <div class="quick-links">
+    <a href="pages/2.0.3.html"><span class="id">C80</span> 教材解析文本</a>
+    <a href="pages/2.0.4.html"><span class="id">C81</span> 公式汇编</a>
+    <a href="pages/2.0.5.html"><span class="id">C82</span> 教材附表</a>
+    <a href="pages/1.0.7.html"><span class="id">L01–L48</span> 页面用词对照</a>
+    <a href="pages/1.0.9.html"><span class="id">C56</span> 进入网站怎么走（音频）</a>
+    <a href="search.html"><span class="id">⌕</span> 按术语检索</a>
+  </div>
+  <p class="home-note">本站为静态学习网站：所有页面可离线打开，不设后台数据库。登录与个人记录保存在本机浏览器；往年题为公开回忆整理，解答仅供参考；外部拓展链接不进入当周默认列表。</p>
+</div></section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="assets/img/logo.png" alt="">
+        <div>
+          <div class="name">概有数</div>
+          <p>北京大学《概率统计（B）》学习网站。把教材、公开课件、公式附表与往年题，按课程本身的章节收在一起。</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>四个模块</h4>
+        <ul>
+          <li><a href="pages/1.0.0.html">课程定位</a></li>
+          <li><a href="pages/2.1.0.html">资源学习</a></li>
+          <li><a href="pages/3.1.0.html">练习核对</a></li>
+          <li><a href="pages/4.0.0.html">个人记录</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程资料</h4>
+        <ul>
+          <li><a href="pages/2.0.3.html">教材解析文本</a></li>
+          <li><a href="pages/2.0.4.html">公式汇编</a></li>
+          <li><a href="pages/2.0.5.html">教材附表</a></li>
+          <li><a href="pages/1.0.7.html">页面用词对照</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程信息</h4>
+        <p>教材：《概率统计讲义》第三版<br>学期：2026 至 2027 学年第一学期<br>课件：2026 年秋季公开课<br>制作：第 1 小组「元组」</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span>元组 · 看见世界的不确定性</span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
+    </div>
+  </div>
+</footer>
+<button class="back-top" id="back-top" type="button" aria-label="回到顶部">↑</button>
+<script>window.GYS_BASE='';</script>
+<script src="assets/js/data.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>第三章数字特征课件 · 概有数</title>
+<meta name="description" content="2026年秋季公开课件第三章，中心是期望、方差和切比雪夫不等式。">
+<meta name="theme-color" content="#04306b">
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="stylesheet" href="../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body class="">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a class="brand" href="../index.html" aria-label="概有数 首页">
+        <img src="../assets/img/logo.png" alt="概有数标志">
+        <span class="brand-name">概有数</span>
+        <span class="brand-slogan">看见世界的不确定性</span>
+      </a>
+      <div class="header-tools">
+        <div class="search-mini">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <form action="../search.html" role="search">
+            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <kbd>/</kbd>
+          </form>
+        </div>
+        <div id="user-slot"></div>
+      </div>
+    </div>
+    <nav class="header-nav" aria-label="主导航">
+      <a href="../index.html" class="">首页 <span class="no">00</span></a><a href="../pages/1.0.0.html" class="m-locate">课程定位 <span class="no">01</span></a><a href="../pages/2.1.0.html" class="m-resource" aria-current="page">资源学习 <span class="no">02</span></a><a href="../pages/3.1.0.html" class="m-practice">练习核对 <span class="no">03</span></a><a href="../pages/4.0.0.html" class="m-record">个人记录 <span class="no">04</span></a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page-wrap">
+<div id="page-data" hidden data-page="2.3.2" data-title="第三章数字特征课件" data-module="资源学习" data-chapter="第三章"></div><div class="container">
+  <div class="container">
+  <section class="page-head m-resource">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="2.1.0.html">资源学习</a><span class="sep">/</span><a href="2.3.0.html">第三章列表</a><span class="sep">/</span><span class="here">第三章数字特征课件</span></nav>
+    <div class="page-head-top">
+      <h1 class="page-title">第三章数字特征课件</h1>
+      <div class="page-actions">
+        <a class="btn btn-outline btn-sm back-btn" href="2.3.0.html">← 返回第三章列表</a>
+        <div class="page-meta-label">页面编号 2.3.2<br>模板 W3 · 文本内容页<br>内容 C64</div>
+      </div>
+    </div>
+    
+    <div class="summary-panel">
+  <div>
+    <div class="sp-label">摘要 · SUMMARY</div>
+    <p class="sp-text">2026年秋季公开课件第三章，中心是期望、方差和切比雪夫不等式。</p>
+    <div class="sp-terms"><a class="term-chip" href="../search.html?q=%E6%9C%9F%E6%9C%9B%E4%B8%8E%E6%96%B9%E5%B7%AE">期望与方差</a></div>
+  </div>
+  <aside class="summary-side"><div class="meta-row"><span class="k">知识点</span><span class="v">期望与方差</span></div><div class="meta-row"><span class="k">适用对象</span><span class="v">全体修课学生</span></div><div class="meta-row"><span class="k">难度</span><span class="v">课程同步</span></div><div class="meta-row"><span class="k">责任者</span><span class="v">李东风、邓明华</span></div><div class="meta-row"><span class="k">更新</span><span class="v">2026年11月9日</span></div></aside>
+</div>
+  </section>
+</div>
+  <div class="content-layout no-toc">
+    <div>
+      <article class="article-card">
+  <p class="article-sec-label"><span class="cn">课件</span> DECK / C64 · CONTENT</p>
+  <div class="exam-notice"><span class="en-item"><b>讲次</b> Lecture3(1)</span><span class="sep">·</span><span class="en-item"><b>幻灯片</b> 68 页</span><span class="sep">·</span><span class="en-item"><b>来源</b> 2026 年秋季公开课件（李东风、邓明华）</span><span class="en-tip">按 Slide 编号排列</span></div>
+  
+  <div class="prose"><div class="slide-sep" id="slide-1"><span class="no">SLIDE 001</span><span class="line"></span></div><pre class="slide-pre">概率统计B
+      第三章随机变量的数字特征
+
+          原著：陈家鼎、刘婉如、汪仁官
+            制作：李东风，邓明华
+
+                            2026 年秋季</pre>
+<div class="slide-sep" id="slide-2"><span class="no">SLIDE 002</span><span class="line"></span></div><pre class="slide-pre">本章目录
+
+   1 离散型随机变量的期望
+
+   2 连续型随机变量的期望
+
+   3 期望的简单性质及随机变量函数的期望公式
+
+   4 方差及其简单性质
+
+   5 其它</pre>
+<div class="slide-sep" id="slide-3"><span class="no">SLIDE 003</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 离散型随机变量的期望
+   期望
+   几个常用分布的期望
+
+   2 连续型随机变量的期望
+
+   3 期望的简单性质及随机变量函数的期望公式
+
+   4 方差及其简单性质
+
+   5 其它</pre>
+<div class="slide-sep" id="slide-4"><span class="no">SLIDE 004</span><span class="line"></span></div><pre class="slide-pre">随机变量的数字特征
+
+   随机变量的概率函数（PMF）、密度函数（PDF）、分布函数是对随
+   机变量分布的最完整刻画。
+
+   但实际中分布难以描述和确定。
+   容易计算分布的一些数字特征：
+    ▶中心位置特征；
+    ▶分散程度特征。
+
+   期望是重要的概率论研究工具。</pre>
+<div class="slide-sep" id="slide-5"><span class="no">SLIDE 005</span><span class="line"></span></div><pre class="slide-pre">期望
+
+   例设某种彩票发行了10 万张，每张售1 元，其中10 张有奖，各
+    奖励5000 元，其它无奖。
+   问：买一张彩票，平均盈利多少？
+   设X 为盈利的随机变量。则X = 10000 −1 或−1。
+     X   4999       -1
+       p     10    1 −   10              100000        100000
+   平均盈利为
+
+                          10              10
+         EX = 4999 ·     −1 · (1 −     = −0.5（元）                        100000          100000)</pre>
+<div class="slide-sep" id="slide-6"><span class="no">SLIDE 006</span><span class="line"></span></div><pre class="slide-pre">期望
+
+   期望是一种加权平均，加权为每个值的取值概率。这与大量重复试
+   验时的结果是一致的。
+   比如，彩票例子中，如果用4999 与−1 直接算术平均得2499 元，
+   显然是荒谬的。原因是取4999 的概率远比取−1 的概率小得多。</pre>
+<div class="slide-sep" id="slide-7"><span class="no">SLIDE 007</span><span class="line"></span></div><pre class="slide-pre">放射性粒子求平均粒子数
+    X 频数 频率      pk
+      0    57  0.022  0.021
+      1   203  0.078  0.081
+      2   383  0.147  0.156
+      3   525  0.201  0.202
+      4   532  0.204  0.195
+      5   408  0.156  0.151
+      6   273  0.105  0.097
+      7   139  0.053  0.054
+      8    45  0.017  0.026
+      9    27  0.010  0.011
+  ≥10    16  0.006  0.007
+  总计  2608  1.000  1.000
+   平均粒子数的合理公式：
+                1
+               2608(0 × 57 + 1 × 203 + 2 × 383 + · · · + 10 × 16)     X
+        =     kˆpk  (ˆpk为取k 的百分比)</pre>
+<div class="slide-sep" id="slide-8"><span class="no">SLIDE 008</span><span class="line"></span></div><pre class="slide-pre">期望定义
+
+    定义1.1 设离散型随机变量X 的概率分布为
+
+                   P(X = xk) = pk, k = 1, 2, . . .
+
+   则称
+           X
+                                        xkpk
+                                              k
+
+   为随机变量X 的期望（或数学期望），记作EX 或E(X)。
+   要求求和绝对收敛，即P                                        k |xk|pk &lt; +∞.
+    EX 是随机变量取值的加权平均，按照概率的频率定义，这更符合
+   多次重复观测后随机变量的平均表现。也叫做X 的均值, 或X 的分
+   布的均值。</pre>
+<div class="slide-sep" id="slide-9"><span class="no">SLIDE 009</span><span class="line"></span></div><pre class="slide-pre">二点分布的期望
+
+    X 分布
+      X    1   0
+    概率  p  1-p
+
+                EX = 1 × p + 0 × (1 −p) = p</pre>
+<div class="slide-sep" id="slide-10"><span class="no">SLIDE 010</span><span class="line"></span></div><pre class="slide-pre">二项分布的期望
+
+    X ∼B(n, p),
+
+                  P(X = k) = Cknpkqn−k,   k = 0, 1, . . . , n
+
+   则
+
+       Xn    Xn
+           EX =   kP(X = k) =    kCknpkqn−k
+                        k=0             k=1
+       Xn     kn!
+             =                              k!(n −k)!pkqn−k
+                        k=1
+       Xn       np · (n −1)!
+             =                             (k −1)![(n −1) −(k −1)]!pk−1q(n−1)−(k−1)
+                        k=1
+        Xn−1    (n −1)!
+                =np                                     k′![(n −1) −k′]!pk′q(n−1)−k′
+                              k′=0
+        Xn−1
+                =np     Ck′n−1pk′q(n−1)−k′ = np
+                              k′=0</pre>
+<div class="slide-sep" id="slide-11"><span class="no">SLIDE 011</span><span class="line"></span></div><pre class="slide-pre">泊松分布的期望
+
+    X ∼Poisson(λ)
+
+                             λk
+             P(X = k) =   e−λ,   k = 0, 1, 2, . . . , (λ &gt; 0)
+                                     k!
+
+   则
+
+           X∞    λk
+                  EX =    k ·   e−λ
+                                                  k!
+                                  k=0
+            X∞   λk−1
+                         =e−λλ
+                                             (k −1)!
+                                       k=1
+            X∞  λk′
+                         =e−λλ
+                                                           k′!
+                                            k′=0
+                          =e−λλeλ = λ</pre>
+<div class="slide-sep" id="slide-12"><span class="no">SLIDE 012</span><span class="line"></span></div><pre class="slide-pre">超几何分布的期望
+
+   设X 服从参数为N,M,n 的超几何分布(n ≤N −M)：
+
+                    CmMCn−mN−M
+            P(X = m) =       m = 0, 1, 2, min(M, n)
+                         CnN</pre>
+<div class="slide-sep" id="slide-13"><span class="no">SLIDE 013</span><span class="line"></span></div><pre class="slide-pre">超几何分布期望
+
+                  min(M,n)X
+      EX =    m · P(X = m)
+
+               m=0
+                  min(M,n)X       M!
+        =    m
+                   m!(M −m)!
+               m=1
+                      (N −M)!           n!(N −n)!
+                          ·                                                ·
+                (n −m)![(N −M) −(n −m)]!     N!
+                  min(M,n)X     M · (M −1)!
+        =
+                  (m −1)![(M −1) −(m −1)]!
+               m=1
+                                    [(N −1) −(M −1)]!
+                          ·
+                   [(n −1) −(m −1)]![(N −1) −(M −1) −((n −1) −(m −1))]!
+              n · (n −1)![(N −1) −(n −1)]!
+                          ·
+                N · (N −1)!
+                    min(M−1,n−1)X    Cm′M−1C(n−1)−m′(N−1)−(M−1)        =nM
+          N                                Cn−1N−1                      m′=0
+        =nM
+          N</pre>
+<div class="slide-sep" id="slide-14"><span class="no">SLIDE 014</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 离散型随机变量的期望
+
+   2 连续型随机变量的期望
+
+   3 期望的简单性质及随机变量函数的期望公式
+
+   4 方差及其简单性质
+
+   5 其它</pre>
+<div class="slide-sep" id="slide-15"><span class="no">SLIDE 015</span><span class="line"></span></div><pre class="slide-pre">连续型随机变量的期望
+
+    定义2.1 设连续型随机变量的密度为p(x)，称
+                           Z ∞
+                                      xp(x)dx                        (2.1)
+                      −∞
+
+   为X 的期望（或均值），记作EX(或E(X))。
+                                        R ∞
+     要求(2.1) 的积分收敛才有期望，即  −∞|x|p(x)dx &lt; +∞。
+   解释：连续型随机变量的p(x) 是一个比例系数，不是概率。</pre>
+<div class="slide-sep" id="slide-16"><span class="no">SLIDE 016</span><span class="line"></span></div><pre class="slide-pre">把X 的取值范围划分为区间(xi, xi+1], i = 1, 2, . . . , 当p(x) 连续，
+   每个区间都很短时近似计算X 的平均为
+          X
+                EX ≈    xiP(xi &lt; X ≤xi+1)
+                                                             i
+                            Z          X   xi+1
+                 ≈          xp(x)dx
+                                                             i     xi
+                         Z ∞
+                 =     xp(x)dx
+                     −∞</pre>
+<div class="slide-sep" id="slide-17"><span class="no">SLIDE 017</span><span class="line"></span></div><pre class="slide-pre">均匀分布的期望
+
+    X ∼U(a, b):
+                   (
+                                            1   x ∈[a, b]                                    b−a                             p(x) =
+                                 0  其它
+
+                       Z ∞         Z b                                              1
+              EX =     xp(x)dx =    x ·                   −∞             a    b −adx
+                           1   x2 b   1  b2 −a2
+               =      =    ·
+                           b −a 2  a   2   b −a
+                 =a + b
+                           2
+
+    EX 是区间[a, b] 的中点。与“均匀”分布意义相符。</pre>
+<div class="slide-sep" id="slide-18"><span class="no">SLIDE 018</span><span class="line"></span></div><pre class="slide-pre">指数分布的期望
+
+    X ∼E(λ):
+                   (
+                                λe−λx  x ≥0
+                           p(x) =                                0   其它(λ &gt; 0)
+
+   期望
+                        Z ∞          Z ∞
+               EX =     xp(x)dx = λ    xe−λxdx
+                    −∞Z ∞              0                           1
+                =       te−tdt  (令t = λx)
+                       λ  0
+                                     Z ∞                           1      ∞
+                =   (−te−t)  +     e−tdt
+                       λ           0      0
+                           1
+                =
+                       λ
+
+   或者                  Z ∞                             1             1       1
+                EX =        te−tdt =    =                        λ  0          λΓ(2)  λ</pre>
+<div class="slide-sep" id="slide-19"><span class="no">SLIDE 019</span><span class="line"></span></div><pre class="slide-pre">正态分布
+    X ∼N(µ, σ2):
+
+                              1          −µ)2                         p(x) = √    exp  −(x
+                          2πσ         2σ2
+
+   期望
+             Z ∞
+      EX =     xp(x)dx
+           −∞
+             Z ∞                       1           −µ)2        =     x · √       · exp  −(x        dx
+           −∞    2πσ          2σ2
+                         (              Z ∞                            2)                       x −µ  µ    1             x −µ    −µ         =σ       +  √   exp −1          dx
+            −∞   σ    σ    2π       2   σ        σ
+              Z ∞                   Z ∞                       1          µ        1
+         =σ       t · √        2 dt + σ ·     ·   √        2 dt            −∞     2πe−t2      σ  −∞  2πe−t2
+         =σ · 0 + µ = µ</pre>
+<div class="slide-sep" id="slide-20"><span class="no">SLIDE 020</span><span class="line"></span></div><pre class="slide-pre">正态分布密度以x = µ 为对称轴，且µ 为均值。
+   其它分布如果也有对称轴x = c 且期望存在则其期望也等于c。</pre>
+<div class="slide-sep" id="slide-21"><span class="no">SLIDE 021</span><span class="line"></span></div><pre class="slide-pre">伽玛分布
+
+    X ∼Γ(α, β):
+              (
+                                         x &gt; 0                          Γ(α)xα−1e−βxβα                   p(x) =                      (α &gt; 0, β &gt; 0)
+                        0             x ≤0
+
+   期望
+                            Z ∞                        βα
+               EX =         xαe−βx dx
+                          Γ(α)  0
+                             Z ∞                            1
+                =           tαe−tdt  (令t = βx)
+                         Γ(α)β  0
+                   =Γ(α + 1) = α
+                          Γ(α)β    β
+
+   注意到EX 的积分计算中被积函数对应于Gamma(α + 1, β) 的密度函
+   数于是
+                             βα    βα+1    α
+                  EX =          =
+                              Γ(α) Γ(α + 1)   β</pre>
+<div class="slide-sep" id="slide-22"><span class="no">SLIDE 022</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 离散型随机变量的期望
+
+   2 连续型随机变量的期望
+
+   3 期望的简单性质及随机变量函数的期望公式
+   期望的简单性质
+   随机变量函数的期望公式
+
+   4 方差及其简单性质
+
+   5 其它</pre>
+<div class="slide-sep" id="slide-23"><span class="no">SLIDE 023</span><span class="line"></span></div><pre class="slide-pre">期望的简单性质
+
+    对常数c, k, b 和随机变量X, 有
+
+                           (1)  E(c) = c;
+                           (2)  E(kX) = kE(X);
+                                                                         (3.1)
+                           (3)  E(X + b) = E(X) + b;
+                           (4)  E(kX + b) = kE(X) + b.</pre>
+<div class="slide-sep" id="slide-24"><span class="no">SLIDE 024</span><span class="line"></span></div><pre class="slide-pre">证明(1)
+
+      E(c) = c?
+   常数c 可以看成离散随机变量，取c 的概率为1，按期望公式有
+
+                         E(X) = c × 1 = c</pre>
+<div class="slide-sep" id="slide-25"><span class="no">SLIDE 025</span><span class="line"></span></div><pre class="slide-pre">证明(2)
+
+      E(kX) = kE(X)?
+   当k = 0 时显然成立。
+     当k̸ = 0 时，若X 为离散分布：
+
+                   P(X = xi) = pi,    i = 1, 2, . . .
+
+   则Y = kX 的分布为
+
+                  P(Y = kxi) = pi,    i = 1, 2, . . .
+
+   按定义
+         X   X
+                 E(Y) =    (kxi)pi = k     xipi = kE(X)
+                                                       i                         i</pre>
+<div class="slide-sep" id="slide-26"><span class="no">SLIDE 026</span><span class="line"></span></div><pre class="slide-pre">若k̸ = 0，X 为连续型，密度p(x)，则Y = kX 有密度
+
+                                    1    y
+                             pY(y) = |k|p  k
+
+    事实上, k &gt; 0 时∀c &lt; d,
+
+                         Z  d            Z d                                                   k               y                 1   y
+                        dy =     p(t) dt （令t =
+                                                 c                             k）                    c  kp  k                                                 k
+                                  c       d
+                  =P  &lt; X &lt;   = P(c &lt; kX &lt; d)
+                                  k        k
+                       =P(c &lt; Y &lt; d)
+
+   即Y 的密度为1kp  yk 。
+       k &lt; 0 类似可证。</pre>
+<div class="slide-sep" id="slide-27"><span class="no">SLIDE 027</span><span class="line"></span></div><pre class="slide-pre">按期望定义
+                         Z ∞
+                   E(Y) =     ypY(y)dy
+                     −∞Z ∞                             1         y
+                 =       yp    dy
+                                         |k| −∞     k
+                         Z ∞                                                 y
+                 =                                        ktp(t)dt  (令t = k)                     −∞
+                          Z ∞
+                     =k      tp(t)dt
+                      −∞
+                       =kE(X)</pre>
+<div class="slide-sep" id="slide-28"><span class="no">SLIDE 028</span><span class="line"></span></div><pre class="slide-pre">证明（3）
+
+     E(X + b) = E(X) + b?
+   只对X ∼p(x) 证明。
+    Y = X + b ∼p(y −b)。事实上，∀c &lt; d,
+         Z d           Z d−b
+              p(y −b) dy =       p(t) dt (令t = y −b)
+               c                c−b
+                    =P(c −b &lt; X &lt; d −b) = P(c &lt; X + b &lt; d)
+                    =P(c &lt; Y &lt; b).</pre>
+<div class="slide-sep" id="slide-29"><span class="no">SLIDE 029</span><span class="line"></span></div><pre class="slide-pre">期望
+                          Z ∞          Z ∞
+          E(X + b) =E(Y) =     ypY(y)dy =     yp(y −b)dy
+                    Z ∞   −∞         −∞
+             =      (t + b)p(t)dt  (令t = y −b)
+                    Z −∞∞         Z ∞
+             =      tp(t)dt + b      p(t)dt
+                 −∞        −∞
+                 =E(X) + b</pre>
+<div class="slide-sep" id="slide-30"><span class="no">SLIDE 030</span><span class="line"></span></div><pre class="slide-pre">证明（4）
+
+    由（2）、（3）得：
+
+                  E(kX + b) =E(kX) + b (性质3)
+                          =kE(X) + b (性质2)
+
+   性质（4）包含了（2）和（3），叫做期望的线性性质。</pre>
+<div class="slide-sep" id="slide-31"><span class="no">SLIDE 031</span><span class="line"></span></div><pre class="slide-pre">随机变量函数的期望公式
+
+   对X ∼p(x), Y = f(X),
+                              Z ∞
+                            E[f(X)] =      f(x)p(x)dx                 (3.2)
+                         −∞
+
+   (要求右边绝对收敛)
+    若P(X = xi) = pi, i = 1, 2, . . . ,
+            X
+                              E[f(X)] =     f(xi)pi                    (3.3)
+                                                                            i
+
+   (要求右边的级数绝对收敛)
+   这样的公式免去了求Y = f(X) 的分布的过程。</pre>
+<div class="slide-sep" id="slide-32"><span class="no">SLIDE 032</span><span class="line"></span></div><pre class="slide-pre">期望公式证明
+
+    不妨设f(x) 严格单调上升(严格单调下降可以类似证明，否则在不
+   同的区域上单独考虑), 设y = f(x) 可以反解答出x = h(y), 于是
+    Y = f(X) 的密度函数为
+
+                           pY(y) = pX(h(y))h′(y)
+
+   按照期望定义
+                          Z +∞
+                    E(Y) =      ypY(y)dy
+                      −∞
+                          Z +∞
+                 =      ypX(h(y))h′(y)dy
+                      −∞
+                          Z +∞
+                 =      ypX(h(y))dh(y)
+                      −∞
+                             Z +∞
+                                  x=h(y)
+                  =        f(x)pX(x)dx
+                        −∞</pre>
+<div class="slide-sep" id="slide-33"><span class="no">SLIDE 033</span><span class="line"></span></div><pre class="slide-pre">例3.1
+
+    例3.1 X ∼N(0, 1), 求E(X2)。
+   用多种办法计算。
+   解法1 用公式(3.2)。
+                    Z ∞                              1
+              E(X2) =     x2 √        2 dx                 −∞    2πe−x2
+                      Z ∞                                  1
+             = −     xd √        2                   −∞      2πe−x2
+                       ∞   Z ∞                            1                  1
+             = −  x √        2   +   √        2 dx                            2πe−x2 −∞   −∞  2πe−x2
+                =0 + 1 = 1
+
+                                   2 = 0）    （注意limx→±∞xe−x2</pre>
+<div class="slide-sep" id="slide-34"><span class="no">SLIDE 034</span><span class="line"></span></div><pre class="slide-pre">利用伽马函数计算
+
+                  Z ∞                            1
+            E(X2) =     x2 √        2 dx                −∞    2πe−x2
+                      Z +∞                                 1
+             = 2      x2 √        2 dx                                 0       2πe−x2
+                         Z +∞                          x2/2=t          1          1
+              =  2                                       2t √                                           2 × 2t−1/2dt                                2πe−t√                                     0
+                        Z +∞                        2           1
+                                                 2 e−tdt             = √π  0     t
+                        2         2    1
+             =                             = 1                  √πΓ(32)                    = √π × 2Γ(12)</pre>
+<div class="slide-sep" id="slide-35"><span class="no">SLIDE 035</span><span class="line"></span></div><pre class="slide-pre">解法2 用分布函数法先求Y = f(X) 的分布密度再用期望定义。
+   显然
+                    FY(y) =P(X2 ≤y) = P(|X| ≤√y)
+                    =P(−√y ≤X ≤√y)
+                      =F(√y) −F(−√y)  (y ≥0)
+
+     (Y &lt; 0 是不可能事件)</pre>
+<div class="slide-sep" id="slide-36"><span class="no">SLIDE 036</span><span class="line"></span></div><pre class="slide-pre">Y = X2 的密度
+
+                                      1            1                   fY(y) =F′Y(y) = ϕ(√y)   + ϕ(−√y)                              2√y        2√y
+                         1
+              = √                       2πy−12 e−12 y  (y &gt; 0)
+
+    (这是一个Gamma(12, 12) 分布密度)
+   直接利用前面伽马分别期望公式
+
+                          α   1/2
+                        E(Y) =  =   = 1
+                             β   1/2</pre>
+<div class="slide-sep" id="slide-37"><span class="no">SLIDE 037</span><span class="line"></span></div><pre class="slide-pre">于是
+                           Z ∞
+               E(X2) =E(Y) =     ypY(y)dy
+                     Z ∞ √y 0
+              =   √       2 dy                                0    2πe−y
+                     Z ∞                                            t
+                 √              =                                                   2 2tdt   (t = √y, y = t2)                              2πe−t2                                0
+                       Z ∞                               1
+              = −   √             2 )                                   0    2π2td(e−t2
+                         Z ∞                                  1
+                 =0 + 2   √        2 dt                                      0    2πe−t2
+                     Z ∞                              1
+              =   √        2 dt = 1                  −∞  2πe−t2
+
+    利用了公式(3.2) 的解法更简便。</pre>
+<div class="slide-sep" id="slide-38"><span class="no">SLIDE 038</span><span class="line"></span></div><pre class="slide-pre">例3.2
+
+    例3.2 X ∼U[0, 2π], 求E(sin X)。
+   解
+                            Z ∞
+                        E(sin X) =     sin(x)pX(x)dx
+                        −∞
+                            Z 2π                                         1
+                   =                                           sin(x) 2πdx = 0                                          0</pre>
+<div class="slide-sep" id="slide-39"><span class="no">SLIDE 039</span><span class="line"></span></div><pre class="slide-pre">期望线性性质证明
+
+   期望的线性性质
+
+                      E(kX + b) = kE(X) + b
+
+     是f(x) = kx + b 时公式(3.2),(3.3) 的特例：
+                         Z ∞
+               E(kX + b) =     (kx + b)p(x)dx
+                          Z−∞∞          Z ∞
+                     =k     xp(x)dx + b     p(x)dx
+                      −∞        −∞
+                       =kE(X) + b</pre>
+<div class="slide-sep" id="slide-40"><span class="no">SLIDE 040</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 离散型随机变量的期望
+
+   2 连续型随机变量的期望
+
+   3 期望的简单性质及随机变量函数的期望公式
+
+   4 方差及其简单性质
+   方差的概念
+   常用分布的方差
+   方差的简单性质
+
+   5 其它</pre>
+<div class="slide-sep" id="slide-41"><span class="no">SLIDE 041</span><span class="line"></span></div><pre class="slide-pre">方差
+
+   随机变量的数字特征可以用数字刻画最重要的分布特征。
+
+   分布特征中最重要的特征是位置特征和分散程度（分布宽窄）特征。
+
+   方差（标准差）用来刻画分散程度。
+
+   例：甲乙两个女生小合唱队的身高：
+     甲队：1.60, 1.62, 1.59, 1.60, 1.59;
+     乙队：1.80, 1.60, 1.50, 1.50, 1.60.
+   平均都是1.60，但是甲队很整齐，乙队站在一起很杂乱。</pre>
+<div class="slide-sep" id="slide-42"><span class="no">SLIDE 042</span><span class="line"></span></div><pre class="slide-pre">数据波动程度也是反映客观现象的一种指标。
+
+   如：产品的某种特性（如强度）波动大，说明生产不稳定。
+
+   如：生物的某种特性（如血压）波动大，表示病态。
+
+   所以对于数据，除了关心均值，还要研究其波动程度（分散程度）。</pre>
+<div class="slide-sep" id="slide-43"><span class="no">SLIDE 043</span><span class="line"></span></div><pre class="slide-pre">数据的方差
+
+   对于给定的一批数据x1, x2, . . . , xn, 用
+
+                  1
+                           −¯x)2 + (x2 −¯x)2 + · · · + (xn −¯x)2]       (4.1)              n −1[(x1
+                                                              1 Pn
+   来刻画这批数据的分散程度（波动），其中¯x = n   i=1 xi。上述定
+   义是所谓的样本方差，将在第五章给出定义。
+    当所有xi 为常数时，(4.1) 等于零。
+    各xi 差别越大，则与平均值差别越大，(4.1) 越大。</pre>
+<div class="slide-sep" id="slide-44"><span class="no">SLIDE 044</span><span class="line"></span></div><pre class="slide-pre">随机变量的方差
+
+   仿照数据的方差提出：
+    定义4.1 设离散型随机变量的概率分布为
+
+                   P(X = xk) = pk, k = 1, 2, . . .
+
+   则称
+          X
+                                         [xk −E(X)]2pk                     (4.2)
+                                        k
+
+   为X 的方差，记作D(X) 或Var(X)。</pre>
+<div class="slide-sep" id="slide-45"><span class="no">SLIDE 045</span><span class="line"></span></div><pre class="slide-pre">定义4.2 设连续型随机变量X 的密度是p(x)，则称
+                       Z ∞
+                                        [x −E(X)]2p(x)dx                   (4.2’)
+                   −∞
+
+   为X 的方差，记作D(X) 或Var(X)。
+   为了方差存在，期望E(X) 必须先存在；
+    对离散型，(4.2) 的级数若非有限项，则级数收敛时方差才存在；
+    对连续型，(4.2’) 的积分收敛时方差才存在；
+   方差总是非负的：
+
+                           D(X) ≥0</pre>
+<div class="slide-sep" id="slide-46"><span class="no">SLIDE 046</span><span class="line"></span></div><pre class="slide-pre">方差等价定义
+
+   方差等价定义
+
+                       D(X) = E[X −E(X)]2                   (4.3)
+
+    按随机变量函数的期望公式，(4.3) 与(4.2) 和(4.2’) 一致。
+   随机变量的方差，也称为其分布的方差：
+
+   注意：期望、方差只由分布决定，两个随机变量服从相同的分布
+  （参数也要相同），则其期望、方差必定相同。</pre>
+<div class="slide-sep" id="slide-47"><span class="no">SLIDE 047</span><span class="line"></span></div><pre class="slide-pre">方差的恒等式
+
+   方差有如下恒等式
+
+                      D(X) = E(X2) −[E(X)]2                  (4.4)
+
+   证明
+
+               D(X) =E[X −E(X)]2
+                =E X2 −2E(X) · X + [E(X)]2
+                    =E(X2) −E[2E(X) · X] + E[E(X)]2
+                    =E(X2) −2E(X) · E(X) + [E(X)]2
+                    =E(X2) −[E(X)]2
+
+   这个证明用到了第四章定理：
+
+                    E(X + Y) = E(X) + E(Y)</pre>
+<div class="slide-sep" id="slide-48"><span class="no">SLIDE 048</span><span class="line"></span></div><pre class="slide-pre">方差恒等式（4.4）的另一证明：以X ∼p(x) 为例，
+                    Z ∞
+             D(X) =      [x −E(X)]2p(x)dx
+                    Z −∞∞
+             =       x2 −2E(X) · x + [E(X)]2  p(x)dx
+                    Z −∞∞               Z ∞
+             =     x2p(x)dx −2E(X)     xp(x)dx
+                 −∞    Z ∞      −∞
+              + [E(X)]2     p(x)dx
+                       −∞
+                  =E(X2) −2E(X) · E(X) + [E(X)]2 · 1
+                  =E(X2) −[E(X)]2</pre>
+<div class="slide-sep" id="slide-49"><span class="no">SLIDE 049</span><span class="line"></span></div><pre class="slide-pre">二点分布的方差
+
+   对二点分布
+
+               E(X) =p
+               E(X2) =12 · p + 02 · q = p
+              D(X) =E(X2) −[E(X)]2 = p −p2 = p(1 −p)</pre>
+<div class="slide-sep" id="slide-50"><span class="no">SLIDE 050</span><span class="line"></span></div><pre class="slide-pre">二项分布的方差
+
+   对二项分布
+
+                 E(X) =np
+         Xn
+                 E(X2) =    k2Cknpkqn−k
+                            k=0
+         Xn                   n!
+               =    [k(k −1) + k]                                               k!(n −k)!pkqn−k
+                            k=1
+         Xn         n!
+               =               + E(X)                                  (k −2)!(n −k)!pkqn−k
+                            k=2
+            Xn          (n −2)!
+                     =n(n −1)p2
+                                             (k −2)![(n −2) −(k −2)]!
+                                      k=2
+                                              · pk−2q(n−2)−(k−2) + E(X)
+            Xn−2
+                     =n(n −1)p2     Ck′n−2pk′q(n−2)−k′ + E(X)
+                                           k′=0
+                     =n(n −1)p2 + np = n2p2 + np(1 −p)
+                D(X) =E(X2) −[E(X)]2 = np(1 −p)</pre>
+<div class="slide-sep" id="slide-51"><span class="no">SLIDE 051</span><span class="line"></span></div><pre class="slide-pre">泊松分布的方差
+
+   对泊松分布
+
+              E(X) =λ
+        X∞     λk  X∞      λk
+              E(X2) =    k2 ·   e−λ =    k ·                                       k!              (k −1)!e−λ
+                         k=1             k=1
+        X∞                λk
+             =    [(k −1) + 1] ·                                            (k −1)!e−λ
+                         k=1
+        X∞    λk   X∞    λk
+             =         +                              (k −2)!e−λ       (k −1)!e−λ
+                         k=2              k=1
+        X∞  λk′   X∞  λk′′
+                 =λ2       e−λ + λ       e−λ = λ2 + λ
+                                          k′!                    k′′!
+                              k′=0              k′′=0
+             D(X) =E(X2) −[E(X)]2 = λ</pre>
+<div class="slide-sep" id="slide-52"><span class="no">SLIDE 052</span><span class="line"></span></div><pre class="slide-pre">均匀分布的方差
+
+   若X ∼U(a, b), 则
+
+                + b                E(X) =a
+                          2
+                      Z b                                1
+                E(X2) =    x2 ·                               a     b −adx
+                          1   x3 b
+              =
+                          b −a 3  a
+                =1  + ab + b2)                         3(a2
+               D(X) =E(X2) −[E(X)]2
+                =1  + ab + b2) −1  + 2ab + b2)                         3(a2             4(a2
+                        1
+              = 12(b −a)2</pre>
+<div class="slide-sep" id="slide-53"><span class="no">SLIDE 053</span><span class="line"></span></div><pre class="slide-pre">均匀分布的方差
+
+   上述计算使用方差的定义直接计算会更简单
+
+                    + b                     E(X) =a
+                               2
+                    Var(X) =E[(X −E(X))2]
+                               Z b                               1
+                  =                                           (x −a + b )2dx
+                                b −a  a       2
+                               Z b−a
+                               1        2
+                  =             t2dt
+                                b −a  −b−2
+                              1
+                  = 12(b −a)2</pre>
+<div class="slide-sep" id="slide-54"><span class="no">SLIDE 054</span><span class="line"></span></div><pre class="slide-pre">指数分布的方差
+
+   设X ∼E(λ), 则
+
+                              1
+                     E(X) =
+                         λ                           Z ∞
+                     E(X2) =     x2 · λe−λxdx
+                                        0 Z ∞                              1
+                  =        t2e−tdt
+                              λ2  0
+                              1        1      2
+                  =   Γ(3) =    2! =
+                              λ2       λ2     λ2
+                                               1
+                    D(X) =E(X2) −[E(X)]2 =
+                                                λ2</pre>
+<div class="slide-sep" id="slide-55"><span class="no">SLIDE 055</span><span class="line"></span></div><pre class="slide-pre">正态分布的方差
+
+   设X ∼N(µ, σ2)，则
+
+           D(X) =E(X −µ)2
+                 Z ∞                                  1             (x −µ)2           =     (x −µ)2 · √    exp −1          dx
+               −∞         2πσ       2   σ2
+                 Z ∞                              1                       x −µ           =     σ2t2 · √  exp{−1      (令t =       )               −∞       2π       2t2}dt         σ
+                   Z ∞                              1
+                                                     2 t2dt               =σ2                                   t2 · √ 2πe−1                −∞
+               =σ2  (见例3.1)
+
+   所以正态分布的两个参数µ, σ2 分别是分布的期望和方差。</pre>
+<div class="slide-sep" id="slide-56"><span class="no">SLIDE 056</span><span class="line"></span></div><pre class="slide-pre">伽玛分布的方差
+
+   设X ∼Gamma(α, β):
+
+                              βα
+                             p(x) = Γ(α)xα−1e−βx  (x &gt; 0)
+
+   则
+                      E(X) =α
+                           β
+                            Z ∞                                  βα
+                      E(X2) =                                         x2 Γ(α)xα−1e−βxdx                                          0
+                              Z ∞                                1      (βx)α+1
+                   =                e−(βx)d(βx)
+                               β2  0    Γ(α)
+                              Z ∞                                1      tα+1
+                   =                               β2  0  Γ(α)e−tdt
+                                1 Γ(α + 2)   (α + 1)α
+                   =       =
+                               β2  Γ(α)        β2
+                     D(X) =(α + 1)α −α2 = α
+                                  β2      β2   β2</pre>
+<div class="slide-sep" id="slide-57"><span class="no">SLIDE 057</span><span class="line"></span></div><pre class="slide-pre">伽马分布的方差
+
+   利用伽马分布密度函数可以简化计算：在EX2 的被积函数对应于
+     Gamma(α + 2) 的密度，于是
+
+                                         βα
+                          E(X2) =   Γ(α)                                         βα+2
+                                         Γ(α+2)
+                                  (α + 1)α
+                     =
+                                      β2
+
+   同样的道理，对于伽马分布
+
+                                     βα
+                       E(Xk) =  Γ(α)
+                                       βα+k
+                                      Γ(α+k)
+                               (α + k −1) · · · α
+                   =
+                                       βk</pre>
+<div class="slide-sep" id="slide-58"><span class="no">SLIDE 058</span><span class="line"></span></div><pre class="slide-pre">方差的简单性质
+
+    当k, b, c 为常数时
+
+                            (1)  D(c) = 0;
+                            (2)  D(kX) = k2D(X);
+                                                                         (4.5)
+                            (3) D(X + b) = D(X);
+                            (4)  D(kX + b) = k2D(X).
+
+   证明（1）
+
+                             E(c) =c
+                             E(c2) =c2
+                        D(X) =c2 −c2 = 0</pre>
+<div class="slide-sep" id="slide-59"><span class="no">SLIDE 059</span><span class="line"></span></div><pre class="slide-pre">(2)
+
+                  E(kX) =kE(X)
+                   E[(kX)2] =E(k2X2) = k2E(X2)
+                 D(kX) =k2E(X2) −[kE(X)]2
+                       =k2{E(X2) −[E(X)]2} = k2D(X)</pre>
+<div class="slide-sep" id="slide-60"><span class="no">SLIDE 060</span><span class="line"></span></div><pre class="slide-pre">（3）
+
+          E(X + b) =E(X) + b
+          E(X + b)2 =E(X2 + 2bX + b2) = E(X2) + 2bE(X) + b2
+              D(X) =E(X2) + 2bE(X) + b2
+                      −{[E(X)]2 + 2bE(X) + b2}
+                  =E(X2) −[E(X)]2 = D(X)
+
+       (4) 是（2）、（3）的推论:
+
+                   D(kX + b) =D(kX) = k2D(X)</pre>
+<div class="slide-sep" id="slide-61"><span class="no">SLIDE 061</span><span class="line"></span></div><pre class="slide-pre">本节目录
+
+   1 离散型随机变量的期望
+
+   2 连续型随机变量的期望
+
+   3 期望的简单性质及随机变量函数的期望公式
+
+   4 方差及其简单性质
+
+   5 其它
+   切比雪夫不等式
+   原点矩与中心矩
+   分位数与中位数</pre>
+<div class="slide-sep" id="slide-62"><span class="no">SLIDE 062</span><span class="line"></span></div><pre class="slide-pre">切比雪夫不等式
+
+    定理5.1 设随机变量X 存在均值E(X) 与方差Var(X)，则有
+
+              P (|X −E(X)| ≥ε) ≤Var(X)   (ε &gt; 0)          (5.1)
+                                               ε2
+
+   证明（仅对连续型情形）
+                         Z ∞
+                  Var(X) =      [x −E(X)]2p(x)dx
+                         Z −∞
+                ≥             [x −E(X)]2p(x)dx
+                                   |x−E(X)|≥ε
+                          Z
+                       ≥ε2           p(x)dx
+                                     |x−E(X)|≥ε
+                        =ε2P(|X −E(X)| ≥ε)</pre>
+<div class="slide-sep" id="slide-63"><span class="no">SLIDE 063</span><span class="line"></span></div><pre class="slide-pre">Markov 不等式
+
+   同上面的证明过程，可以得到如下的Markov 不等式
+    定理(Markov 不等式)：设g(x) 为非负函数，则对任意随机变量X，
+   有
+                     P(g(X) ≥a) ≤E(g(x)) ,  ∀a &gt; 0
+                                    a
+   证明：
+                             Z +∞
+                       E(g(X)) =      g(x)p(x)dx
+                             Z −∞
+                    ≥        g(x)p(x)dx
+                                           g(x)≥a
+                             Z
+                    ≥       ap(x)dx
+                                           g(x)≥a
+                    = aP(g(X) ≥a)</pre>
+<div class="slide-sep" id="slide-64"><span class="no">SLIDE 064</span><span class="line"></span></div><pre class="slide-pre">p
+   在切比雪夫不等式中取ε = k  D(X), 则
+
+                  p
+                     P(|X −E(X)| ≥k  D(X)) ≤1
+                                                       k2
+     p
+   其中  D(X) 叫做X 的标准差。
+   特别地，k = 3 时
+
+                   p
+                     P(|X −E(X)| ≥3                                     D(X)) ≤1
+                                               9
+
+   对比正态分布，这个比例是小于千分之三；因此切比雪夫不等式给
+   出的估计是非常粗的。
+   从切比雪夫不等式可知D(X) 越小则X 取值远离其均值的概率越
+   小，所以反映了分布的分散程度。</pre>
+<div class="slide-sep" id="slide-65"><span class="no">SLIDE 065</span><span class="line"></span></div><pre class="slide-pre">原点矩与中心矩
+
+   称
+
+                         E(Xk)  (k = 1, 2, . . . )
+
+   为X 的k 阶原点矩，记为νk;
+   称
+
+                    E[X −E(X)]k  (k = 1, 2, . . . )
+
+   为X 的k 阶中心矩, 记为µk。
+    均值为ν1, 方差为µ2。</pre>
+<div class="slide-sep" id="slide-66"><span class="no">SLIDE 066</span><span class="line"></span></div><pre class="slide-pre">分位数与中位数
+
+   若X 的分布函数F(x) 严格单调上升连续，则其存在反函数
+       q(p), p ∈(0, 1), 使得
+
+                           F(q(p)) = p,  ∀p ∈(0, 1)
+
+     称q(p) 为X 的分位数函数，xp = q(p) 叫做X 的p 分位数。
+   一般地，对p ∈(0, 1), 称xp 是随机变量X 的p 分位数，若
+
+                   P(X &lt; xp) ≤p ≤P(X ≤xp)                (5.4)
+
+       (5.4) 也写作
+
+                P(X ≤xp) ≥p,  P(X ≥xp) ≥1 −p           (5.4’)</pre>
+<div class="slide-sep" id="slide-67"><span class="no">SLIDE 067</span><span class="line"></span></div><pre class="slide-pre">二分之一分位数叫做中位数。
+
+   分位数必存在，不一定唯一。有一种唯一化的定义为
+
+                      xp = inf{x : F(X) ≥p}  (∀p ∈(0, 1))</pre>
+<div class="slide-sep" id="slide-68"><span class="no">SLIDE 068</span><span class="line"></span></div><pre class="slide-pre">例：二点分布的分位数
+
+     二点分布b(1,p0), 记q0 = 1 −p0：
+                  
+                                     0   x &lt; 0
+                          F(x) =   q0  0 ≤x &lt; 1                                    
+                                 1   x ≥1
+
+   分位数
+                
+                                 0     p ∈(0, q0)
+                             xp =   [0, 1]  p = q0                                
+                               1     p ∈(q0, 1)</pre></div>
+  <div class="file-note">
+  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
+  内容文件 课件/C64_第三章数字特征课件.txt · 元数据 v1.0 · 更新 2026年11月9日
+</div>
+  <div class="content-actions"><button class="action-btn" type="button" data-fav="C64"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏与错因只保存在本机浏览器</span></div>
+</article>
+      <a class="chapter-banner" href="3.3.0.html"><span class="bn-label">本章练习</span><span class="bn-text">读完第三章的材料，到练习核对里先做后对，解析末尾回链讲解编号。</span><span class="bn-arrow">3.3.0 →</span></a><section class="related-card">
+  <div class="related-head"><h3>相关条目</h3><a class="btn btn-ghost btn-sm" href="2.3.0.html">本章列表 →</a></div>
+  <div class="related-list"><p class="related-empty">本页暂无关联条目。可返回本章列表或使用检索继续查找。</p></div>
+</section><nav class="pager" aria-label="翻页"><a class="prev" href="2.3.1.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  期望、方差与切比雪夫不等式</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
+    </div>
+    
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.png" alt="">
+        <div>
+          <div class="name">概有数</div>
+          <p>北京大学《概率统计（B）》学习网站。把教材、公开课件、公式附表与往年题，按课程本身的章节收在一起。</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>四个模块</h4>
+        <ul>
+          <li><a href="../pages/1.0.0.html">课程定位</a></li>
+          <li><a href="../pages/2.1.0.html">资源学习</a></li>
+          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/4.0.0.html">个人记录</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程资料</h4>
+        <ul>
+          <li><a href="../pages/2.0.3.html">教材解析文本</a></li>
+          <li><a href="../pages/2.0.4.html">公式汇编</a></li>
+          <li><a href="../pages/2.0.5.html">教材附表</a></li>
+          <li><a href="../pages/1.0.7.html">页面用词对照</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程信息</h4>
+        <p>教材：《概率统计讲义》第三版<br>学期：2026 至 2027 学年第一学期<br>课件：2026 年秋季公开课<br>制作：第 1 小组「元组」</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span>元组 · 看见世界的不确定性</span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
+    </div>
+  </div>
+</footer>
+<button class="back-top" id="back-top" type="button" aria-label="回到顶部">↑</button>
+<script>window.GYS_BASE='../';</script>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
