@@ -62,6 +62,14 @@ python build_site.py
 
 将本目录（除 `build/` 外）整体上传到任意静态空间，保证 `index.html` 位于站点根目录即可。开发舱、课程展廊与 GitHub 仓库应使用同一份提交包，保证三处版本一致。
 
+## 三处地址（v1.0）
+
+- GitHub 仓库：https://github.com/Wang-taowen/gaiyoushu
+- 课程开发舱：http://162.105.19.127:8100/
+- 课程展廊：http://162.105.19.127:4173/learn/progress
+
+三处使用同一份提交包与同一个入口页面 `index.html`。
+
 ## 已知边界
 
 - 登录为本地演示，不做真实身份校验，不做多设备同步。
