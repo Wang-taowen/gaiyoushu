@@ -46,7 +46,6 @@
       <h1 class="page-title">考前回访清单</h1>
       <div class="page-actions">
         <a class="btn btn-outline btn-sm back-btn" href="4.0.0.html">← 返回个人记录列表</a>
-        <div class="page-meta-label">页面编号 4.0.2<br>模板 W9 · 个人记录页<br>内容 C42</div>
       </div>
     </div>
     
@@ -64,22 +63,17 @@
     <div>
       <article class="article-card">
   <p class="article-sec-label"><span class="cn">个人记录</span> RECORD / C42 · TEMPLATE</p>
-  <div class="personal-note">个人记录只保存在本机浏览器（localStorage），不设后台数据库，不会同步或公开。</div>
+  <div class="personal-note">个人记录保存在服务器数据库，仅本人可见，不会公开。</div>
   <div class="prose"><p>考前先筛选尚未重做的错因。期中之前，只保留第一章至第四章的条目。期末之前，优先第五章至第七章，若错因明确写着先修不足或古典概型，再返回相应章节。每一条先看适用条件，然后合上解析重做。做对以后把状态改成已重做，做错则追加一句新的错误出在哪里。</p></div>
   <div class="gate-panel" id="personal-gate" style="padding:28px 24px;margin-top:22px">
   <h3>登录后使用这项记录</h3>
-  <p>用学号登录即可在本机保存；当前版本不校验密码，仅用于演示个人记录流程。</p>
-  <a class="btn btn-primary btn-sm" href="../login.html?next=pages/4.0.2.html">登录 →</a>
+  <p>账号由管理员审批发放，登录后记录保存在服务器，仅本人可见。</p>
+  <a class="btn btn-primary btn-sm" href="/login?next=/pages/4.0.2.html">登录 →</a>
 </div>
   <div id="personal-body" hidden><div class="progress-row"><div class="progress-track"><div class="progress-fill" id="chk-fill"></div></div>
-<span class="progress-text" id="chk-text">0 / 4 已完成</span></div>
-<div class="checklist" id="checklist">
-  <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">先筛选尚未重做的错因，只保留本次考试范围</span><span class="check-ch">STEP 1</span></label>
-  <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">每一条先读适用条件，再合上解析重做一遍</span><span class="check-ch">STEP 2</span></label>
-  <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">做对后标记「已重做」，做错则追加新的错误位置</span><span class="check-ch">STEP 3</span></label>
-  <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">回看对应课件与公式汇编，确认来源与章节</span><span class="check-ch">STEP 4</span></label>
-</div>
-<div class="checklist-tools"><button class="btn btn-outline btn-sm" type="button" id="chk-reset">重置清单</button><a class="btn btn-ghost btn-sm" href="4.0.1.html">查看错因 →</a></div></div>
+<span class="progress-text" id="chk-text">0 / 0 已订正</span></div>
+<div id="review-list"></div>
+<div class="checklist-tools"><a class="btn btn-ghost btn-sm" href="4.0.1.html">去记录错因 →</a></div></div>
   <div class="file-note">
   <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
   内容文件 文本/C42_考前回访清单.txt · 元数据 v1.0 · 更新 2026年11月9日
@@ -128,7 +122,7 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span class="members">作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
       <span>元组 · 看见世界的不确定性</span>
       <span class="ver">版本 1.0 · <span data-year>2026</span></span>
     </div>

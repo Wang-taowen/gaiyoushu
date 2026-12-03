@@ -1,0 +1,17 @@
+{
+  "name": "gaiyoushu-server",
+  "version": "2.0.0",
+  "private": true,
+  "description": "概有数 · 带账号审批、设备绑定与行为记录的后端服务",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}

@@ -72,3 +72,69 @@ U(−0.5, 0.5)，如果要使相加n 个数的误差小于10 的概率等于95%�
                          p(x) =         ,  x ≥µ
                               xα+1
 且α > 0，µ > 0，样本X1, X2, ...Xn，给出参数α 和µ 的最大似然估计.
+
+---
+
+## 参考答案
+
+（第 5、7、8 题原卷数据在回忆中缺失，给出完整方法与公式，代入数据即得数值。）
+
+### 第 1 题
+
+$X\sim B(50,\frac14)$：$E X=50\times\frac14=12.5$，$\mathrm{Var}(X)=50\times\frac14\times\frac34=9.375$。
+
+### 第 2 题
+
+$(\nu_1,\ldots,\nu_m)$ 为多项分布：$E\nu_i=np_i$，$\mathrm{Var}(\nu_i)=np_i(1-p_i)$。故
+
+$$E Z=\sum_{i=1}^m\frac{E(\nu_i-np_i)^2}{np_i}=\sum_{i=1}^m(1-p_i)=m-1$$
+
+（即 Pearson 卡方统计量的期望为自由度 $m-1$。）
+
+### 第 3 题
+
+单个舍入误差 $U_i\sim U(-0.5,0.5)$，$EU_i=0$，$\mathrm{Var}(U_i)=1/12$。$S_n=\sum U_i$ 近似 $N(0,n/12)$：
+
+$$P(|S_n|<10)\approx2\Phi\left(\frac{10}{\sqrt{n/12}}\right)-1=0.95\ \Rightarrow\ \frac{10}{\sqrt{n/12}}=1.96$$
+
+$n=12\times(10/1.96)^2\approx312.4$，取 $n\approx312$。
+
+### 第 4 题
+
+似然 $L=\theta^{-n}$，约束 $\theta\le X_{(1)}$ 且 $X_{(n)}\le2\theta$，即 $\theta\in[X_{(n)}/2,\ X_{(1)}]$。$L$ 关于 $\theta$ 递减，故 $\hat\theta_{MLE}=X_{(n)}/2$。矩估计：$EX=1.5\theta$，$\tilde\theta=\frac23\bar X$。
+
+### 第 5 题
+
+(a) $\bar x\pm t_{0.025}(19)\,\frac{s}{\sqrt{20}}$，$t_{0.025}(19)=2.093$。
+
+(b) 检验 $H_0:\mu\ge\mu_0$ vs $H_1:\mu<\mu_0$：$t=\frac{\bar x-\mu_0}{s/\sqrt{20}}$，当 $t<-t_{0.05}(19)=-1.729$ 时拒绝，认为 $\mu<\mu_0$。
+
+### 第 6 题
+
+方差已知时单个均值的 95% 区间半宽 $h_i=1.96\,\sigma_i/\sqrt{n_i}$，即 $h_i$ 正比于标准误。由所给两区间读出中心 $c_1,c_2$ 与半宽 $h_1,h_2$，则独立样本下
+
+$$\mu_1-\mu_2:\ (c_1-c_2)\pm\sqrt{h_1^2+h_2^2},\qquad \mu_1+\mu_2:\ (c_1+c_2)\pm\sqrt{h_1^2+h_2^2}$$
+
+（因为 $\mathrm{SE}(\bar X\pm\bar Y)=\sqrt{\mathrm{SE}_1^2+\mathrm{SE}_2^2}$，半宽按平方和开根合成，而非直接相加。）
+
+### 第 7 题
+
+两步：先 $F=S_1^2/S_2^2$ 检验方差齐性（题设已得"方差相等"）；再用合并方差 $S_p^2=\frac{(n_1-1)S_1^2+(n_2-1)S_2^2}{n_1+n_2-2}$ 做两样本 t 检验：$t=\frac{\bar x-\bar y}{S_p\sqrt{1/n_1+1/n_2}}$，$|t|>t_{0.025}(n_1+n_2-2)$ 则认为有显著性别差异。
+
+### 第 8 题
+
+记 $l_{xx},l_{xy},l_{yy}$ 为离差平方和与交叉和，$n$ 为组数。
+
+(a) $r=\frac{l_{xy}}{\sqrt{l_{xx}l_{yy}}}$。
+
+(b) $\hat b=l_{xy}/l_{xx}$，$\hat a=\bar y-\hat b\bar x$。
+
+(c) 显著性：$t=\frac{\hat b}{s/\sqrt{l_{xx}}}$（$s^2=\frac{l_{yy}-\hat b l_{xy}}{n-2}$），$|t|>t_{0.025}(n-2)$ 则回归显著；等价于 $F=t^2$ 或 $|r|$ 查相关系数临界值。
+
+(d) $\hat y_0=\hat a+\hat b x_0$。单个新观测的 95% 预测区间：$\hat y_0\pm t_{0.025}(n-2)\,s\sqrt{1+\frac1n+\frac{(x_0-\bar x)^2}{l_{xx}}}$；若只预测均值响应，根号内去掉 1。
+
+### 第 9 题
+
+似然 $L=\alpha^n\mu^{n\alpha}\prod x_i^{-(\alpha+1)}$，约束 $\mu\le X_{(1)}$。$L$ 关于 $\mu$ 递增，故 $\hat\mu=X_{(1)}$。对数似然求导：$\frac{n}{\alpha}+n\ln\mu-\sum\ln x_i=0$，
+
+$$\hat\alpha=\frac{n}{\sum_{i=1}^n\ln X_i-n\ln X_{(1)}}=\frac{n}{\sum_{i=1}^n\ln(X_i/X_{(1)})}$$

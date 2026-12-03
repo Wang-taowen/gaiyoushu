@@ -1,0 +1,11 @@
+{
+  "user": "your-account@stu.pku.edu.cn",
+  "pass": "客户端授权码（非登录密码）",
+  "imapHost": "imap.qiye.163.com",
+  "imapPort": 993,
+  "smtpHost": "smtp.qiye.163.com",
+  "smtpPort": 465,
+  "siteUrl": "http://162.105.19.127:8102/",
+  "keywords": ["概有数", "账号申请", "申请账号"],
+  "intervalMs": 60000
+}

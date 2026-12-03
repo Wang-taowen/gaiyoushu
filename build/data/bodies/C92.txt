@@ -60,3 +60,74 @@
 8. 甲乙两人赌博，每一局甲胜率为p，乙胜率为q，p + q = 1，即不存在平
 局. 胜的人得1 分，负的人得0 分，直至一人的分数比另一人多2 分停止
 赌博. 求停止时的平均局数.
+
+---
+
+## 参考答案
+
+### 第 1 题
+
+前三局后比分：甲 2 胜、乙 1 胜、丙 0 胜。丙要最终获胜，须在甲再胜 1 局或乙再胜 2 局之前先胜满 3 局。故丙获胜的局序只能是：前若干局中甲 0 胜、乙 $j\ (j=0,1)$ 胜、丙 2 胜，最后一局丙胜。每局三人胜率各 $1/3$：
+
+$$P(\text{丙胜})=\sum_{j=0}^{1}\binom{2+j}{j}\left(\frac13\right)^{3+j}=\frac{1}{27}+\frac{3}{81}=\frac{2}{27}$$
+
+### 第 2 题
+
+(a) 全概公式：$P(\text{对})=0.7\times1+0.3\times\frac13=0.8$。
+
+(b) 贝叶斯：$P(\text{会解}|\text{对})=\dfrac{0.7}{0.8}=\dfrac78$。
+
+### 第 3 题
+
+用阶乘矩：$E[X]=np$，$E[X(X-1)]=n(n-1)p^2$，$E[X(X-1)(X-2)]=n(n-1)(n-2)p^3$。由 $X^3=X(X-1)(X-2)+3X(X-1)+X$：
+
+$$E(X^3)=n(n-1)(n-2)p^3+3n(n-1)p^2+np$$
+
+### 第 4 题
+
+(a) $X=e^{Y}$ 为对数正态。$y=\ln x$ 单调，$dy/dx=1/x$：
+
+$$p_X(x)=\frac{1}{x\sigma\sqrt{2\pi}}\exp\left(-\frac{(\ln x-\mu)^2}{2\sigma^2}\right),\quad x>0$$
+
+(b) 由正态矩母函数 $E[e^{tY}]=e^{\mu t+\sigma^2t^2/2}$：
+
+$$E[X]=e^{\mu+\sigma^2/2},\quad E[X^2]=e^{2\mu+2\sigma^2},\quad \mathrm{Var}(X)=e^{2\mu+\sigma^2}\left(e^{\sigma^2}-1\right)$$
+
+### 第 5 题
+
+记 $T=X^2+Y^2$。极坐标变换得 $P(T>t)=e^{-t/2}\ (t\ge0)$，即 $T\sim\text{Exp}(1/2)$。$U=e^{-T/2}$，对 $0<u<1$：$P(U\le u)=P(T\ge-2\ln u)=u$。故
+
+$$p_U(u)=\begin{cases}1,&0<u<1\\0,&\text{其他}\end{cases}$$
+
+### 第 6 题
+
+按转录区域 $\{x^2\le y\le 1\}$（即 $-1\le x\le 1$）计算。
+
+(a) $\int_{-1}^{1}\int_{x^2}^{1}Ax^2y\,dy\,dx=A\int_{-1}^{1}x^2\cdot\frac{1-x^4}{2}dx=A\left(\frac13-\frac17\right)=\frac{4A}{21}=1$，故 $A=\dfrac{21}{4}$。
+
+(b) $f_X(x)=\int_{x^2}^{1}\frac{21}{4}x^2y\,dy=\frac{21}{8}x^2(1-x^4),\ -1\le x\le1$；
+$f_Y(y)=\int_{-\sqrt y}^{\sqrt y}\frac{21}{4}x^2y\,dx=\frac{7}{2}y^{5/2},\ 0\le y\le1$。
+
+(c) $E(X^2Y)=\frac{21}{4}\int_{-1}^{1}x^4\int_{x^2}^{1}y^2\,dy\,dx=\frac{21}{4}\cdot\frac{2}{3}\left(\frac15-\frac19\right)=\frac{14}{45}$。
+
+（若原卷区域为 $0\le x\le1$，则 $A=\frac{21}{2}$、$f_X$ 支撑改为 $[0,1]$，其余结果不变。）
+
+### 第 7 题
+
+$\Gamma(\alpha,\beta)$ 密度为 $\frac{\beta^\alpha}{\Gamma(\alpha)}x^{\alpha-1}e^{-\beta x}\ (x>0)$。卷积：
+
+$$f_{X+Y}(z)=\frac{\beta^{\alpha_1+\alpha_2}}{\Gamma(\alpha_1)\Gamma(\alpha_2)}e^{-\beta z}\int_0^z x^{\alpha_1-1}(z-x)^{\alpha_2-1}dx$$
+
+令 $x=zt$，积分 $=z^{\alpha_1+\alpha_2-1}B(\alpha_1,\alpha_2)=z^{\alpha_1+\alpha_2-1}\frac{\Gamma(\alpha_1)\Gamma(\alpha_2)}{\Gamma(\alpha_1+\alpha_2)}$，代入得
+
+$$f_{X+Y}(z)=\frac{\beta^{\alpha_1+\alpha_2}}{\Gamma(\alpha_1+\alpha_2)}z^{\alpha_1+\alpha_2-1}e^{-\beta z}$$
+
+即 $X+Y\sim\Gamma(\alpha_1+\alpha_2,\beta)$。
+
+### 第 8 题
+
+记比分差 $D$（甲减乙），从 0 出发，每局 $\pm1$，到 $\pm2$ 停止。设 $e_d$ 为从差 $d$ 出发的期望剩余局数：$e_0=1+p e_1+q e_{-1}$，$e_1=1+q e_0$，$e_{-1}=1+p e_0$。代入：
+
+$$e_0=1+p(1+qe_0)+q(1+pe_0)=2+2pq\,e_0\ \Rightarrow\ e_0=\frac{2}{1-2pq}=\frac{2}{p^2+q^2}$$
+
+$p=q=\frac12$ 时为 4，与公平随机游动首达 $\pm2$ 的期望一致。

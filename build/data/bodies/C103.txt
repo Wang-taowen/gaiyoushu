@@ -43,3 +43,53 @@ $$Y=aX_1^2+b(X_2+X_3)^2+c(X_4+X_5+X_6)^2+d(X_7+X_8+X_9+X_{10})^2$$
 ---
 
 **8.** $x,y$ 数据，其中 $y=bx^2+a$，求 $R$、$a$、$b$，检验 $b\ne 0$，求预测区间。
+
+---
+
+## 参考答案
+
+### 第 1 题
+
+$\text{Gamma}(\alpha,\beta)$（密度 $\frac{\beta^\alpha}{\Gamma(\alpha)}x^{\alpha-1}e^{-\beta x}$）：$EX=\alpha/\beta$，$EX^2=\alpha(\alpha+1)/\beta^2$。记 $V_1=\bar X$，$V_2=\frac1n\sum X_i^2$，矩方程解得
+
+$$\hat\alpha=\frac{V_1^2}{V_2-V_1^2},\qquad \hat\beta=\frac{V_1}{V_2-V_1^2}$$
+
+(2) $V_1=6,V_2=48$：$V_2-V_1^2=12$，$\hat\alpha=36/12=3$，$\hat\beta=6/12=1/2$。（若 $V_2$ 指样本方差而非二阶矩，则 $\hat\beta=6/48=1/8,\ \hat\alpha=3/4$。）
+
+### 第 2 题
+
+$\mu$ 已知：$\hat\sigma^2=\frac1n\sum(X_i-\mu)^2$，$\hat\sigma=\sqrt{\hat\sigma^2}$。$\hat\sigma^2$ 无偏；但 $\hat\sigma$ 有偏：$\sum(X_i-\mu)^2/\sigma^2\sim\chi^2(n)$，$E\hat\sigma=\sigma\sqrt{2/n}\,\frac{\Gamma((n+1)/2)}{\Gamma(n/2)}<\sigma$（Jensen 不等式亦可说明），故 $\hat\sigma$ 系统性偏小。
+
+### 第 3 题
+
+设各 $X_i\sim N(0,1)$ 独立。$X_2+X_3\sim N(0,2)$，$X_4+X_5+X_6\sim N(0,3)$，$X_7+\cdots+X_{10}\sim N(0,4)$，且四个平方项相互独立。标准化后各为 $\chi^2(1)$：
+
+$$a=1,\quad b=\frac12,\quad c=\frac13,\quad d=\frac14,\qquad Y\sim\chi^2(4)$$
+
+### 第 4 题
+
+记 $\sigma_1$ 为方差参数（$Y$ 的方差为 $k\sigma_1$）。合并估计 $S_p^2=\frac{\sum(X_i-\bar X)^2+\frac1k\sum(Y_j-\bar Y)^2}{n+m-2}$，则 $\frac{(\bar X-\bar Y)-(\mu_1-\mu_2)}{S_p\sqrt{1/n+1/m}}\sim t(n+m-2)$，置信区间
+
+$$(\bar x-\bar y)\pm t_{\alpha/2}(n+m-2)\,S_p\sqrt{\frac1n+\frac1m}$$
+
+（若题中 $k$ 乘的是标准差而非方差，把 $1/k$ 换成 $1/k^2$。）
+
+### 第 5 题
+
+（回忆不全，给方法。）骰子均匀性：掷 $n$ 次各面频数 $O_i$，$\chi^2=\sum_{i=1}^6\frac{(O_i-n/6)^2}{n/6}$，与 $\chi^2_{0.05}(5)=11.07$ 比较。两正态总体：(a) $F=s_x^2/s_y^2$ 双侧检验方差；(b) 方差齐后用合并方差做单侧 t：$H_1:\mu_1>\mu_2$，$t=\frac{\bar x-\bar y}{S_p\sqrt{1/n_1+1/n_2}}>t_{0.05}(n_1+n_2-2)$ 时认为总体 1 均值显著大。
+
+### 第 6 题
+
+双侧方差检验：$F=s_x^2/s_y^2$，拒绝域 $F>F_{\alpha/2}(n_1-1,n_2-1)$ 或 $F<1/F_{\alpha/2}(n_2-1,n_1-1)$。单侧均值检验：方差齐时合并 t，$H_1:\mu_1>\mu_2$（或 $<$）对应单侧临界值 $t_\alpha(n_1+n_2-2)$；方差不齐时用 Welch 近似。
+
+### 第 7 题
+
+记 $\hat y_i=\hat a+\hat b x_i$，$e_i=y_i-\hat y_i$。分解 $y_i-\bar y=(\hat y_i-\bar y)+e_i$，平方求和：
+
+$$l_{yy}=\sum(\hat y_i-\bar y)^2+\sum e_i^2+2\sum(\hat y_i-\bar y)e_i$$
+
+交叉项：$\hat y_i-\bar y=\hat b(x_i-\bar x)$，而 $\sum(x_i-\bar x)e_i=l_{xy}-\hat b l_{xx}=0$（正规方程），故交叉项为 0。又 $\sum(\hat y_i-\bar y)^2=\hat b^2 l_{xx}=\hat b l_{xy}=U$，$\sum e_i^2=Q$，得 $l_{yy}=U+Q$，即 SST=SSR+SSE。
+
+### 第 8 题
+
+令 $u=x^2$，模型化为 $y=a+bu$ 的一元线性回归。$\hat b=l_{uy}/l_{uu}$，$\hat a=\bar y-\hat b\bar u$，$R=\frac{l_{uy}}{\sqrt{l_{uu}l_{yy}}}$。检验 $b\ne0$：$t=\hat b/(s/\sqrt{l_{uu}})$，$s^2=(l_{yy}-\hat b l_{uy})/(n-2)$，$|t|>t_{0.025}(n-2)$ 拒绝。$x_0$ 处预测：$u_0=x_0^2$，$\hat y_0=\hat a+\hat b u_0$，预测区间 $\hat y_0\pm t_{0.025}(n-2)\,s\sqrt{1+\frac1n+\frac{(u_0-\bar u)^2}{l_{uu}}}$。

@@ -41,3 +41,82 @@ $$\begin{pmatrix} 9 & -5 \\ -5 & 4 \end{pmatrix}$$
 $$f(x,y)=\begin{cases} Axy, & 0\le x\le y\le 1 \\ 0, & \text{else} \end{cases}$$
 
 其中 $A$ 为常数，确定 $A$ 的值，分别求出边缘密度 $f_X(x)$、$f_Y(y)$，并判断 $X,Y$ 是否独立。
+
+---
+
+## 参考答案
+
+### 第 1 题
+
+每个同学独立等可能进入 $k$ 个教室之一。甲教室无人当且仅当 $n$ 人都去了其余 $k-1$ 个教室：
+
+$$P(A)=1-\left(\frac{k-1}{k}\right)^{n}$$
+
+$B$ 要求甲、乙都有人。用容斥：$P(\bar B)=P(\text{甲空})+P(\text{乙空})-P(\text{甲乙都空})$，故
+
+$$P(B)=1-2\left(\frac{k-1}{k}\right)^{n}+\left(\frac{k-2}{k}\right)^{n}$$
+
+### 第 2 题
+
+设 $0<P(B)<1$。由条件 $P(A|B)=P(A|\bar B)$：
+
+$$\frac{P(AB)}{P(B)}=\frac{P(A\bar B)}{1-P(B)}=\frac{P(A)-P(AB)}{1-P(B)}$$
+
+交叉相乘：$P(AB)(1-P(B))=P(B)P(A)-P(B)P(AB)$，两边消去 $-P(AB)P(B)$ 得 $P(AB)=P(A)P(B)$，即 $A,B$ 独立。
+
+### 第 3 题
+
+任取一件为次品的概率 $p=0.8\times(1-0.8)+0.2\times(1-0.9)=0.16+0.02=0.18$。有放回取 5 件，次品数 $X\sim B(5,0.18)$：
+
+$$P(X\le 1)=0.82^{5}+5\times0.18\times0.82^{4}\approx0.37074+0.40691=0.7776$$
+
+### 第 4 题
+
+甲、乙、丙盒黑球数为 $8,5,2$。记 $D=$"两球皆黑"，则
+
+$$P(D|\text{甲})=\frac{\binom{8}{2}}{\binom{10}{2}}=\frac{28}{45},\quad P(D|\text{乙})=\frac{10}{45},\quad P(D|\text{丙})=\frac{1}{45}$$
+
+三盒等可能，由贝叶斯公式：
+
+$$P(\text{甲}|D)=\frac{28}{28+10+1}=\frac{28}{39}$$
+
+### 第 5 题
+
+记 $T=X^2+Y^2$。极坐标下 $(X,Y)$ 联合密度为 $\frac{1}{2\pi}e^{-(x^2+y^2)/2}$，故
+
+$$P(T>t)=\int_{\sqrt t}^{\infty}\frac{1}{2\pi}e^{-r^2/2}\,r\,dr\,d\theta=e^{-t/2},\quad t\ge 0$$
+
+即 $T\sim \text{Exp}(1/2)$。$U=e^{-T/2}\in(0,1]$，对 $0<u<1$：
+
+$$P(U\le u)=P(T\ge -2\ln u)=e^{\ln u}=u$$
+
+所以 $U\sim U(0,1)$，密度 $p_U(u)=1\ (0<u<1)$，其余为 0。
+
+### 第 6 题
+
+最小值：$P(\min>t)=\prod_i P(X_i>t)=e^{-n\lambda t}$，故 $\min\sim \text{Exp}(n\lambda)$，$E[\min]=\dfrac{1}{n\lambda}$。
+
+最大值：$E[\max]=\int_0^\infty P(\max>t)\,dt=\int_0^\infty\left[1-(1-e^{-\lambda t})^n\right]dt$。二项展开后逐项积分：
+
+$$E[\max]=\sum_{j=1}^{n}(-1)^{j+1}\binom{n}{j}\frac{1}{j\lambda}=\frac{1}{\lambda}\sum_{j=1}^{n}\frac{1}{j}=\frac{H_n}{\lambda}$$
+
+（最后一步用恒等式 $\sum_{j=1}^n(-1)^{j+1}\binom{n}{j}/j=H_n$；也可由指数分布无记忆性：相邻次序统计量之差独立、服从 $\text{Exp}((n-k+1)\lambda)$，求和即得。）
+
+### 第 7 题
+
+记 $U=2X+3Y,\ V=3X+2Y$，变换矩阵 $M=\begin{pmatrix}2&3\\3&2\end{pmatrix}$，协方差矩阵 $\Sigma=\begin{pmatrix}9&-5\\-5&4\end{pmatrix}$。新协方差矩阵为 $M\Sigma M^{\mathsf T}$：
+
+$$\mathrm{Var}(U)=4\times9+9\times4+2\times6\times(-5)=12$$
+$$\mathrm{Var}(V)=9\times9+4\times4+2\times6\times(-5)=37$$
+$$\mathrm{Cov}(U,V)=6\times9+6\times4+(4+9)\times(-5)=13$$
+
+$$\begin{pmatrix}12&13\\13&37\end{pmatrix}$$
+
+### 第 8 题
+
+归一化：$\int_0^1\int_x^1 Axy\,dy\,dx=A\int_0^1 x\cdot\frac{1-x^2}{2}dx=\frac{A}{8}=1$，故 $A=8$。
+
+$$f_X(x)=\int_x^1 8xy\,dy=4x(1-x^2),\quad 0\le x\le 1$$
+$$f_Y(y)=\int_0^y 8xy\,dx=4y^3,\quad 0\le y\le 1$$
+
+$f_X(x)f_Y(y)=16x y^3(1-x^2)\ne f(x,y)$（且支撑 $\{0\le x\le y\le1\}$ 不是矩形），故 $X,Y$ 不独立。

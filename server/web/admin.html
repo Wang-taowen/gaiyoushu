@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>管理后台 · 概有数</title>
+<meta name="theme-color" content="#04306b">
+<link rel="icon" href="/assets/img/logo.png">
+<link rel="stylesheet" href="/assets/css/site.css">
+<style>
+  :root{ --navy:#04306b; --orange:#d9731f; --paper:#f6f2e9; --ink:#20242b; --line:#e2dbcb; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+  .topbar{ background:var(--navy); color:#fff; padding:0 22px; height:56px; display:flex; align-items:center; gap:14px; position:sticky; top:0; z-index:20; }
+  .topbar img{ width:26px; height:26px; }
+  .topbar b{ font-size:16px; letter-spacing:.5px; }
+  .topbar .sp{ flex:1; }
+  .topbar a,.topbar button{ color:#dbe4f3; font-size:13px; text-decoration:none; background:none; border:1px solid #35548c; padding:6px 12px; border-radius:7px; cursor:pointer; }
+  .topbar a:hover,.topbar button:hover{ background:#0a3f86; color:#fff; }
+  .wrap{ max-width:1080px; margin:0 auto; padding:22px 18px 60px; }
+  .navtabs{ display:flex; gap:8px; flex-wrap:wrap; margin-bottom:20px; }
+  .navtabs button{ padding:9px 15px; font-size:14px; font-weight:600; border:1px solid var(--line); background:#fff; color:#5b6472; border-radius:9px; cursor:pointer; }
+  .navtabs button.on{ background:var(--navy); color:#fff; border-color:var(--navy); }
+  .navtabs .badge{ display:inline-block; min-width:18px; margin-left:6px; padding:0 5px; font-size:11px; line-height:18px; text-align:center; background:var(--orange); color:#fff; border-radius:9px; }
+  section.pane{ display:none; } section.pane.on{ display:block; }
+  h2.sec{ font-size:17px; color:var(--navy); margin:0 0 14px; }
+  .cards{ display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:12px; margin-bottom:22px; }
+  .card{ background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .card .n{ font-size:28px; font-weight:700; color:var(--navy); line-height:1.1; }
+  .card .l{ font-size:12px; color:#8a919c; margin-top:6px; }
+  table{ width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; }
+  th,td{ text-align:left; padding:11px 13px; font-size:13px; border-bottom:1px solid #efe9db; vertical-align:middle; }
+  th{ background:#faf7f0; color:#6b7280; font-weight:600; font-size:12px; }
+  tr:last-child td{ border-bottom:none; }
+  .pill{ display:inline-block; padding:2px 9px; font-size:11px; border-radius:20px; font-weight:600; }
+  .pill.pending{ background:#fff2e0; color:#a8520f; } .pill.active{ background:#e6f4ea; color:#1a7f37; }
+  .pill.disabled{ background:#fdecec; color:#b42318; } .pill.rejected{ background:#eceef1; color:#6b7280; }
+  .pill.admin{ background:#e8edf7; color:var(--navy); }
+  .acts{ display:flex; gap:6px; flex-wrap:wrap; }
+  .mini{ padding:5px 10px; font-size:12px; border:1px solid #cdd5e2; background:#fff; color:var(--navy); border-radius:6px; cursor:pointer; }
+  .mini:hover{ background:#f2f5fb; } .mini.danger{ color:#b42318; border-color:#f0c8c4; } .mini.danger:hover{ background:#fdecec; }
+  .mini.ok{ color:#1a7f37; border-color:#bfe3c8; } .mini.ok:hover{ background:#eaf6ec; }
+  .empty{ padding:30px; text-align:center; color:#9aa1ab; font-size:14px; background:#fff; border:1px dashed var(--line); border-radius:12px; }
+  .grid2{ display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+  @media(max-width:760px){ .grid2{ grid-template-columns:1fr; } }
+  .panel{ background:#fff; border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:18px; }
+  .panel h3{ margin:0 0 12px; font-size:14px; color:var(--navy); }
+  .barlist{ list-style:none; margin:0; padding:0; }
+  .barlist li{ display:flex; align-items:center; gap:10px; margin-bottom:8px; font-size:12.5px; }
+  .barlist .bl-label{ flex:0 0 46%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; color:#4b5563; }
+  .barlist .bl-track{ flex:1; height:9px; background:#f0ebdf; border-radius:6px; overflow:hidden; }
+  .barlist .bl-fill{ height:100%; background:var(--navy); }
+  .barlist .bl-n{ flex:0 0 34px; text-align:right; color:#8a919c; }
+  .feed{ list-style:none; margin:0; padding:0; max-height:560px; overflow:auto; }
+  .feed li{ display:flex; gap:10px; padding:9px 0; border-bottom:1px solid #f1ecdf; font-size:12.5px; }
+  .feed .ft{ flex:0 0 118px; color:#9aa1ab; font-variant-numeric:tabular-nums; }
+  .feed .fu{ flex:0 0 120px; color:var(--navy); font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .feed .fe{ flex:0 0 130px; } .feed .fp{ flex:1; color:#6b7280; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .tag{ display:inline-block; padding:1px 7px; font-size:11px; background:#eef1f6; color:#5b6472; border-radius:5px; }
+  .modal-bg{ position:fixed; inset:0; background:rgba(20,25,35,.5); display:none; align-items:center; justify-content:center; z-index:50; padding:20px; }
+  .modal-bg.on{ display:flex; }
+  .modal{ background:#fff; border-radius:14px; max-width:440px; width:100%; padding:24px; box-shadow:0 20px 60px rgba(0,0,0,.25); }
+  .modal h3{ margin:0 0 6px; color:var(--navy); font-size:17px; }
+  .modal p{ margin:0 0 16px; font-size:13px; color:#6b7280; line-height:1.6; }
+  .cred{ background:#faf7f0; border:1px solid var(--line); border-radius:10px; padding:14px; margin-bottom:16px; }
+  .cred .row{ display:flex; align-items:center; justify-content:space-between; margin-bottom:8px; }
+  .cred .row:last-child{ margin-bottom:0; }
+  .cred .k{ font-size:12px; color:#8a919c; }
+  .cred .v{ font-family:"Cascadia Mono",Consolas,monospace; font-size:16px; color:var(--navy); font-weight:700; letter-spacing:.5px; }
+  .warnbox{ background:#fff2e0; border:1px solid #f2d6ab; color:#a8520f; font-size:12px; padding:10px 12px; border-radius:8px; margin-bottom:16px; line-height:1.6; }
+  .modal .btnrow{ display:flex; gap:10px; }
+  .modal .btnrow button{ flex:1; padding:11px; border-radius:8px; font-size:14px; font-weight:600; cursor:pointer; border:1px solid var(--navy); }
+  .modal .btnrow .primary{ background:var(--navy); color:#fff; }
+  .modal .btnrow .ghost{ background:#fff; color:var(--navy); }
+  .toolbar{ display:flex; gap:10px; align-items:center; margin-bottom:14px; flex-wrap:wrap; }
+  .toolbar input,.toolbar select{ padding:8px 11px; border:1px solid #d7d0c0; border-radius:8px; font-size:13px; }
+  .toolbar .sp{ flex:1; }
+  .muted{ color:#9aa1ab; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="topbar">
+  <img src="/assets/img/logo.png" alt=""><b>概有数 · 管理后台</b>
+  <span class="sp"></span>
+  <span id="whoami" style="font-size:13px;color:#c3d0e6"></span>
+  <a href="/index.html">查看网站</a>
+  <button id="logout" type="button">退出</button>
+</div>
+
+<div class="wrap">
+  <div class="navtabs">
+    <button class="on" data-pane="overview">概览</button>
+    <button data-pane="apps">待审申请<span class="badge" id="app-badge" style="display:none">0</span></button>
+    <button data-pane="users">用户管理</button>
+    <button data-pane="analytics">行为分析</button>
+    <button data-pane="feed">活动流</button>
+  </div>
+
+  <section class="pane on" id="pane-overview">
+    <h2 class="sec">概览</h2>
+    <div class="cards" id="ov-cards"></div>
+    <div class="panel">
+      <h3>说明</h3>
+      <p class="muted" style="line-height:1.8;margin:0">
+      学生在登录页提交申请后，会出现在「待审申请」。点击「批准」系统会自动生成初始密码（只显示一次），请通过安全渠道转告学生。
+      学生可在任意电脑登录；个人记录保存在服务器，仅本人可见。</p>
+    </div>
+  </section>
+
+  <section class="pane" id="pane-apps">
+    <h2 class="sec">待审申请</h2>
+    <div id="apps-body"></div>
+  </section>
+
+  <section class="pane" id="pane-users">
+    <h2 class="sec">用户管理</h2>
+    <div class="toolbar">
+      <input id="user-search" placeholder="搜索学号 / 昵称…" style="flex:1;min-width:180px">
+      <select id="user-filter">
+        <option value="">全部状态</option><option value="active">已启用</option>
+        <option value="pending">待审批</option><option value="disabled">已停用</option><option value="rejected">已拒绝</option>
+      </select>
+    </div>
+    <div id="users-body"></div>
+  </section>
+
+  <section class="pane" id="pane-analytics">
+    <h2 class="sec">行为分析</h2>
+    <div class="grid2">
+      <div class="panel"><h3>最常访问的页面</h3><ul class="barlist" id="an-pages"></ul></div>
+      <div class="panel"><h3>检索词</h3><ul class="barlist" id="an-search"></ul></div>
+      <div class="panel"><h3>事件类型分布</h3><ul class="barlist" id="an-types"></ul></div>
+      <div class="panel"><h3>学生活跃度（事件数）</h3><ul class="barlist" id="an-users"></ul></div>
+    </div>
+  </section>
+
+  <section class="pane" id="pane-feed">
+    <h2 class="sec">活动流</h2>
+    <div class="toolbar">
+      <select id="feed-type"><option value="">全部事件</option></select>
+      <span class="sp"></span>
+      <button class="mini" id="feed-more" type="button">加载更多</button>
+    </div>
+    <div class="panel" style="padding:6px 14px"><ul class="feed" id="feed-list"></ul></div>
+  </section>
+</div>
+
+<div class="modal-bg" id="modal-bg">
+  <div class="modal">
+    <h3 id="m-title">账号已发放</h3>
+    <p id="m-sub">请把以下账号与初始密码通过安全渠道告诉学生。初始密码只显示这一次。</p>
+    <div class="warnbox" id="m-warn">提醒学生首次登录后尽快修改密码；首次登录会锁定到所用设备。</div>
+    <div class="cred">
+      <div class="row"><span class="k">账号</span><span class="v" id="m-user"></span></div>
+      <div class="row"><span class="k">初始密码</span><span class="v" id="m-pass"></span></div>
+    </div>
+    <div class="btnrow">
+      <button class="ghost" id="m-copy" type="button">复制</button>
+      <button class="primary" id="m-close" type="button">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  function $(s){ return document.querySelector(s); }
+  function api(url, opt){ return fetch(url, Object.assign({credentials:'same-origin', headers:{'Content-Type':'application/json'}}, opt||{})).then(function(r){ return r.json().then(function(d){ return {status:r.status, ok:r.ok, d:d}; }); }); }
+  function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];}); }
+  function fmt(t){ if(!t) return '—'; var d=new Date(t),p=function(n){return(n<10?'0':'')+n;}; return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate())+' '+p(d.getHours())+':'+p(d.getMinutes()); }
+  var TYPE_CN = { pageview:'浏览页面', login:'登录', logout:'登出', login_failed:'登录失败', apply:'提交申请', search:'检索', fav_add:'收藏', fav_remove:'取消收藏', fav_clear:'清空收藏', mistake_add:'记录错因', mistake_toggle:'错因状态', mistake_delete:'删除错因', change_password:'改密', admin_approve:'批准申请', admin_reject:'拒绝申请', admin_disable:'停用用户', admin_enable:'启用用户', admin_reset_password:'重置密码', admin_view:'进入后台', ui:'交互' };
+
+  // 身份
+  api('/api/me').then(function(r){
+    if (!r.ok || r.d.role !== 'admin') { location.href = '/login?next=%2Fadmin'; return; }
+    $('#whoami').textContent = (r.d.name||'') + '（' + r.d.username + '）';
+  });
+  $('#logout').addEventListener('click', function(){ api('/api/logout',{method:'POST'}).then(function(){ location.href='/login'; }); });
+
+  // Tab
+  var tabs = document.querySelectorAll('.navtabs button');
+  tabs.forEach(function(b){ b.addEventListener('click', function(){
+    tabs.forEach(function(x){x.classList.remove('on');}); b.classList.add('on');
+    document.querySelectorAll('section.pane').forEach(function(p){p.classList.remove('on');});
+    $('#pane-'+b.dataset.pane).classList.add('on');
+    loaders[b.dataset.pane]();
+  });});
+
+  // 凭据弹窗
+  function showCred(user, pass, title){
+    $('#m-title').textContent = title || '账号已发放';
+    $('#m-user').textContent = user; $('#m-pass').textContent = pass;
+    $('#modal-bg').classList.add('on');
+    $('#m-copy').onclick = function(){
+      var txt = '账号：'+user+'  初始密码：'+pass;
+      (navigator.clipboard ? navigator.clipboard.writeText(txt) : Promise.reject()).then(function(){ $('#m-copy').textContent='已复制'; }, function(){ $('#m-copy').textContent='复制失败'; });
+      setTimeout(function(){ $('#m-copy').textContent='复制'; }, 1500);
+    };
+  }
+  $('#m-close').addEventListener('click', function(){ $('#modal-bg').classList.remove('on'); });
+  $('#modal-bg').addEventListener('click', function(e){ if(e.target===this) this.classList.remove('on'); });
+
+  function barList(el, rows, labelKey, nKey){
+    if(!rows.length){ el.innerHTML = '<li class="muted">暂无数据</li>'; return; }
+    var max = Math.max.apply(null, rows.map(function(r){return r[nKey];})) || 1;
+    el.innerHTML = rows.map(function(r){
+      var pct = Math.round(r[nKey]/max*100);
+      return '<li><span class="bl-label" title="'+esc(r[labelKey])+'">'+esc(r[labelKey])+'</span>'+
+        '<span class="bl-track"><span class="bl-fill" style="width:'+pct+'%"></span></span>'+
+        '<span class="bl-n">'+r[nKey]+'</span></li>';
+    }).join('');
+  }
+
+  var loaders = {
+    overview: function(){
+      api('/api/admin/overview').then(function(r){ var d=r.d;
+        var cards = [
+          ['学生总数', d.students], ['待审批', d.byStatus.pending], ['已启用', d.byStatus.active],
+          ['已停用', d.byStatus.disabled], ['今日活跃', d.activeToday], ['今日事件', d.eventsToday], ['累计事件', d.totalEvents]
+        ];
+        $('#ov-cards').innerHTML = cards.map(function(c){ return '<div class="card"><div class="n">'+c[1]+'</div><div class="l">'+c[0]+'</div></div>'; }).join('');
+        if (d.byStatus.pending>0){ var b=$('#app-badge'); b.style.display='inline-block'; b.textContent=d.byStatus.pending; }
+        else $('#app-badge').style.display='none';
+      });
+    },
+    apps: function(){
+      api('/api/admin/applications').then(function(r){
+        var apps = r.d.applications||[];
+        if(!apps.length){ $('#apps-body').innerHTML = '<div class="empty">当前没有待审批的申请。</div>'; return; }
+        $('#apps-body').innerHTML = '<table><thead><tr><th>学号</th><th>昵称</th><th>申请理由</th><th>提交时间</th><th>操作</th></tr></thead><tbody>'+
+          apps.map(function(a){ return '<tr><td><b>'+esc(a.username)+'</b></td><td>'+esc(a.name)+'</td>'+
+            '<td style="max-width:280px;color:#6b7280">'+esc(a.reason||'—')+'</td><td class="muted">'+fmt(a.created_at)+'</td>'+
+            '<td><div class="acts"><button class="mini ok" data-approve="'+a.id+'" data-user="'+esc(a.username)+'">批准并发放</button>'+
+            '<button class="mini danger" data-reject="'+a.id+'">拒绝</button></div></td></tr>'; }).join('')+'</tbody></table>';
+      });
+    },
+    users: function(){ renderUsers(); },
+    analytics: function(){
+      api('/api/admin/analytics').then(function(r){ var d=r.d;
+        barList($('#an-pages'), d.topPages, 'page', 'n');
+        barList($('#an-search'), d.topSearches, 'q', 'n');
+        barList($('#an-types'), d.byType.map(function(x){return {type:(TYPE_CN[x.type]||x.type), n:x.n};}), 'type', 'n');
+        barList($('#an-users'), d.perUser.map(function(x){return {who:(x.name||x.username)+' · '+x.username, n:x.n};}), 'who', 'n');
+      });
+    },
+    feed: function(){ feedOffset=0; loadFeed(true); }
+  };
+
+  // 待审申请操作
+  document.addEventListener('click', function(e){
+    var ap = e.target.getAttribute && e.target.getAttribute('data-approve');
+    var rj = e.target.getAttribute && e.target.getAttribute('data-reject');
+    if (ap){
+      var user = e.target.getAttribute('data-user');
+      api('/api/admin/applications/'+ap+'/approve',{method:'POST'}).then(function(r){
+        if (r.ok && r.d.ok){ showCred(r.d.username, r.d.initialPassword, '账号已发放'); loaders.apps(); loaders.overview(); }
+        else alert(r.d.error||'操作失败');
+      });
+    } else if (rj){
+      if(!confirm('拒绝该申请？')) return;
+      api('/api/admin/applications/'+rj+'/reject',{method:'POST'}).then(function(){ loaders.apps(); loaders.overview(); });
+    }
+    // 用户管理操作
+    var u = e.target.getAttribute && e.target.dataset;
+    if (u && u.act){
+      var id = u.id;
+      if (u.act==='disable' && !confirm('停用该账号？其会话将立即失效。')) return;
+      var url = {disable:'disable', enable:'enable', reset:'reset-password'}[u.act];
+      api('/api/admin/users/'+id+'/'+url,{method:'POST'}).then(function(r){
+        if (r.ok && r.d.ok){
+          if (u.act==='reset') showCred(r.d.username, r.d.initialPassword, '密码已重置');
+          renderUsers(); loaders.overview();
+        } else alert(r.d.error||'操作失败');
+      });
+    }
+  });
+
+  var allUsers = [];
+  function renderUsers(){
+    api('/api/admin/users').then(function(r){
+      allUsers = r.d.users||[];
+      var kw = ($('#user-search').value||'').trim().toLowerCase();
+      var st = $('#user-filter').value;
+      var rows = allUsers.filter(function(u){
+        if (st && u.status!==st) return false;
+        if (kw && (u.username+' '+ (u.name||'')).toLowerCase().indexOf(kw)<0) return false;
+        return true;
+      });
+      if(!rows.length){ $('#users-body').innerHTML = '<div class="empty">没有匹配的用户。</div>'; return; }
+      $('#users-body').innerHTML = '<table><thead><tr><th>账号</th><th>昵称</th><th>角色</th><th>状态</th><th>最近登录</th><th>操作</th></tr></thead><tbody>'+
+        rows.map(function(u){
+          var acts = [];
+          if (u.role!=='admin'){
+            if (u.status==='active') acts.push('<button class="mini danger" data-act="disable" data-id="'+u.id+'">停用</button>');
+            if (u.status==='disabled') acts.push('<button class="mini ok" data-act="enable" data-id="'+u.id+'">启用</button>');
+            if (u.status==='active'||u.status==='disabled') acts.push('<button class="mini" data-act="reset" data-id="'+u.id+'">重置密码</button>');
+          }
+          var role = u.role==='admin' ? '<span class="pill admin">管理员</span>' : '<span class="muted">学生</span>';
+          return '<tr><td><b>'+esc(u.username)+'</b></td><td>'+esc(u.name||'—')+'</td><td>'+role+'</td>'+
+            '<td><span class="pill '+u.status+'">'+({pending:'待审批',active:'已启用',disabled:'已停用',rejected:'已拒绝'}[u.status])+'</span></td>'+
+            '<td class="muted">'+fmt(u.last_login_at)+'</td>'+
+            '<td><div class="acts">'+(acts.join('')||'<span class="muted">—</span>')+'</div></td></tr>';
+        }).join('')+'</tbody></table>';
+    });
+  }
+  $('#user-search').addEventListener('input', renderUsers);
+  $('#user-filter').addEventListener('change', renderUsers);
+
+  // 活动流
+  var feedOffset = 0, feedTypesLoaded = false;
+  function loadFeed(reset){
+    var type = $('#feed-type').value;
+    var url = '/api/admin/events?limit=80&offset='+(reset?0:feedOffset)+(type?'&type='+encodeURIComponent(type):'');
+    api(url).then(function(r){
+      var evs = r.d.events||[];
+      if (reset){ $('#feed-list').innerHTML=''; feedOffset=0; }
+      if(!evs.length && reset){ $('#feed-list').innerHTML = '<li class="muted" style="padding:16px">暂无事件。</li>'; }
+      $('#feed-list').insertAdjacentHTML('beforeend', evs.map(function(ev){
+        var who = ev.username ? (ev.name||ev.username) : '匿名';
+        var detail = '';
+        if (ev.payload){ try{ var p=JSON.parse(ev.payload); detail = p.q?('「'+p.q+'」'):(p.cid||p.chapter||''); }catch(e){} }
+        return '<li><span class="ft">'+fmt(ev.created_at)+'</span><span class="fu">'+esc(who)+'</span>'+
+          '<span class="fe"><span class="tag">'+(TYPE_CN[ev.type]||ev.type)+'</span></span>'+
+          '<span class="fp" title="'+esc(ev.page)+'">'+esc(ev.page||'')+' '+esc(detail)+'</span></li>';
+      }).join(''));
+      feedOffset += evs.length;
+      $('#feed-more').style.display = evs.length<80 ? 'none' : 'inline-block';
+      if (!feedTypesLoaded){
+        feedTypesLoaded = true;
+        var seen = {}; evs.forEach(function(e){seen[e.type]=1;});
+        Object.keys(seen).forEach(function(t){ var o=document.createElement('option'); o.value=t; o.textContent=TYPE_CN[t]||t; $('#feed-type').appendChild(o); });
+      }
+    });
+  }
+  $('#feed-more').addEventListener('click', function(){ loadFeed(false); });
+  $('#feed-type').addEventListener('change', function(){ feedTypesLoaded=true; loadFeed(true); });
+
+  loaders.overview();
+})();
+</script>
+</body>
+</html>

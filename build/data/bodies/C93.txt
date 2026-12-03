@@ -48,3 +48,64 @@
 
 
 资料来源：树洞#6165633
+
+---
+
+## 参考答案
+
+### 第 1 题
+
+52 张抽 5 张，共 $\binom{52}{5}=2598960$ 种等可能。黑桃 13 张、梅花 13 张、其余 26 张。
+
+(1) $P=\dfrac{\binom{13}{5}}{\binom{52}{5}}=\dfrac{1287}{2598960}\approx0.000495$。
+
+(2) 对立事件为 0 张或 1 张黑桃：$P=1-\dfrac{\binom{39}{5}+13\binom{39}{4}}{\binom{52}{5}}=1-\dfrac{1645020}{2598960}\approx0.3670$。
+
+(3) $P=\dfrac{\binom{13}{2}\binom{13}{1}\binom{26}{2}}{\binom{52}{5}}=\dfrac{78\times13\times325}{2598960}\approx0.1268$。
+
+### 第 2 题
+
+记 $D=$ 患病，$+= $ 检测阳性。$P(D)=0.001$，$P(+|D)=P(-|\bar D)=0.95$。
+
+(1) $P(+)=0.001\times0.95+0.999\times0.05=0.0509$。
+
+(2) $P(D|+)=\dfrac{0.00095}{0.0509}=\dfrac{19}{1018}\approx0.0187$。
+
+(3) 两次检测在给定患病状态下条件独立：$P(++)=0.001\times0.95^2+0.999\times0.05^2=0.0034$，
+$P(D|++)=\dfrac{0.0009025}{0.0034}=\dfrac{361}{1360}\approx0.2654$。
+
+### 第 3 题
+
+(1) $\dfrac{P(X=k+1)}{P(X=k)}=\dfrac{\lambda^{k+1}/(k+1)!}{\lambda^k/k!}=\dfrac{\lambda}{k+1}$。
+
+(2) $P(X=1)=P(X=3)\Rightarrow \lambda=\lambda^3/6\Rightarrow \lambda=\sqrt6\approx2.449$。由 (1) 的比值，$P(X=k)$ 在 $k<\lambda-1$ 时递增、$k>\lambda-1$ 时递减，故最大值在 $k=2$：$\max_k P(X=k)=P(X=2)=\dfrac{6}{2}e^{-\sqrt6}=3e^{-\sqrt6}\approx0.2590$。
+
+### 第 4 题
+
+$X$ 密度 $3e^{-3x}\ (x>0)$。$Y=e^X>1$，$x=\ln y$，$dx/dy=1/y$：
+
+(1) $p_Y(y)=3e^{-3\ln y}\cdot\frac1y=3y^{-4},\quad y>1$。
+
+(2) $E[Y]=\int_1^\infty 3y^{-3}dy=\frac32$；$E[Y^2]=\int_1^\infty 3y^{-2}dy=3$；$\mathrm{Var}(Y)=3-\frac94=\frac34$。
+
+### 第 5 题
+
+$(Z,W)$ 为独立正态的线性组合，故联合正态、均值 0。$\mathrm{Var}(Z)=2$，$\mathrm{Var}(W)=1+4=5$，$\mathrm{Cov}(Z,W)=\mathrm{Cov}(X+Y,X+2Y)=1+2=3$，行列式 $=2\times5-9=1$。
+
+(1) $p(z,w)=\dfrac{1}{2\pi}\exp\left(-\dfrac{5z^2-6zw+2w^2}{2}\right)$。
+
+(2) 标准二维正态形式中 $\sigma_Z=\sqrt2,\ \sigma_W=\sqrt5,\ \rho=\dfrac{3}{\sqrt{10}}$。
+
+### 第 6 题
+
+(1) 独立泊松之和：$P(X+Y=k)=\sum_{i=0}^k e^{-\lambda_1}\frac{\lambda_1^i}{i!}e^{-\lambda_2}\frac{\lambda_2^{k-i}}{(k-i)!}=\frac{(\lambda_1+\lambda_2)^k}{k!}e^{-(\lambda_1+\lambda_2)}$，即 $\text{Poisson}(\lambda_1+\lambda_2)$。
+
+(2) 展开协方差，交叉项因独立为 0：$\mathrm{Cov}(X+Y,X+Z)=\mathrm{Var}(X)=\lambda_1$。
+
+### 第 7 题
+
+(1) $\int_0^1\int_0^y Cxy\,dx\,dy=C\int_0^1 \frac{y^3}{2}dy=\frac{C}{8}=1\Rightarrow C=8$。
+
+(2) $P(1/2<X<Y<1)=\int_{1/2}^1\int_x^1 8xy\,dy\,dx=\int_{1/2}^1 4x(1-x^2)dx=\left[2x^2-x^4\right]_{1/2}^1=\frac{9}{16}$。
+
+(3) $f_X(x)=4x(1-x^2)\ (0<x<1)$，$f_Y(y)=4y^3\ (0<y<1)$；乘积不等于联合密度（支撑也非矩形），不独立。

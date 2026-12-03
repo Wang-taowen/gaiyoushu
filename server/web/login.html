@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>登录 / 申请账号 · 概有数</title>
+<meta name="theme-color" content="#04306b">
+<link rel="icon" href="/assets/img/logo.png">
+<link rel="stylesheet" href="/assets/css/site.css">
+<style>
+  :root{ --navy:#04306b; --orange:#d9731f; --paper:#f6f2e9; --ink:#20242b; --line:#e0d9c9; }
+  *{ box-sizing:border-box; }
+  body{ margin:0; background:var(--paper); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; }
+  .auth-wrap{ min-height:100vh; display:flex; align-items:center; justify-content:center; padding:32px 16px; }
+  .auth-card{ width:100%; max-width:420px; background:#fff; border:1px solid var(--line);
+    border-radius:14px; box-shadow:0 12px 40px rgba(4,48,107,.08); overflow:hidden; }
+  .auth-head{ padding:24px 26px 18px; border-bottom:1px solid var(--line); }
+  .brand-row{ display:flex; align-items:center; gap:10px; margin-bottom:14px; }
+  .brand-row img{ width:30px; height:30px; }
+  .brand-row b{ font-size:19px; color:var(--navy); letter-spacing:.5px; }
+  .auth-head h1{ font-size:20px; margin:0 0 6px; color:var(--navy); }
+  .auth-head p{ margin:0; font-size:13px; color:#6b7280; line-height:1.6; }
+  .tabs{ display:flex; }
+  .tab{ flex:1; padding:13px; text-align:center; cursor:pointer; font-size:14px; font-weight:600;
+    color:#6b7280; background:#faf7f0; border-bottom:2px solid transparent; user-select:none; }
+  .tab.on{ color:var(--navy); background:#fff; border-bottom-color:var(--orange); }
+  .auth-body{ padding:22px 26px 26px; }
+  .pane{ display:none; } .pane.on{ display:block; }
+  .field{ margin-bottom:15px; }
+  .field label{ display:block; font-size:13px; font-weight:600; color:#374151; margin-bottom:6px; }
+  .field input,.field textarea{ width:100%; padding:11px 12px; font-size:14px; color:var(--ink);
+    border:1px solid #d7d0c0; border-radius:8px; background:#fff; font-family:inherit; }
+  .field input:focus,.field textarea:focus{ outline:none; border-color:var(--navy); box-shadow:0 0 0 3px rgba(4,48,107,.10); }
+  .field textarea{ resize:vertical; min-height:64px; }
+  .hint{ font-size:12px; color:#9aa1ab; margin-top:5px; line-height:1.5; }
+  .btn{ width:100%; padding:12px; font-size:15px; font-weight:600; color:#fff; background:var(--navy);
+    border:none; border-radius:8px; cursor:pointer; }
+  .btn:hover{ background:#053a80; } .btn:disabled{ opacity:.6; cursor:default; }
+  .btn-ghost{ background:#fff; color:var(--navy); border:1px solid #cdd5e2; }
+  .msg{ font-size:13px; padding:10px 12px; border-radius:8px; margin-bottom:14px; line-height:1.6; display:none; }
+  .msg.err{ display:block; background:#fdecec; color:#b42318; border:1px solid #f6c9c5; }
+  .msg.ok{ display:block; background:#eaf6ec; color:#1a7f37; border:1px solid #c3e6cb; }
+  .auth-note{ padding:14px 26px 20px; font-size:12px; color:#9aa1ab; line-height:1.7; border-top:1px solid var(--line); background:#faf7f0; }
+  .auth-note b{ color:#6b7280; }
+  .auth-foot{ text-align:center; font-size:12px; color:#b3ada0; padding:0 0 18px; }
+  .authed-box{ text-align:center; padding:8px 0 4px; }
+  .authed-box .who{ font-size:15px; color:var(--navy); font-weight:600; margin-bottom:4px; }
+  .authed-box .sub{ font-size:13px; color:#6b7280; margin-bottom:18px; }
+  .linkrow{ display:flex; gap:10px; } .linkrow .btn{ margin:0; }
+  .mail-lead{ font-size:14px; line-height:1.7; color:#374151; margin:0 0 14px; }
+  .mail-addr{ font-size:16px; font-weight:700; color:var(--navy); background:#f3f6fb; border:1px dashed #b9c6dd;
+    border-radius:8px; padding:12px 14px; text-align:center; letter-spacing:.3px; word-break:break-all; margin-bottom:16px; }
+  .mail-steps{ margin:0 0 14px; padding-left:20px; font-size:13px; line-height:1.9; color:#4b5563; }
+  .mail-steps b{ color:var(--orange); }
+  .mail-off{ font-size:13px; color:#b42318; background:#fdecec; border:1px solid #f6c9c5; border-radius:8px; padding:12px; line-height:1.6; }
+</style>
+</head>
+<body>
+<div class="auth-wrap">
+  <div class="auth-card">
+    <div class="auth-head">
+      <div class="brand-row"><img src="/assets/img/logo.png" alt=""><b>概有数</b></div>
+      <h1 id="card-title">登录</h1>
+      <p id="card-sub">发一封邮件即可自动获取账号。登录用于在服务器保存你的收藏、错因与学习位置。</p>
+    </div>
+
+    <div id="authed-pane" class="auth-body" style="display:none">
+      <div class="authed-box">
+        <div class="who" id="authed-who"></div>
+        <div class="sub">你已经登录，可直接进入网站。</div>
+        <div class="linkrow">
+          <a class="btn" id="authed-enter" href="/index.html">进入网站 →</a>
+          <button class="btn btn-ghost" id="authed-logout" type="button" style="flex:0 0 96px">退出</button>
+        </div>
+        <div id="authed-admin" style="margin-top:12px; display:none">
+          <a class="btn btn-ghost" href="/admin" style="width:100%">进入管理后台</a>
+        </div>
+      </div>
+    </div>
+
+    <div id="tabs" class="tabs">
+      <div class="tab on" data-pane="login">登录</div>
+      <div class="tab" data-pane="apply">申请账号</div>
+    </div>
+
+    <div class="auth-body" id="forms">
+      <div class="msg" id="msg"></div>
+
+      <div class="pane on" id="pane-login">
+        <form id="login-form" autocomplete="on">
+          <div class="field">
+            <label for="li-user">账号（学号）</label>
+            <input id="li-user" name="username" autocomplete="username" inputmode="numeric" placeholder="管理员发放的账号">
+          </div>
+          <div class="field">
+            <label for="li-pass">密码</label>
+            <input id="li-pass" name="password" type="password" autocomplete="current-password" placeholder="初始密码，登录后可修改">
+          </div>
+          <button class="btn" type="submit" id="li-btn">登录并进入 →</button>
+        </form>
+      </div>
+
+      <div class="pane" id="pane-apply">
+        <div id="mail-apply">
+          <p class="mail-lead">向下面这个邮箱发一封邮件，<b>一分钟内</b>会自动收到你的账号与初始密码，无需人工审批：</p>
+          <div class="mail-addr" id="mail-addr">加载中…</div>
+          <ol class="mail-steps">
+            <li>用你的邮箱（建议学校邮箱）新建邮件，收件人填上面的地址。</li>
+            <li>主题写上 <b id="mail-kw">「概有数」</b>，正文可以空着。</li>
+            <li>发送后稍候，系统自动回信，内含网址、账号与初始密码。</li>
+          </ol>
+          <p class="hint">账号默认取你邮箱的前缀（如学号）。忘记密码时再发一封邮件即可重置。请妥善保管回信。</p>
+          <button class="btn btn-ghost" type="button" id="copy-addr">复制邮箱地址</button>
+        </div>
+        <div id="mail-off" class="mail-off" style="display:none">邮件自动发号暂未开放，请联系管理员获取账号。</div>
+      </div>
+    </div>
+
+    <div class="auth-note">
+      <b>说明：</b>本站通过邮件自动发号——向指定邮箱发一封主题含「概有数」的邮件，系统会自动回复账号与初始密码，无需人工审批。
+      账号可在任意电脑登录，个人记录保存在服务器、仅本人可见。
+    </div>
+    <div class="auth-foot">概有数 · 北京大学《概率统计（B）》学习网站<br>作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var params = new URLSearchParams(location.search);
+  var next = params.get('next') || '/index.html';
+  if (!/^\/[a-zA-Z0-9._\/-]+$/.test(next) || next.indexOf('..') >= 0) next = '/index.html';
+  var msg = document.getElementById('msg');
+  function showMsg(text, kind){ msg.className = 'msg ' + (kind||'err'); msg.textContent = text; }
+  function clearMsg(){ msg.className = 'msg'; msg.textContent = ''; }
+
+  // 已登录检测
+  fetch('/api/me', {credentials:'same-origin'}).then(function(r){ return r.json(); }).then(function(d){
+    if (d && d.authed) {
+      document.getElementById('tabs').style.display = 'none';
+      document.getElementById('forms').style.display = 'none';
+      document.getElementById('authed-pane').style.display = 'block';
+      document.getElementById('card-title').textContent = '已登录';
+      document.getElementById('card-sub').textContent = '登录成功，欢迎回来。';
+      document.getElementById('authed-who').textContent = (d.name||'') + '（' + d.username + '）';
+      document.getElementById('authed-enter').setAttribute('href', next);
+      if (d.role === 'admin') document.getElementById('authed-admin').style.display = 'block';
+    }
+  }).catch(function(){});
+
+  // Tab 切换
+  var tabs = document.querySelectorAll('.tab');
+  tabs.forEach(function(t){
+    t.addEventListener('click', function(){
+      tabs.forEach(function(x){ x.classList.remove('on'); });
+      t.classList.add('on');
+      document.querySelectorAll('.pane').forEach(function(p){ p.classList.remove('on'); });
+      document.getElementById('pane-' + t.dataset.pane).classList.add('on');
+      var isLogin = t.dataset.pane === 'login';
+      document.getElementById('card-title').textContent = isLogin ? '登录' : '申请账号';
+      document.getElementById('card-sub').textContent = isLogin
+        ? '登录后收藏、错因与学习位置保存在服务器，仅本人可见。'
+        : '向指定邮箱发一封主题含「概有数」的邮件，一分钟内自动收到账号与初始密码。';
+      clearMsg();
+    });
+  });
+
+  document.getElementById('authed-logout').addEventListener('click', function(){
+    fetch('/api/logout', {method:'POST', credentials:'same-origin'}).then(function(){ location.href = '/login'; });
+  });
+
+  // 登录
+  document.getElementById('login-form').addEventListener('submit', function(e){
+    e.preventDefault(); clearMsg();
+    var btn = document.getElementById('li-btn'); btn.disabled = true; btn.textContent = '登录中…';
+    fetch('/api/login', {
+      method:'POST', credentials:'same-origin',
+      headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({ username: document.getElementById('li-user').value.trim(),
+        password: document.getElementById('li-pass').value })
+    }).then(function(r){ return r.json().then(function(d){ return {ok:r.ok, d:d}; }); })
+      .then(function(res){
+        btn.disabled = false; btn.textContent = '登录并进入 →';
+        if (res.ok && res.d.ok) { location.href = res.d.role === 'admin' ? '/admin' : next; }
+        else showMsg(res.d.error || '登录失败');
+      }).catch(function(){ btn.disabled=false; btn.textContent='登录并进入 →'; showMsg('网络错误，请重试。'); });
+  });
+
+  // 邮件申请：拉取发号邮箱地址
+  var mailAddr = '';
+  fetch('/api/mail-info', {credentials:'same-origin'}).then(function(r){ return r.json(); }).then(function(d){
+    if (d && d.enabled && d.address) {
+      mailAddr = d.address;
+      document.getElementById('mail-addr').textContent = d.address;
+      if (d.keywords && d.keywords[0]) document.getElementById('mail-kw').textContent = '「' + d.keywords[0] + '」';
+    } else {
+      document.getElementById('mail-apply').style.display = 'none';
+      document.getElementById('mail-off').style.display = 'block';
+    }
+  }).catch(function(){
+    document.getElementById('mail-apply').style.display = 'none';
+    document.getElementById('mail-off').style.display = 'block';
+  });
+  document.getElementById('copy-addr').addEventListener('click', function(){
+    if (!mailAddr) return;
+    var btn = this;
+    function done(){ btn.textContent = '已复制 ✓'; setTimeout(function(){ btn.textContent = '复制邮箱地址'; }, 1600); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(mailAddr).then(done).catch(function(){ fallback(); });
+    } else fallback();
+    function fallback(){
+      var ta = document.createElement('textarea'); ta.value = mailAddr; document.body.appendChild(ta);
+      ta.select(); try { document.execCommand('copy'); done(); } catch(e){} document.body.removeChild(ta);
+    }
+  });
+})();
+</script>
+</body>
+</html>

@@ -77,3 +77,91 @@
 
       a. 建立y 关于x 的一元线性回归方程ˆy = ˆβ0 + ˆβ1x;
      b. 求出x 在0.15 时对应的y 的95%置信区间。
+
+---
+
+## 参考答案
+
+### 第 1 题
+
+记 $C$=解答正确，$R$=被判"对"。$P(C)=0.8$，$P(R|C)=0.9$，$P(R|\bar C)=0.05$。
+
+a. 全概率：$P(R)=0.8\times0.9+0.2\times0.05=0.73$。
+
+b. 被判"错"的概率 $P(\bar R)=0.27$，其中被冤枉（实际正确）占 $0.8\times0.1=0.08$：
+
+$$P(C|\bar R)=\frac{0.08}{0.27}=\frac{8}{27}\approx0.296$$
+
+### 第 2 题
+
+令 $X_i=\mathbf1\{$第 $i$ 只球入盒 1$\}$，$Y_i=\mathbf1\{$入盒 2$\}$，则 $X=\sum X_i$，$Y=\sum Y_i$，$X_i\sim B(1,1/M)$。
+
+a. $EX=n/M$。
+
+b. 同一只球不能同时在两盒：$EX_iY_i=0$，$\mathrm{Cov}(X_i,Y_i)=-1/M^2$；不同球相互独立，协方差为 0。故
+
+$$\mathrm{Cov}(X,Y)=\sum_{i=1}^n\mathrm{Cov}(X_i,Y_i)=-\frac{n}{M^2}$$
+
+### 第 3 题
+
+a. $P(Y=k)=\sum_{n\ge k}e^{-\lambda}\frac{\lambda^n}{n!}\binom nk 2^{-n}=e^{-\lambda/2}\frac{(\lambda/2)^k}{k!}$，即 $Y\sim\text{Poisson}(\lambda/2)$（泊松稀释）。
+
+b. 对 $n\ge k$：
+
+$$P(X=n|Y=k)=\frac{e^{-\lambda}\lambda^n/n!\cdot\binom nk 2^{-n}}{e^{-\lambda/2}(\lambda/2)^k/k!}=e^{-\lambda/2}\frac{(\lambda/2)^{n-k}}{(n-k)!}$$
+
+即 $X-k\,|\,Y=k\sim\text{Poisson}(\lambda/2)$。
+
+### 第 4 题
+
+a. $EX=1/\lambda$，$\mathrm{Var}(X)=1/\lambda^2$。
+
+b. $P(W>w)=P(X>w)P(Y>w)=e^{-2\lambda w}$，故 $W\sim\text{Exp}(2\lambda)$，$f_W(w)=2\lambda e^{-2\lambda w},\ w\ge0$。
+
+c. 分两块积分（利用独立性）：
+
+$$E[(2X+1)\mathbf1_{X\ge Y}]=\int_0^\infty(2x+1)\lambda e^{-\lambda x}(1-e^{-\lambda x})dx=\frac{3}{2\lambda}+\frac12$$
+
+$$E[5Y\mathbf1_{X<Y}]=5\int_0^\infty y\lambda e^{-\lambda y}(1-e^{-\lambda y})dy=\frac{15}{4\lambda}$$
+
+$$EZ=\frac{21}{4\lambda}+\frac12$$
+
+### 第 5 题
+
+矩估计：$EX=1.5\theta$，$\tilde\theta=\frac23\bar X$，$E\tilde\theta=\theta$（无偏）。
+
+极大似然：$L=\theta^{-n}$ 要求 $\theta\le X_{(1)}$ 且 $X_{(n)}\le2\theta$，即 $\theta\in[X_{(n)}/2,X_{(1)}]$；$L$ 递减，故 $\hat\theta=X_{(n)}/2$。均匀分布最大次序统计量 $EX_{(n)}=\theta+\frac{n}{n+1}\theta=\frac{2n+1}{n+1}\theta$，故
+
+$$E\hat\theta=\frac{2n+1}{2(n+1)}\,\theta<\theta$$
+
+MLE 系统性偏小（可修正为 $\frac{n+1}{2n+1}X_{(n)}$ 使其无偏）。
+
+### 第 6 题
+
+$\frac{(n-1)S^2}{\sigma^2}\sim\chi^2(n-1)$，置信区间
+
+$$\left[\frac{(n-1)S^2}{\chi^2_{\alpha/2}(n-1)},\ \frac{(n-1)S^2}{\chi^2_{1-\alpha/2}(n-1)}\right]$$
+
+长度 $L=(n-1)S^2\left(\frac1{\chi^2_{1-\alpha/2}(n-1)}-\frac1{\chi^2_{\alpha/2}(n-1)}\right)$，由 $ES^2=\sigma^2$：
+
+$$EL=(n-1)\sigma^2\left(\frac1{\chi^2_{1-\alpha/2}(n-1)}-\frac1{\chi^2_{\alpha/2}(n-1)}\right)$$
+
+### 第 7 题
+
+a. $F=s_1^2/s_2^2=105.75/119.21=0.887$。拒绝域 $F>F_{0.025}(53,41)=1.813$ 或 $F<1/F_{0.025}(41,53)=0.564$。0.887 在接受域，不能认为方差不同。
+
+b. 方差齐，合并方差 $S_p^2=\frac{53\times105.75+41\times119.21}{94}=111.62$，$SE=S_p\sqrt{1/54+1/42}=2.174$，
+
+$$t=\frac{83.39-81.38}{2.174}=0.925<t_{0.025}(94)\approx1.986$$
+
+不能认为两班均值不同。
+
+### 第 8 题
+
+a. $\hat\beta_1=l_{xy}/l_{xx}=25.50/0.30=85$，$\hat\beta_0=\bar y-85\bar x=45.78-11.05=34.73$，回归方程 $\hat y=34.73+85x$。
+
+b. $Q=l_{yy}-\hat\beta_1 l_{xy}=2432.45-2167.5=264.95$，$s^2=Q/14=18.925$，$s=4.350$。$x_0=0.15$ 处 $\hat y_0=34.73+12.75=47.48$。单个新观测的 95% 预测区间（$t_{0.025}(14)=2.145$）：
+
+$$47.48\pm2.145\times4.350\sqrt{1+\frac1{16}+\frac{(0.15-0.13)^2}{0.30}}=47.48\pm9.62=[37.86,\ 57.10]$$
+
+（若指均值响应 $E(y|x_0)$ 的置信区间，根号内去掉 1，得 $47.48\pm2.36=[45.12,\ 49.84]$。）

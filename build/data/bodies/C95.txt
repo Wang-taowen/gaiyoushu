@@ -48,3 +48,62 @@ $$f_{X,Y}(x,y)=\begin{cases} Cx^2(x+y), & x\in[0,1],\ y\in[0,1]\ \text{且}\ x+y
 - b. 求边缘分布 $f_X(x)$、$f_Y(y)$，问 $X,Y$ 独立吗？
 - c. 求 $EX$、$EY$、$\mathrm{Var}(X)$、$\mathrm{Var}(Y)$；
 - d. 求 $\sigma_{XY}$ 与 $\rho_{XY}$。
+
+---
+
+## 参考答案
+
+### 第 1 题
+
+a. 指定箱中球数 $N\sim B(n,1/m)$：$E N=\dfrac{n}{m}$，$\mathrm{Var}(N)=\dfrac{n(m-1)}{m^2}$。
+
+b. 指示变量 $I_j=$ 第 $j$ 箱有球，$P(I_j=0)=(1-1/m)^n$：$E[\text{有球箱数}]=m\left[1-\left(1-\frac1m\right)^n\right]$。
+
+### 第 2 题
+
+$P(\text{次})=0.25\times0.05+0.35\times0.04+0.40\times0.02=0.0345$。
+
+$$P(\text{甲}|\text{次})=\frac{0.0125}{0.0345}=\frac{25}{69}\approx0.3623$$
+
+### 第 3 题
+
+卷积：$P(X+Y=k)=\sum_{i=0}^k e^{-\lambda_1}\frac{\lambda_1^i}{i!}e^{-\lambda_2}\frac{\lambda_2^{k-i}}{(k-i)!}=\frac{e^{-(\lambda_1+\lambda_2)}}{k!}\sum_{i=0}^k\binom{k}{i}\lambda_1^i\lambda_2^{k-i}=\frac{(\lambda_1+\lambda_2)^k}{k!}e^{-(\lambda_1+\lambda_2)}$，即 $\text{Poisson}(\lambda_1+\lambda_2)$。
+
+### 第 4 题
+
+$P(Y>y)=(1-y)^n$，$P(Z\le z)=z^n$（$0\le y,z\le1$）。
+
+$$E Y=\int_0^1(1-y)^n dy=\frac{1}{n+1},\qquad E Z=\int_0^1(1-z^n)dz=\frac{n}{n+1}$$
+
+### 第 5 题
+
+$$p_Z(z)=\int_{-\infty}^{\infty}|y|\,p_X(zy)p_Y(y)dy=\frac{1}{2\pi\sigma_x\sigma_y}\int_{-\infty}^{\infty}|y|\exp\left(-\frac{y^2}{2}\left(\frac{z^2}{\sigma_x^2}+\frac{1}{\sigma_y^2}\right)\right)dy=\frac{\sigma_x/\sigma_y}{\pi\left(z^2+(\sigma_x/\sigma_y)^2\right)}$$
+
+即尺度 $\gamma=\sigma_x/\sigma_y$ 的柯西分布。$\int|z|p_Z(z)dz$ 发散（尾部 $\sim1/|z|$），故 $E Z$ 不存在。
+
+### 第 6 题
+
+（设 $X,Y$ 独立。）实根条件：判别式 $4X^2-4Y^2\ge0$，即 $Y\le X$（两者非负）。
+
+$$P(Y\le X)=\int_0^1\int_0^x e^{-y}dy\,dx=\int_0^1(1-e^{-x})dx=e^{-1}\approx0.3679$$
+
+### 第 7 题
+
+$(X,Y)$ 四种等可能取值。$S=X+Y$ 分布：$0,1,2$ 概率 $\frac14,\frac12,\frac14$；$D=|X-Y|$：$0,1$ 各 $\frac12$。$E S=1,\ E D=\frac12$；$SD$ 仅在 $(0,1),(1,0)$ 时为 1，故 $E[SD]=\frac12$，$\mathrm{Cov}(S,D)=\frac12-1\times\frac12=0$，不相关。
+
+但 $P(S=0,D=0)=P(X=0,Y=0)=\frac14\ne P(S=0)P(D=0)=\frac14\times\frac12=\frac18$，故不独立。
+
+### 第 8 题
+
+a. $\int_0^1\int_0^{1-x}Cx^2(x+y)dy\,dx=\frac{C}{2}\int_0^1 x^2(1-x^2)dx=\frac{C}{15}=1\Rightarrow C=15$。
+
+b. $f_X(x)=15x^2\cdot\frac{(1-x)(1+x)}{2}=\frac{15}{2}x^2(1-x^2),\ 0\le x\le1$；
+$f_Y(y)=15\left[\frac{(1-y)^4}{4}+\frac{y(1-y)^3}{3}\right]=\frac54(1-y)^3(3+y),\ 0\le y\le1$。
+支撑为三角形且乘积不符，不独立。
+
+c. $E X=\frac{15}{2}\left(\frac14-\frac16\right)=\frac58$，$E X^2=\frac{15}{2}\left(\frac15-\frac17\right)=\frac37$，$\mathrm{Var}(X)=\frac37-\frac{25}{64}=\frac{17}{448}$；
+$E Y=\frac54\int_0^1(3y-8y^2+6y^3-y^5)dy=\frac54\times\frac16=\frac{5}{24}$，$E Y^2=\frac54\left(1-2+\frac65-\frac17\right)=\frac1{14}$，$\mathrm{Var}(Y)=\frac1{14}-\frac{25}{576}=\frac{113}{4032}$。
+
+d. $E XY=15\int_0^1 x^3\left[\frac{x(1-x)^2}{2}+\frac{(1-x)^3}{3}\right]dx=15\left(\frac{1}{210}+\frac{1}{420}\right)=\frac{3}{28}$。
+$\sigma_{XY}=\frac{3}{28}-\frac58\times\frac{5}{24}=-\frac{31}{1344}$；
+$\rho_{XY}=\dfrac{-31/1344}{\sqrt{\frac{17}{448}\times\frac{113}{4032}}}=-\dfrac{31}{\sqrt{1921}}\approx-0.7073$。

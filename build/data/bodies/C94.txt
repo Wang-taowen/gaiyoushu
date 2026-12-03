@@ -45,3 +45,65 @@
 
 
 资料来源：树洞#6830032
+
+---
+
+## 参考答案
+
+### 第 1 题
+
+恰中 1 次包含两种互斥情形：甲中乙不中 $0.5\times0.6=0.3$；甲不中乙中 $0.5\times0.4=0.2$。
+
+$$P(\text{乙中}\mid\text{恰中1次})=\frac{0.2}{0.3+0.2}=0.4$$
+
+### 第 2 题
+
+(1) $P(\text{痊愈})=0.4\times0.55+0.6\times0.45=0.49$。
+
+(2) $P(\text{吃药}\mid\text{痊愈})=\dfrac{0.22}{0.49}=\dfrac{22}{49}\approx0.449$。
+
+### 第 3 题
+
+statistics 字母计数：s×3、t×3、i×2、a×1、c×1。
+
+(1) 有放回：$P=\frac{3}{10}\cdot\frac{3}{10}\cdot\frac{1}{10}\cdot\frac{3}{10}=\frac{27}{10000}$。
+
+(2) 无放回：$P=\frac{3}{10}\cdot\frac{3}{9}\cdot\frac{1}{8}\cdot\frac{2}{7}=\frac{18}{5040}=\frac{1}{280}$。
+
+(3) 抽满 10 次即一个全排列，等可能 $10!$ 种；拼出 statistics 的排列有 $3!\,3!\,2!=72$ 种（相同字母互换），$P=\frac{72}{10!}=\frac{1}{50400}$。
+
+### 第 4 题
+
+$P(X\ge1)=1-(1-p)^2=\frac59\Rightarrow(1-p)^2=\frac49\Rightarrow p=\frac13$。$Y\sim B(3,\frac13)$：
+
+$$P(Y=2)=\binom32\left(\frac13\right)^2\frac23=\frac29$$
+
+### 第 5 题
+
+(1) $\int_0^1 Cx(1-x)dx=C/6=1\Rightarrow C=6$。
+
+(2) $P(|X|<1/2)=\int_0^{1/2}6x(1-x)dx=6\left(\frac18-\frac1{24}\right)=\frac12$。
+
+(3) $Y=X^2\in(0,1)$：$F_Y(y)=P(X\le\sqrt y)=3y-2y^{3/2}$，求导得 $p_Y(y)=3(1-\sqrt y),\ 0<y<1$。
+
+### 第 6 题
+
+(1) $f_X(x)=\int_0^x 2\,dy=2x\ (0<x<1)$；$f_Y(y)=\int_y^1 2\,dx=2(1-y)\ (0<y<1)$。
+
+(2) $E X=\frac23,\ E Y=\frac13,\ E X^2=\frac12,\ E Y^2=\frac16$，故 $D X=D Y=\frac1{18}$；$E XY=\int_0^1\int_0^x 2xy\,dy\,dx=\frac14$，$\mathrm{Cov}=\frac14-\frac29=\frac1{36}$，$\rho=\frac{1/36}{1/18}=\frac12$。
+
+(3) $Z=e^Y,\ W=e^X-e^Y$ 反解 $y=\ln z,\ x=\ln(z+w)$，雅可比行列式绝对值 $\frac{1}{z(z+w)}$。区域 $0<y<x<1$ 映为 $1<z<z+w<e$：
+
+$$f_{Z,W}(z,w)=\frac{2}{z(z+w)},\quad 1<z<e,\ 0<w<e-z$$
+
+### 第 7 题
+
+$E Z=E X-E Y=-1$。题目未给协方差，按 $X,Y$ 独立计算（回忆卷常见省略）：$D Z=1+1=2$。
+
+(1) $E(Z^2)=D Z+(E Z)^2=2+1=3$。
+
+(2) $\{-1\le Z\le3\}=\{|Z-EZ|\le2\}$。切比雪夫：$P(|Z-EZ|\ge2)\le\frac{DZ}{4}=\frac12$，故
+
+$$P(-1\le Z\le3)\ge1-\frac12=\frac12$$
+
+即该概率的下界估计为 $1/2$（切比雪夫给出的是下界；若问"最大值"则平凡上界为 1）。

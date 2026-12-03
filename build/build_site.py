@@ -308,7 +308,7 @@ def footer(base):
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="members">%(members)s</span>
+      <span class="members">作者：%(members)s</span>
       <span>元组 · 看见世界的不确定性</span>
       <span class="ver">版本 1.0 · <span data-year>2026</span></span>
     </div>
@@ -376,7 +376,6 @@ def page_head(p, title, desc, base, list_page_id=None, actions='', extra=''):
       <h1 class="page-title">%(title)s</h1>
       <div class="page-actions">
         %(actions)s
-        <div class="page-meta-label">%(meta)s</div>
       </div>
     </div>
     %(desc)s
@@ -414,7 +413,7 @@ def action_buttons(c, base, mistake=False):
         m = '<button class="action-btn" type="button" data-mistake-open="%s">✎ 记录错因</button>' % e(default)
     return ('<div class="content-actions">'
             '<button class="action-btn" type="button" data-fav="%s"><span>☆</span><span class="fav-label">收藏</span></button>'
-            '%s<span class="action-hint">收藏与错因只保存在本机浏览器</span></div>' % (c['id'], m))
+            '%s<span class="action-hint">收藏与错因保存在服务器，仅本人可见</span></div>' % (c['id'], m))
 
 
 def meta_bar(c):
@@ -534,9 +533,9 @@ def personal_gate(base, page_id):
     return '''<div class="gate-panel" id="personal-gate">
   <div class="gp-icon">◉</div>
   <h3>个人记录仅本人可见</h3>
-  <p>登录后在本机保存收藏、错因、回访清单与学习位置。记录使用浏览器 localStorage，不设后台数据库，也不会出现在其他同学的浏览器里。</p>
-  <a class="btn btn-primary" href="%(base)slogin.html?next=pages/%(pid)s.html">用学号登录 →</a>
-</div>''' % {'base': base, 'pid': page_id}
+  <p>登录后即可保存收藏、错因、回访清单与学习位置。记录保存在服务器数据库，仅本人可见。</p>
+  <a class="btn btn-primary" href="/login?next=/pages/%(pid)s.html">用学号登录 →</a>
+</div>''' % {'pid': page_id}
 
 
 def mistake_candidates_for(c):
@@ -675,6 +674,16 @@ def w3_article(p, c, base):
                   '<span class="en-tip">原表转录，保留三位近似</span></div>')
         body_html = '<div class="prose">%s</div>' % html_
     elif cid == 'C80':
+        # 原书每页页首重复章节名（running head），转录时保留成了标题；去重以免正文被反复打断
+        seen = set()
+        kept = []
+        for l in text.splitlines():
+            if re.match(r'^#{2,3} ', l) and not l.startswith('## 目录'):
+                if l in seen:
+                    continue
+                seen.add(l)
+            kept.append(l)
+        text = '\n'.join(kept)
         text = pull_math(text)
         html_, toc = md_html(text, 'c80')
         chapters = []
@@ -689,6 +698,9 @@ def w3_article(p, c, base):
         notice = ('<div class="exam-notice"><span class="en-item"><b>来源</b> 陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版</span>'
                   '<span class="sep">·</span><span class="en-item"><b>排版</b> 数学公式已在构建时静态渲染</span>'
                   '<span class="en-tip">可按章节目录跳转</span></div>')
+        extra = ('<div class="quick-links" style="margin-bottom:22px">'
+                 '<a href="2.0.4.html"><span class="id">C81</span> 公式汇编</a>'
+                 '<a href="2.0.5.html"><span class="id">C82</span> 教材附表</a></div>')
         body_html = '<div class="prose">%s</div>' % html_
     else:
         text = pull_math(text)
@@ -903,14 +915,28 @@ def w8_article(p, c, base):
                    lambda m: '<div class="exam-page-sep"><span>PAGE %s · 第 %s 页</span></div>'
                              % (m.group(1), m.group(1)), html_)
     review = '2.4b.1' if c['chapter'] == '期中' else '2.7b.1'
+    has_sol = '参考答案' in raw
+    authored = '## 参考答案' in raw
+    mm = re.search(r'满分\s*(\d+)\s*分', raw)
+    marks = ('<span class="en-item"><b>满分</b> %s 分</span><span class="sep">·</span>'
+             % mm.group(1)) if mm else ''
+    sol_item = ('<span class="en-item"><b>解答</b> 附参考答案</span>' if has_sol
+                else '<span class="en-item"><b>解答</b> 暂无逐题解答</span>')
+    if authored:
+        tip = '参考答案为本站编写，仅供对照'
+    elif has_sol:
+        tip = '参考答案随卷转录，仅供对照'
+    else:
+        tip = '整卷转录 · 保留原页码'
     body = '''<article class="article-card">
   %s
   <div class="exam-notice">
     <span class="en-item"><b>类型</b> 往年试题</span><span class="sep">·</span>
     <span class="en-item"><b>来源</b> 公开回忆整理</span><span class="sep">·</span>
-    <span class="en-item"><b>满分</b> 100 分</span><span class="sep">·</span>
+    %s
+    %s<span class="sep">·</span>
     <span class="en-item"><b>用途</b> %s自测</span>
-    <span class="en-tip">解答仅供参考</span>
+    <span class="en-tip">%s</span>
   </div>
   <div class="prose">%s</div>
   <div class="exam-actions">
@@ -920,7 +946,8 @@ def w8_article(p, c, base):
   </div>
   %s
   %s
-</article>''' % (article_label('试题', 'EXAM / ' + c['id'], 'PAPER'), e(c['chapter']), html_,
+</article>''' % (article_label('试题', 'EXAM / ' + c['id'], 'PAPER'), marks, sol_item,
+                 e(c['chapter']), tip, html_,
                  page_href(review, base), e(c['chapter']), action_buttons(c, base, mistake=True),
                  file_note(c), '')
     return body
@@ -936,18 +963,13 @@ def w9_article(p, c, base):
 <div class="content-actions">
   <button class="btn btn-accent btn-sm" type="button" data-mistake-open="">＋ 记录一条错因</button>
   <a class="btn btn-ghost btn-sm" href="4.0.2.html">去回访清单 →</a>
-  <span class="action-hint">只保存在本机，仅本人可见</span>
+  <span class="action-hint">保存在服务器，仅本人可见</span>
 </div>'''
     elif p['id'] == '4.0.2':
         widget = '''<div class="progress-row"><div class="progress-track"><div class="progress-fill" id="chk-fill"></div></div>
-<span class="progress-text" id="chk-text">0 / 4 已完成</span></div>
-<div class="checklist" id="checklist">
-  <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">先筛选尚未重做的错因，只保留本次考试范围</span><span class="check-ch">STEP 1</span></label>
-  <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">每一条先读适用条件，再合上解析重做一遍</span><span class="check-ch">STEP 2</span></label>
-  <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">做对后标记「已重做」，做错则追加新的错误位置</span><span class="check-ch">STEP 3</span></label>
-  <label class="check-item"><input type="checkbox"><span class="check-box"></span><span class="check-text">回看对应课件与公式汇编，确认来源与章节</span><span class="check-ch">STEP 4</span></label>
-</div>
-<div class="checklist-tools"><button class="btn btn-outline btn-sm" type="button" id="chk-reset">重置清单</button><a class="btn btn-ghost btn-sm" href="4.0.1.html">查看错因 →</a></div>'''
+<span class="progress-text" id="chk-text">0 / 0 已订正</span></div>
+<div id="review-list"></div>
+<div class="checklist-tools"><a class="btn btn-ghost btn-sm" href="4.0.1.html">去记录错因 →</a></div>'''
     elif p['id'] == '4.0.3':
         widget = '''<div class="section-label">学习位置</div>
 <div id="position-card"></div>
@@ -956,16 +978,16 @@ def w9_article(p, c, base):
 <div class="content-actions">
   <button class="btn btn-outline btn-sm" type="button" id="fav-clear">清空收藏</button>
   <a class="btn btn-ghost btn-sm" href="../search.html">去检索内容 →</a>
-  <span class="action-hint">清空只影响本机收藏，不删除公共内容</span>
+  <span class="action-hint">清空本人的收藏，不影响公共内容</span>
 </div>'''
     gate = '''<div class="gate-panel" id="personal-gate" style="padding:28px 24px;margin-top:22px">
   <h3>登录后使用这项记录</h3>
-  <p>用学号登录即可在本机保存；当前版本不校验密码，仅用于演示个人记录流程。</p>
-  <a class="btn btn-primary btn-sm" href="%slogin.html?next=pages/%s.html">登录 →</a>
-</div>''' % (base, p['id'])
+  <p>账号由管理员审批发放，登录后记录保存在服务器，仅本人可见。</p>
+  <a class="btn btn-primary btn-sm" href="/login?next=/pages/%s.html">登录 →</a>
+</div>''' % (p['id'],)
     body = '''<article class="article-card">
   %s
-  <div class="personal-note">个人记录只保存在本机浏览器（localStorage），不设后台数据库，不会同步或公开。</div>
+  <div class="personal-note">个人记录保存在服务器数据库，仅本人可见，不会公开。</div>
   <div class="prose">%s</div>
   %s
   <div id="personal-body" hidden>%s</div>
@@ -1054,6 +1076,22 @@ def list_page_html(p):
     if not facets:
         facets = '<div class="facet-group"><div class="facet-title">本列表</div><p class="related-empty">共 %d 条内容，无需筛选。</p></div>' % len(metas)
     cards = ''.join(content_card(it) for it in metas)
+    exam_note = ''
+    if lid in ('3.4b.0', '3.7b.0', '2.4b.0', '2.7b.0'):
+        exams = [m for m in metas if '试题' in m['types']]
+        if exams:
+            with_sol = [m for m in exams if '参考答案' in read_body(m['cid'])]
+            if len(with_sol) == len(exams):
+                sol_span = ('<span class="en-item"><b>解答</b> 全部附参考答案</span>'
+                            '<span class="en-tip">仅供对照</span>')
+            else:
+                sol_span = ('<span class="en-item"><b>附参考答案</b> %d 套</span><span class="sep">·</span>'
+                            '<span class="en-item"><b>其余</b> 暂无逐题解答</span>'
+                            '<span class="en-tip">建议对照公式汇编与对应讲解自核</span>'
+                            % len(with_sol))
+            exam_note = ('<div class="exam-notice" style="margin-bottom:18px">'
+                         '<span class="en-item"><b>整卷</b> %d 套</span><span class="sep">·</span>'
+                         '%s</div>' % (len(exams), sol_span))
     body = '''<div class="container">
   %(head)s
   %(rail)s
@@ -1068,6 +1106,7 @@ def list_page_html(p):
     </aside>
     <div class="list-main" id="list-root">
       %(banner)s
+      %(exam_note)s
       <div class="list-toolbar">
         <div class="result-count" id="result-count">共 <b>%(n)d</b> 条内容</div>
         <div class="active-filters" id="active-filters"></div>
@@ -1081,7 +1120,7 @@ def list_page_html(p):
     </div>
   </div>
 </div>''' % {'head': head, 'rail': rail, 'facets': facets, 'banner': banner,
-               'n': len(metas), 'cards': cards}
+               'n': len(metas), 'cards': cards, 'exam_note': exam_note}
     active = {'课程定位': 'locate', '资源学习': 'resource', '练习核对': 'practice',
               '个人记录': 'record', '全局': 'home'}[module_name(p)]
     return shell(title, p.get('desc', ''), base, active, body)
@@ -1119,14 +1158,14 @@ def hub_page_html(p):
   <div class="stat-card"><div class="sc-k">收藏条目</div><div class="sc-v" id="stat-fav">0</div><div class="sc-sub">只保存内容编号</div></div>
   <div class="stat-card"><div class="sc-k">错因记录</div><div class="sc-v" id="stat-mis">0</div><div class="sc-sub">含已重做与待重做</div></div>
   <div class="stat-card"><div class="sc-k">待重做</div><div class="sc-v" id="stat-open">0</div><div class="sc-sub">考前优先处理</div></div>
-  <div class="stat-card"><div class="sc-k">回访清单</div><div class="sc-v" id="stat-chk">0 / 4</div><div class="sc-sub">考前清单完成度</div></div>
+  <div class="stat-card"><div class="sc-k">回访清单</div><div class="sc-v" id="stat-chk">0 / 0</div><div class="sc-sub">错因订正进度</div></div>
 </div>'''
     gate = '''<div class="gate-panel" id="hub-gate">
   <div class="gp-icon">◉</div>
   <h3>个人记录仅本人可见</h3>
-  <p>用学号登录后，收藏、错因、回访清单与学习位置都保存在本机浏览器。当前版本不设后台数据库，也不校验密码。</p>
-  <a class="btn btn-primary" href="%(base)slogin.html?next=pages/4.0.0.html">登录后查看 →</a>
-</div>''' % {'base': base}
+  <p>账号由管理员审批发放。登录后，收藏、错因、回访清单与学习位置保存在服务器数据库，仅本人可见。</p>
+  <a class="btn btn-primary" href="/login?next=/pages/4.0.0.html">登录后查看 →</a>
+</div>'''
     cards = ''
     for cid, pid, no in [('C41', '4.0.1', '4.0.1'), ('C42', '4.0.2', '4.0.2'), ('C43', '4.0.3', '4.0.3')]:
         c = C[cid]
@@ -1213,6 +1252,77 @@ def normal_svg():
 </svg>''' % vals
 
 
+def core_materials():
+    def href(cid):
+        return page_href(content_page(cid), '')
+
+    def exam_chip(c):
+        label = c['title'].replace('试题', '')
+        tag = ''
+        if '参考答案' in read_body(c['id']):
+            tag = '<i class="chip-tag">附答案</i>'
+        return '<a class="chip-link" href="%s">%s%s</a>' % (href(c['id']), e(label), tag)
+
+    mid = sorted((c for c in C.values() if c['type'] == '试题' and c['chapter'] == '期中'),
+                 key=lambda c: c['id'])
+    fin = sorted((c for c in C.values() if c['type'] == '试题' and c['chapter'] == '期末'),
+                 key=lambda c: c['id'])
+    ch_no = {'第一章': '1', '第二章': '2', '第三章': '3', '第四章': '4',
+             '第五章': '5', '第六章': '6', '第七章': '7'}
+    prac = sorted((c for c in C.values() if c['type'] == '练习'),
+                  key=lambda c: (CHAPTER_ORDER.index(c['chapter']), c['id']))
+    prac_chips = ''.join(
+        '<a class="chip-link" href="%s" title="%s"><span class="ch">%s</span>%s</a>'
+        % (href(c['id']), e(c['chapter']), ch_no.get(c['chapter'], '·'), e(c['title'][2:]))
+        for c in prac)
+    n_ex = sum(1 for c in C.values() if c['type'] == '例题')
+    n_sol = sum(1 for c in mid + fin if '参考答案' in read_body(c['id']))
+    if n_sol == len(mid) + len(fin):
+        sol_txt = '全部 %d 套均附参考答案，仅供对照。' % n_sol
+    else:
+        sol_txt = '%d 套附参考答案，其余暂无逐题解答，宜对照公式汇编自核。' % n_sol
+    return '''<section class="home-section" id="core-materials"><div class="container">
+  <div class="section-label">核心材料 · CORE MATERIALS</div>
+  <div class="core-grid">
+    <div class="core-card core-book">
+      <div class="core-top"><span class="core-no">A / TEXTBOOK</span><span class="core-count">C80 · 七章全文</span></div>
+      <h3>解析版电子教材</h3>
+      <p>《概率统计讲义》第三版全文转录，数学公式已在构建时静态渲染；页侧章节目录可直接跳转到章。</p>
+      <a class="btn btn-primary" href="%(book)s">打开教材全文 <span class="arr">→</span></a>
+      <div class="core-sub">
+        <a href="%(formula)s">公式汇编 C81</a>
+        <a href="%(tables)s">教材附表 C82</a>
+      </div>
+    </div>
+    <div class="core-card core-exam" id="core-exams">
+      <div class="core-top"><span class="core-no">B / PAST PAPERS</span><span class="core-count">%(nex)d 套 · 2020–2025</span></div>
+      <h3>期中 / 期末往年题</h3>
+      <p>按学期整卷转录、公式重排。%(sol_txt)s</p>
+      <div class="core-cols">
+        <div><h4>期中 · %(nmid)d 套</h4><div class="chip-grid">%(mid)s</div></div>
+        <div><h4>期末 · %(nfin)d 套</h4><div class="chip-grid">%(fin)s</div></div>
+      </div>
+      <div class="core-sub">
+        <a href="pages/3.4b.0.html">期中列表</a>
+        <a href="pages/3.7b.0.html">期末列表</a>
+      </div>
+    </div>
+    <div class="core-card core-prac" id="core-practice">
+      <div class="core-top"><span class="core-no">C / PRACTICE</span><span class="core-count">%(nprac)d 组 · 均附解析</span></div>
+      <h3>带解答的章节练习</h3>
+      <p>按章编排，先独立做、再展开解析对照；解析回链对应讲解编号。编号为章号。</p>
+      <div class="chip-grid">%(prac)s</div>
+      <div class="core-sub"><a href="pages/3.1.0.html">另有 %(nex2)d 组例题附解析，见练习核对各章列表 →</a></div>
+    </div>
+  </div>
+</div></section>''' % {'book': href('C80'), 'formula': href('C81'), 'tables': href('C82'),
+                       'nex': len(mid) + len(fin), 'nsol': n_sol, 'sol_txt': sol_txt,
+                       'nmid': len(mid), 'nfin': len(fin),
+                       'mid': ''.join(exam_chip(c) for c in mid),
+                       'fin': ''.join(exam_chip(c) for c in fin),
+                       'nprac': len(prac), 'prac': prac_chips, 'nex2': n_ex}
+
+
 def home_page():
     base = ''
     pages_n = len(P)
@@ -1223,7 +1333,7 @@ def home_page():
     mod_text = {
         '课程定位': ('01', 'LOCATE', '开课之前先确认范围：教材与课件对照、两类学习路径、页面用词。', '1.0.0', 'locate'),
         '资源学习': ('02', 'STUDY', '从先修回顾到七章导读，收齐公开课件、教材解析、公式汇编与附表。', '2.1.0', 'resource'),
-        '练习核对': ('03', 'PRACTICE', '17 组例题与练习、14 套期中期末题。先做后对，解析回链讲解编号。', '3.1.0', 'practice'),
+        '练习核对': ('03', 'PRACTICE', '12 组练习与 5 组例题均附解析，14 套期中期末整卷。先做后对，解析回链讲解编号。', '3.1.0', 'practice'),
         '个人记录': ('04', 'RECORD', '收藏、错因、考前回访清单与学习位置；只保存编号，仅本人可见。', '4.0.0', 'record'),
     }
     for m, (no, en, txt, target, cls) in mod_text.items():
@@ -1240,14 +1350,8 @@ def home_page():
       <h1>把一门课，<br><span class="thin">收进一个网站。</span></h1>
       <p class="hero-lede">概有数把《概率统计讲义》第三版的章节、2026 年秋季公开课件、公式与附表、往年试题，以及你的错因记录，按课程本身的顺序放在一起：先在课程定位确认范围，再进入资源学习，做完练习回来核对，最后把错的步骤留给自己。</p>
       <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="pages/2.1.1.html">从第一章开始 <span class="arr">→</span></a>
-        <a class="btn btn-outline btn-lg" href="search.html">检索材料</a>
-      </div>
-      <div class="hero-stats">
-        <div class="stat"><b>%(pages)d</b><span>页面 / PAGES</span></div>
-        <div class="stat"><b>%(contents)d</b><span>内容条目 / ITEMS</span></div>
-        <div class="stat"><b>%(vocab)d</b><span>受控术语 / TERMS</span></div>
-        <div class="stat"><b>%(decks)d</b><span>公开课件 / DECKS</span></div>
+        <a class="btn btn-primary btn-lg" href="pages/2.0.3.html">打开电子教材 <span class="arr">→</span></a>
+        <a class="btn btn-outline btn-lg" href="#core-materials">往年题与练习</a>
       </div>
     </div>
     <div class="hero-plate">
@@ -1269,6 +1373,7 @@ def home_page():
     <div class="cc-action"><a class="btn btn-primary btn-sm" id="home-continue-link" href="pages/2.1.1.html">进入 →</a></div>
   </div>
 </div></section>
+%(core)s
 <section class="home-section"><div class="container">
   <div class="section-label">四个模块 · INFORMATION ARCHITECTURE</div>
   <div class="module-grid">%(mods)s</div>
@@ -1300,57 +1405,13 @@ def home_page():
     <a href="pages/1.0.9.html"><span class="id">C56</span> 进入网站怎么走（音频）</a>
     <a href="search.html"><span class="id">⌕</span> 按术语检索</a>
   </div>
-  <p class="home-note">本站为静态学习网站：所有页面可离线打开，不设后台数据库。登录与个人记录保存在本机浏览器；往年题为公开回忆整理，解答仅供参考；外部拓展链接不进入当周默认列表。</p>
+  <p class="home-note">登录与个人记录保存在服务器，仅本人可见；往年题为公开回忆整理的整卷转录，除标注"附答案"者外暂无逐题解答；外部拓展链接不进入当周默认列表。</p>
 </div></section>''' % {'pages': pages_n, 'contents': contents_n, 'vocab': vocab_n, 'decks': deck_n,
-                        'mods': ''.join(mods), 'svg': normal_svg()}
+                        'mods': ''.join(mods), 'svg': normal_svg(), 'core': core_materials()}
     return shell('概有数 · 看见世界的不确定性',
                  '北京大学《概率统计（B）》学习网站：课程定位、资源学习、练习核对与个人记录。',
                  base, 'home', body, main_class='')
 
-
-def login_page():
-    global IN_PAGES
-    IN_PAGES = False
-    p = page_by_id['0.0.2']
-    base = ''
-    body = '''<div class="login-main">
-  <div class="login-visual">
-    <div class="lv-mark"><img src="assets/img/logo.png" alt=""><span>概有数</span></div>
-    <div>
-      <h1>看见不确定，<br><span class="dim">才算开始。</span></h1>
-      <p class="lv-quote">把教材章节、公开课件、公式附表和往年题按课程顺序收在一起。登录只用于在本机保存你的收藏、错因与学习位置，不上传服务器。</p>
-    </div>
-    <div class="lv-foot"><span>第 1 小组 · 元组</span><span>2026 秋季 · v1.0</span></div>
-    <svg class="curve-art" viewBox="0 0 460 220" aria-hidden="true">
-      <path d="M10 200 C90 200 120 40 230 40 C340 40 370 200 450 200" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.65"/>
-      <path d="M10 200 C90 200 120 40 230 40 C340 40 370 200 450 200 L450 210 L10 210 Z" fill="#ffffff" opacity="0.05"/>
-      <line x1="10" y1="210" x2="450" y2="210" stroke="#ffffff" stroke-width="1" opacity="0.3"/>
-      <circle cx="300" cy="86" r="4" fill="#d9731f"/>
-    </svg>
-  </div>
-  <div class="login-form-side">
-    <div class="login-card">
-      <div class="lc-eyebrow">SIGN IN · 学号登录</div>
-      <h2>进入概有数</h2>
-      <p class="lc-sub">当前版本不设后台账号体系，也不校验密码；登录仅用于演示个人记录流程。你的记录只留在本机浏览器。</p>
-      <p class="login-note" id="login-state" hidden></p>
-      <form id="login-form">
-        <div class="field"><label for="login-sid">学号</label>
-          <input id="login-sid" name="sid" inputmode="numeric" autocomplete="username" placeholder="10 位学号，例如 2500016649">
-          <span class="hint">用于区分本机上的个人记录，不做身份认证。</span></div>
-        <div class="field"><label for="login-pwd">密码</label>
-          <input id="login-pwd" name="pwd" type="password" autocomplete="current-password" placeholder="任意填写，仅用于流程演示"></div>
-        <div class="form-error" id="login-error"></div>
-        <button class="btn btn-primary btn-lg" type="submit">登录并返回 →</button>
-      </form>
-      <div class="login-divider">或</div>
-      <button class="btn btn-outline" type="button" id="demo-login">使用演示学号 2500016649</button>
-      <p class="login-note">登录状态保存在 localStorage 的 <span class="mono">gys:user</span> 键中；点右上角「退出」即可清除。个人记录仅本人可见。</p>
-      <button class="btn btn-ghost btn-sm" type="button" id="login-logout" style="margin-top:10px" hidden>退出当前账号</button>
-    </div>
-  </div>
-</div>'''
-    return shell(page_title(p), p.get('desc', ''), base, 'home', body, body_class='login-body', main_class='', mini=True)
 
 def search_page():
     global IN_PAGES
@@ -1470,7 +1531,6 @@ def write_site():
     print('building pages ...')
     pages = {}
     pages['index.html'] = home_page()
-    pages['login.html'] = login_page()
     pages['search.html'] = search_page()
     for p in P:
         tpl = p['template']
