@@ -310,19 +310,20 @@ def footer(base):
     <div class="footer-bottom">
       <span class="members">作者：%(members)s</span>
       <span>元组 · 看见世界的不确定性</span>
-      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
+      <span class="ver">v1.0 · <span data-year>2026</span></span>
     </div>
   </div>
 </footer>''' % {'base': base, 'members': MEMBERS}
 
 
 def shell(title, desc, base, active, body, body_class='', main_class='page-wrap', extra_head='', mini=False):
+    t = title if '概有数' in title else title + ' · 概有数'
     return '''<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>%(title)s · 概有数</title>
+<title>%(title)s</title>
 <meta name="description" content="%(desc)s">
 <meta name="theme-color" content="#04306b">
 <link rel="icon" href="%(base)sassets/img/logo.png">
@@ -342,7 +343,7 @@ def shell(title, desc, base, active, body, body_class='', main_class='page-wrap'
 <script src="%(base)sassets/js/data.js"></script>
 <script src="%(base)sassets/js/site.js"></script>
 </body>
-</html>''' % {'title': e(title), 'desc': e(desc), 'base': base, 'extra': extra_head,
+</html>''' % {'title': e(t), 'desc': e(desc), 'base': base, 'extra': extra_head,
                 'body_class': body_class, 'header': mini_header(base) if mini else header(base, active),
                 'footer': footer(base), 'main_class': main_class, 'body': body}
 
@@ -910,13 +911,39 @@ def w7_article(p, c, base):
 
 def w8_article(p, c, base):
     raw = pull_math(read_body(c['id']))
-    html_, _ = md_html(raw, 'exam' + c['id'].lower())
-    html_ = re.sub(r'<h2 id="[^"]*">第\s*(\d+)\s*页</h2>',
-                   lambda m: '<div class="exam-page-sep"><span>PAGE %s · 第 %s 页</span></div>'
-                             % (m.group(1), m.group(1)), html_)
     review = '2.4b.1' if c['chapter'] == '期中' else '2.7b.1'
-    has_sol = '参考答案' in raw
-    authored = '## 参考答案' in raw
+    transcribed = '参考答案（随卷转录）' in raw
+    authored = ('## 参考答案' in raw) and not transcribed
+    has_sol = authored or transcribed or ('参考答案' in raw)
+
+    def page_seps(h):
+        return re.sub(r'<h2 id="[^"]*">第\s*(\d+)\s*页</h2>',
+                      lambda m: '<div class="exam-page-sep"><span>PAGE %s · 第 %s 页</span></div>'
+                                % (m.group(1), m.group(1)), h)
+
+    sol_head = re.search(r'^##\s*参考答案[^\n]*\s*\n', raw, re.M)
+    if sol_head:
+        q_raw = raw[:sol_head.start()].rstrip()
+        sol_raw = raw[sol_head.end():].strip()
+    else:
+        q_raw, sol_raw = raw, ''
+    q_html, _ = md_html(q_raw, 'exam' + c['id'].lower())
+    q_html = page_seps(q_html)
+    sol_block = ''
+    if sol_raw:
+        sol_html, _ = md_html(sol_raw, 'solx' + c['id'].lower())
+        sol_html = page_seps(sol_html)
+        sol_block = '''<div class="solution-block">
+    <div class="solution-head">
+      <h3>参考答案</h3><span class="solution-hint">建议先独立完成，再展开对照</span>
+      <button class="btn btn-outline btn-sm js-toggle-solution" type="button" aria-expanded="false" aria-controls="sol-%s" data-close-label="展开参考答案" data-open-label="收起参考答案" style="margin-left:auto">
+        <span class="chev">›</span><span class="btn-label">展开参考答案</span>
+      </button>
+    </div>
+    <div class="solution-panel" id="sol-%s" hidden>
+      <div class="prose">%s</div>
+    </div>
+  </div>''' % (c['id'], c['id'], sol_html)
     mm = re.search(r'满分\s*(\d+)\s*分', raw)
     marks = ('<span class="en-item"><b>满分</b> %s 分</span><span class="sep">·</span>'
              % mm.group(1)) if mm else ''
@@ -924,6 +951,8 @@ def w8_article(p, c, base):
                 else '<span class="en-item"><b>解答</b> 暂无逐题解答</span>')
     if authored:
         tip = '参考答案为本站编写，仅供对照'
+    elif transcribed:
+        tip = '参考答案随卷转录，仅供对照'
     elif has_sol:
         tip = '参考答案随卷转录，仅供对照'
     else:
@@ -939,6 +968,7 @@ def w8_article(p, c, base):
     <span class="en-tip">%s</span>
   </div>
   <div class="prose">%s</div>
+  %s
   <div class="exam-actions">
     <a class="btn btn-primary btn-sm" href="%s">核对%s复习范围 →</a>
     <a class="btn btn-outline btn-sm" href="2.0.4.html">对照公式汇编</a>
@@ -947,7 +977,7 @@ def w8_article(p, c, base):
   %s
   %s
 </article>''' % (article_label('试题', 'EXAM / ' + c['id'], 'PAPER'), marks, sol_item,
-                 e(c['chapter']), tip, html_,
+                 e(c['chapter']), tip, q_html, sol_block,
                  page_href(review, base), e(c['chapter']), action_buttons(c, base, mistake=True),
                  file_note(c), '')
     return body
@@ -1073,7 +1103,8 @@ def list_page_html(p):
                          % (rid + '.html', cls, e(label), cnt))
         rail = '<nav class="chapter-rail" aria-label="章节切换">%s</nav>' % ''.join(parts)
     facets = facets_html(metas, mc)
-    if not facets:
+    no_facets = not facets
+    if no_facets:
         facets = '<div class="facet-group"><div class="facet-title">本列表</div><p class="related-empty">共 %d 条内容，无需筛选。</p></div>' % len(metas)
     cards = ''.join(content_card(it) for it in metas)
     exam_note = ''
@@ -1110,7 +1141,7 @@ def list_page_html(p):
       <div class="list-toolbar">
         <div class="result-count" id="result-count">共 <b>%(n)d</b> 条内容</div>
         <div class="active-filters" id="active-filters"></div>
-        <button class="btn btn-outline btn-sm filter-toggle" id="filter-toggle" type="button">筛选</button>
+        <button class="btn btn-outline btn-sm filter-toggle" id="filter-toggle" type="button"%(filter_hidden)s>筛选</button>
       </div>
       <div class="card-list">%(cards)s</div>
       <div id="list-empty" class="empty-state" hidden>
@@ -1120,7 +1151,8 @@ def list_page_html(p):
     </div>
   </div>
 </div>''' % {'head': head, 'rail': rail, 'facets': facets, 'banner': banner,
-               'n': len(metas), 'cards': cards, 'exam_note': exam_note}
+               'n': len(metas), 'cards': cards, 'exam_note': exam_note,
+               'filter_hidden': ' style="display:none"' if no_facets else ''}
     active = {'课程定位': 'locate', '资源学习': 'resource', '练习核对': 'practice',
               '个人记录': 'record', '全局': 'home'}[module_name(p)]
     return shell(title, p.get('desc', ''), base, active, body)
@@ -1468,11 +1500,31 @@ def search_page():
       <div class="card-list" id="search-results"></div>
       <noscript><div class="empty-state" style="margin-top:16px"><h3>检索需要浏览器脚本</h3>
         <p>当前浏览器未启用脚本。公共内容仍可从资源学习与练习核对的列表页进入；个人记录功能需要脚本。</p></div></noscript>
-      <p class="search-rule">检索范围：87 条内容记录，含课件、试题、图像、音视频与拓展链接。输入内容编号可直接命中对应页面；结果按内容编号排序，术语完全匹配者优先。</p>
+      <p class="search-rule">检索范围：87 条内容记录，标题、摘要与正文均可检索。输入内容编号可直接命中对应页面；结果按内容编号排序，术语完全匹配者优先。</p>
     </div>
   </div>
 </div>''' % {'sug': sug}
-    return shell(page_title(p), p.get('desc', ''), base, 'search', body)
+    return shell(page_title(p), p.get('desc', ''), base, 'search', body,
+                 extra_head='<script src="assets/js/body.js"></script>')
+
+
+def body_plain_text(raw):
+    """正文 → 检索用纯文本：去掉公式、链接与 Markdown 标记。"""
+    t = re.sub(r'\$\$.*?\$\$', ' ', raw, flags=re.S)
+    t = re.sub(r'\$[^$\n]*\$', ' ', t)
+    t = re.sub(r'\\[a-zA-Z]+', ' ', t)
+    t = re.sub(r'[{}]', ' ', t)
+    t = re.sub(r'!\[[^\]]*\]\([^)]*\)', ' ', t)
+    t = re.sub(r'\[([^\]]*)\]\([^)]*\)', r'\1', t)
+    t = re.sub(r'^#{1,6}\s*', ' ', t, flags=re.M)
+    t = re.sub(r'^\s*[-*+]\s+', ' ', t, flags=re.M)
+    t = re.sub(r'^\s*-{3,}\s*$', ' ', t, flags=re.M)
+    t = re.sub(r'>', ' ', t)
+    t = re.sub(r'\|', ' ', t)
+    t = re.sub(r'`+', ' ', t)
+    t = re.sub(r'\*{1,2}', ' ', t)
+    t = re.sub(r'\s+', ' ', t)
+    return t.strip()
 
 
 def build_data_js():
@@ -1567,6 +1619,16 @@ def write_site():
             f.write(html_text)
     with open(os.path.join(ROOT, 'assets', 'js', 'data.js'), 'w', encoding='utf-8', newline='\n') as f:
         f.write(data_js)
+    bodies = {}
+    for cid, c in C.items():
+        if c.get('has_body'):
+            # 长文（教材解析、课件）截取前 1 万字符，足以覆盖开头章节与高频术语
+            bodies[cid] = body_plain_text(read_body(cid))[:10000]
+    body_js = ('window.GYS=window.GYS||{};GYS.bodies='
+               + json.dumps(bodies, ensure_ascii=False).replace('</', '<\\/') + ';')
+    with open(os.path.join(ROOT, 'assets', 'js', 'body.js'), 'w', encoding='utf-8', newline='\n') as f:
+        f.write(body_js)
+    print('body index: %d docs, %.0f KB' % (len(bodies), len(body_js) / 1024))
 
     missing = check_links(pages)
     report = []

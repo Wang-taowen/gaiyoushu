@@ -481,8 +481,13 @@
 
     var hit = function (c, q) {
       if (!q) return true;
-      var hay = [c.title, c.summary, (c.keywords || []).join(''), c.knowledge, c.type, c.chapter, c.source, c.id].join(' ').toLowerCase();
+      var hay = [c.title, c.summary, (c.keywords || []).join(''), c.knowledge, c.type, c.chapter, c.module, c.source, c.id].join(' ').toLowerCase();
       return hay.replace(/\s+/g, '').indexOf(normalize(q)) >= 0;
+    };
+    var bodyHit = function (c, q) {
+      if (!q) return false;
+      var b = (GYS.bodies && GYS.bodies[c.id]) || '';
+      return b.toLowerCase().replace(/\s+/g, '').indexOf(normalize(q)) >= 0;
     };
     var termHits = function (c, q) {
       if (!q) return true;
@@ -493,7 +498,7 @@
       }
       return false;
     };
-    var baseSet = function () { return contents.filter(function (c) { return hit(c, state.q) || termHits(c, state.q); }); };
+    var baseSet = function () { return contents.filter(function (c) { return hit(c, state.q) || termHits(c, state.q) || bodyHit(c, state.q); }); };
     var buildFacet = function (data, key, label, container) {
       if (!container) return;
       var values = facetValuesFromData(data, key);
@@ -539,10 +544,12 @@
       } else {
         root.innerHTML = filtered.map(function (c) {
           var url = BASE + 'pages/' + ((GYS.pageOf || {})[c.id] || '') + '.html';
+          var bodyOnly = state.q ? (bodyHit(c, state.q) && !hit(c, state.q) && !termHits(c, state.q)) : false;
           return '<a class="content-card result-card" href="' + esc(url) + '">' +
             '<div class="cc-head"><span class="cc-id">' + esc(c.id) + '</span>' +
             '<h3 class="cc-title">' + highlight(c.title, state.q) + '</h3>' +
-            '<span class="cc-type"><span class="tag">' + esc(c.type) + '</span></span></div>' +
+            '<span class="cc-type"><span class="tag">' + esc(c.type) + '</span>' +
+            (bodyOnly ? '<span class="tag tag-body-hit">正文命中</span>' : '') + '</span></div>' +
             '<p class="cc-abstract">' + highlight(c.summary, state.q) + '</p>' +
             '<div class="cc-meta"><span class="src">来源：' + esc(c.source) + '</span><span class="sep">·</span>' +
             '<span>难度：' + esc(c.difficulty) + '</span></div>' +
@@ -600,7 +607,7 @@
         var open = panel.hidden;
         panel.hidden = !open;
         btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        var lbl = btn.querySelector('.btn-label'); if (lbl) lbl.textContent = open ? '收起解析' : '展开解析';
+        var lbl = btn.querySelector('.btn-label'); if (lbl) lbl.textContent = open ? (btn.getAttribute('data-open-label') || '收起解析') : (btn.getAttribute('data-close-label') || '展开解析');
         var chev = btn.querySelector('.chev'); if (chev) chev.style.transform = open ? 'rotate(90deg)' : 'rotate(0deg)';
         if (open) { panel.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); track('solution_expand', { id: btn.getAttribute('aria-controls') }); }
       });
