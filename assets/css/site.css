@@ -249,6 +249,7 @@ hr { border: 0; border-top: 1px solid var(--line); }
 .tag-module-resource { color: var(--resource); border-color: #c4d8cb; background: var(--resource-soft); }
 .tag-module-practice { color: var(--practice); border-color: #e6cbb0; background: var(--practice-soft); }
 .tag-module-record { color: var(--record); border-color: #d3cae4; background: var(--record-soft); }
+.tag-body-hit { color: var(--accent-deep); border-color: #e6cbb0; background: var(--accent-soft); }
 
 .chip {
   display: inline-flex; align-items: center; gap: 6px;
@@ -1167,7 +1168,6 @@ dialog.lightbox .lb-cap { color: #cfd7e2; font-size: 12px; text-align: center; m
 @media (max-width: 720px) {
   .prose .katex { display: inline-block; max-width: 100%; overflow-x: auto; overflow-y: hidden; vertical-align: middle; }
   .prose a, .prose .ext-link { overflow-wrap: anywhere; }
-  :root { --header-h: 96px; }
   .container { width: calc(100% - 32px); }
   .header-top { flex-wrap: wrap; gap: 12px; padding-top: 12px; }
   .brand-name { font-size: 23px; }
