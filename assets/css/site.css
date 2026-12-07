@@ -29,6 +29,8 @@
   --practice-soft: #f9ecdf;
   --record: #5c4a88;
   --record-soft: #eeebf5;
+  --extra: #177e89;
+  --extra-soft: #e3f2f4;
 
   --font-display: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
   --font-body: "PingFang SC", "HarmonyOS Sans SC", "Microsoft YaHei", "Segoe UI", system-ui, sans-serif;
@@ -249,6 +251,7 @@ hr { border: 0; border-top: 1px solid var(--line); }
 .tag-module-resource { color: var(--resource); border-color: #c4d8cb; background: var(--resource-soft); }
 .tag-module-practice { color: var(--practice); border-color: #e6cbb0; background: var(--practice-soft); }
 .tag-module-record { color: var(--record); border-color: #d3cae4; background: var(--record-soft); }
+.tag-module-extra { color: var(--extra); border-color: #b8d9de; background: var(--extra-soft); }
 .tag-body-hit { color: var(--accent-deep); border-color: #e6cbb0; background: var(--accent-soft); }
 
 .chip {
@@ -1127,6 +1130,7 @@ dialog.lightbox .lb-cap { color: #cfd7e2; font-size: 12px; text-align: center; m
 .m-resource { --mc: var(--resource); --mc-soft: var(--resource-soft); --nav-ink: var(--resource); }
 .m-practice { --mc: var(--practice); --mc-soft: var(--practice-soft); --nav-ink: var(--practice); }
 .m-record { --mc: var(--record); --mc-soft: var(--record-soft); --nav-ink: var(--record); }
+.m-extra { --mc: var(--extra); --mc-soft: var(--extra-soft); --nav-ink: var(--extra); }
 .m-global { --mc: var(--navy); --mc-soft: #eaeef4; --nav-ink: var(--navy); }
 
 /* ---------------------------------------------------------------- 响应式 */

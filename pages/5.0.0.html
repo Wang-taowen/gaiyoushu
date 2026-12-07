@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拓展资源列表 · 概有数</title>
+<meta name="description" content="拓展资源模块的内容列表页：站外开源教材、公开课程与互动工具，附难度与效果预估。">
+<meta name="theme-color" content="#04306b">
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="stylesheet" href="../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body class="">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a class="brand" href="../index.html" aria-label="概有数 首页">
+        <img src="../assets/img/logo.png" alt="概有数标志">
+        <span class="brand-name">概有数</span>
+        <span class="brand-slogan">看见世界的不确定性</span>
+      </a>
+      <div class="header-tools">
+        <div class="search-mini">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <form action="../search.html" role="search">
+            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <kbd>/</kbd>
+          </form>
+        </div>
+        <div id="user-slot"></div>
+      </div>
+    </div>
+    <nav class="header-nav" aria-label="主导航">
+      <a href="../index.html" class="">首页</a><a href="../pages/1.0.0.html" class="m-locate">课程定位</a><a href="../pages/2.1.0.html" class="m-resource">资源学习</a><a href="../pages/3.1.0.html" class="m-practice">练习核对</a><a href="../pages/4.0.0.html" class="m-record">个人记录</a><a href="../pages/5.0.0.html" class="m-extra" aria-current="page">拓展资源</a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page-wrap">
+<div class="container">
+  <div class="container">
+  <section class="page-head m-extra">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="5.0.0.html">拓展资源</a><span class="sep">/</span><span class="here">拓展资源列表</span></nav>
+    <div class="page-head-top">
+      <h1 class="page-title">拓展资源列表</h1>
+      <div class="page-actions">
+        <a class="btn btn-outline btn-sm" href="../search.html">检索全部内容</a>
+      </div>
+    </div>
+    <p class="page-lede">拓展资源模块的内容列表页：站外开源教材、公开课程与互动工具，附难度与效果预估。</p>
+    
+  </section>
+</div>
+  
+  <div class="list-layout">
+    <aside class="sidebar" id="filter-drawer">
+      <div class="sidebar-head"><h3>筛选</h3>
+        <button class="clear" id="filter-clear" type="button" style="visibility:hidden">清除</button>
+        <button class="filter-drawer-close" type="button" aria-label="关闭筛选">×</button>
+      </div>
+      <div class="facet-group" style="--fc:var(--extra)"><div class="facet-title">资源分类</div><div class="facet-list"><label class="facet-item"><input type="checkbox" data-facet="chapter" value="互动工具"><span class="facet-box"></span><span>互动工具</span><span class="cnt">3</span></label><label class="facet-item"><input type="checkbox" data-facet="chapter" value="公开课程"><span class="facet-box"></span><span>公开课程</span><span class="cnt">4</span></label><label class="facet-item"><input type="checkbox" data-facet="chapter" value="开源教材"><span class="facet-box"></span><span>开源教材</span><span class="cnt">4</span></label></div></div><div class="facet-group" style="--fc:var(--extra)"><div class="facet-title">难度</div><div class="facet-list"><label class="facet-item"><input type="checkbox" data-facet="difficulty" value="入门"><span class="facet-box"></span><span>入门</span><span class="cnt">3</span></label><label class="facet-item"><input type="checkbox" data-facet="difficulty" value="课程同步"><span class="facet-box"></span><span>课程同步</span><span class="cnt">6</span></label><label class="facet-item"><input type="checkbox" data-facet="difficulty" value="拓展"><span class="facet-box"></span><span>拓展</span><span class="cnt">2</span></label></div></div><div class="facet-group" style="--fc:var(--extra)"><div class="facet-title">适用对象</div><div class="facet-list"><label class="facet-item"><input type="checkbox" data-facet="audience" value="全体修课学生"><span class="facet-box"></span><span>全体修课学生</span><span class="cnt">4</span></label><label class="facet-item"><input type="checkbox" data-facet="audience" value="基础补足型"><span class="facet-box"></span><span>基础补足型</span><span class="cnt">2</span></label><label class="facet-item"><input type="checkbox" data-facet="audience" value="理解巩固型"><span class="facet-box"></span><span>理解巩固型</span><span class="cnt">5</span></label></div></div>
+      <div class="checklist-tools"><button class="btn btn-primary btn-sm" id="filter-done" type="button">查看结果</button></div>
+    </aside>
+    <div class="list-main" id="list-root">
+      
+      
+      <div class="list-toolbar">
+        <div class="result-count" id="result-count">共 <b>11</b> 条内容</div>
+        <div class="active-filters" id="active-filters"></div>
+        <button class="btn btn-outline btn-sm filter-toggle" id="filter-toggle" type="button">筛选</button>
+      </div>
+      <div class="card-list"><a class="content-card" href="5.0.1.html"
+   data-chapter="开源教材" data-knowledge="拓展阅读" data-type="链接"
+   data-difficulty="入门" data-audience="全体修课学生" data-title="概率导论（Blitzstein &amp; Hwang）">
+  <div class="cc-head">
+    <span class="cc-id">C104</span>
+    <h3 class="cc-title">概率导论（Blitzstein &amp; Hwang）</h3>
+    <span class="cc-type"><span class="tag">链接</span></span>
+  </div>
+  <p class="cc-abstract">哈佛 Stat 110 配套的概率入门教材，全书免费公开，适合作为平行读本。</p>
+  <div class="cc-meta"><span class="src">来源：外部网站</span><span class="sep">·</span>
+    <span>更新：2026年12月7日</span><span class="sep">·</span><span>难度：入门</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="5.0.2.html"
+   data-chapter="开源教材" data-knowledge="拓展阅读" data-type="链接"
+   data-difficulty="课程同步" data-audience="全体修课学生" data-title="概率统计开放教材">
+  <div class="cc-head">
+    <span class="cc-id">C59</span>
+    <h3 class="cc-title">概率统计开放教材</h3>
+    <span class="cc-type"><span class="tag">链接</span></span>
+  </div>
+  <p class="cc-abstract">Pishro-Nik的在线教材，供需要完整推导时按主题查阅。</p>
+  <div class="cc-meta"><span class="src">来源：外部网站</span><span class="sep">·</span>
+    <span>更新：2026年12月7日</span><span class="sep">·</span><span>难度：课程同步</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="5.0.3.html"
+   data-chapter="开源教材" data-knowledge="拓展阅读" data-type="链接"
+   data-difficulty="课程同步" data-audience="理解巩固型" data-title="概率论导论（Grinstead &amp; Snell）">
+  <div class="cc-head">
+    <span class="cc-id">C105</span>
+    <h3 class="cc-title">概率论导论（Grinstead &amp; Snell）</h3>
+    <span class="cc-type"><span class="tag">链接</span></span>
+  </div>
+  <p class="cc-abstract">美国数学学会免费公开的经典概率教材，证明完整，组合计数讲解系统。</p>
+  <div class="cc-meta"><span class="src">来源：外部网站</span><span class="sep">·</span>
+    <span>更新：2026年12月7日</span><span class="sep">·</span><span>难度：课程同步</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="5.0.4.html"
+   data-chapter="开源教材" data-knowledge="拓展阅读" data-type="链接"
+   data-difficulty="入门" data-audience="基础补足型" data-title="OpenIntro 统计导论">
+  <div class="cc-head">
+    <span class="cc-id">C106</span>
+    <h3 class="cc-title">OpenIntro 统计导论</h3>
+    <span class="cc-type"><span class="tag">链接</span></span>
+  </div>
+  <p class="cc-abstract">免费统计入门教材，应用导向，推断部分与课程第五到七章互补。</p>
+  <div class="cc-meta"><span class="src">来源：外部网站</span><span class="sep">·</span>
+    <span>更新：2026年12月7日</span><span class="sep">·</span><span>难度：入门</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="5.0.5.html"
+   data-chapter="公开课程" data-knowledge="拓展阅读" data-type="链接"
+   data-difficulty="课程同步" data-audience="全体修课学生" data-title="STAT 414公开讲义">
+  <div class="cc-head">
+    <span class="cc-id">C58</span>
+    <h3 class="cc-title">STAT 414公开讲义</h3>
+    <span class="cc-type"><span class="tag">链接</span></span>
+  </div>
+  <p class="cc-abstract">宾夕法尼亚州立大学的概率论公开讲义，章节不必与本站周次相同。</p>
+  <div class="cc-meta"><span class="src">来源：外部网站</span><span class="sep">·</span>
+    <span>更新：2026年12月7日</span><span class="sep">·</span><span>难度：课程同步</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="5.0.6.html"
+   data-chapter="公开课程" data-knowledge="拓展阅读" data-type="链接"
+   data-difficulty="课程同步" data-audience="理解巩固型" data-title="MIT 6.041SC 概率系统分析">
+  <div class="cc-head">
+    <span class="cc-id">C107</span>
+    <h3 class="cc-title">MIT 6.041SC 概率系统分析</h3>
+    <span class="cc-type"><span class="tag">链接</span></span>
+  </div>
+  <p class="cc-abstract">MIT OCW 完整概率公开课：26 讲视频、讲义、习题与解答全开放。</p>
+  <div class="cc-meta"><span class="src">来源：外部网站</span><span class="sep">·</span>
+    <span>更新：2026年12月7日</span><span class="sep">·</span><span>难度：课程同步</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="5.0.7.html"
+   data-chapter="公开课程" data-knowledge="拓展阅读" data-type="链接"
+   data-difficulty="课程同步" data-audience="理解巩固型" data-title="Berkeley STAT 134 概率概念">
+  <div class="cc-head">
+    <span class="cc-id">C109</span>
+    <h3 class="cc-title">Berkeley STAT 134 概率概念</h3>
+    <span class="cc-type"><span class="tag">链接</span></span>
+  </div>
+  <p class="cc-abstract">伯克利概率入门课，讲义、练习题与作业完整公开，行文接近课堂。</p>
+  <div class="cc-meta"><span class="src">来源：外部网站</span><span class="sep">·</span>
+    <span>更新：2026年12月7日</span><span class="sep">·</span><span>难度：课程同步</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="5.0.8.html"
+   data-chapter="公开课程" data-knowledge="拓展阅读" data-type="链接"
+   data-difficulty="拓展" data-audience="理解巩固型" data-title="MIT 18.600 概率与随机变量">
+  <div class="cc-head">
+    <span class="cc-id">C108</span>
+    <h3 class="cc-title">MIT 18.600 概率与随机变量</h3>
+    <span class="cc-type"><span class="tag">链接</span></span>
+  </div>
+  <p class="cc-abstract">MIT 数学系概率课，讲义完整、偏证明，适合学有余力的读者。</p>
+  <div class="cc-meta"><span class="src">来源：外部网站</span><span class="sep">·</span>
+    <span>更新：2026年12月7日</span><span class="sep">·</span><span>难度：拓展</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="5.0.9.html"
+   data-chapter="互动工具" data-knowledge="拓展阅读" data-type="链接"
+   data-difficulty="课程同步" data-audience="全体修课学生" data-title="Seeing Theory可视化">
+  <div class="cc-head">
+    <span class="cc-id">C57</span>
+    <h3 class="cc-title">Seeing Theory可视化</h3>
+    <span class="cc-type"><span class="tag">链接</span></span>
+  </div>
+  <p class="cc-abstract">布朗大学托管的概率统计交互图，用作拓展阅读。</p>
+  <div class="cc-meta"><span class="src">来源：外部网站</span><span class="sep">·</span>
+    <span>更新：2026年12月7日</span><span class="sep">·</span><span>难度：课程同步</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="5.0.10.html"
+   data-chapter="互动工具" data-knowledge="拓展阅读" data-type="链接"
+   data-difficulty="入门" data-audience="基础补足型" data-title="setosa 概率统计可视化">
+  <div class="cc-head">
+    <span class="cc-id">C110</span>
+    <h3 class="cc-title">setosa 概率统计可视化</h3>
+    <span class="cc-type"><span class="tag">链接</span></span>
+  </div>
+  <p class="cc-abstract">逐屏动画解释条件概率、贝叶斯与回归，几分钟建立概念直觉。</p>
+  <div class="cc-meta"><span class="src">来源：外部网站</span><span class="sep">·</span>
+    <span>更新：2026年12月7日</span><span class="sep">·</span><span>难度：入门</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="5.0.11.html"
+   data-chapter="互动工具" data-knowledge="拓展阅读" data-type="链接"
+   data-difficulty="拓展" data-audience="理解巩固型" data-title="SciPy统计函数文档">
+  <div class="cc-head">
+    <span class="cc-id">C60</span>
+    <h3 class="cc-title">SciPy统计函数文档</h3>
+    <span class="cc-type"><span class="tag">链接</span></span>
+  </div>
+  <p class="cc-abstract">用于复核分布函数和分位点，不替代题目要求的书写步骤。</p>
+  <div class="cc-meta"><span class="src">来源：外部网站</span><span class="sep">·</span>
+    <span>更新：2026年12月7日</span><span class="sep">·</span><span>难度：拓展</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a></div>
+      <div id="list-empty" class="empty-state" hidden>
+        <div class="es-icon">∅</div><h3>没有符合筛选的内容</h3>
+        <p>清除左侧筛选条件，或换一个知识点后重试。</p>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.png" alt="">
+        <div>
+          <div class="name">概有数</div>
+          <p>北京大学《概率统计（B）》学习网站。把教材、公开课件、公式附表与往年题，按课程本身的章节收在一起。</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>五个模块</h4>
+        <ul>
+          <li><a href="../pages/1.0.0.html">课程定位</a></li>
+          <li><a href="../pages/2.1.0.html">资源学习</a></li>
+          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/4.0.0.html">个人记录</a></li>
+          <li><a href="../pages/5.0.0.html">拓展资源</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程资料</h4>
+        <ul>
+          <li><a href="../pages/2.0.3.html">教材解析文本</a></li>
+          <li><a href="../pages/2.0.4.html">公式汇编</a></li>
+          <li><a href="../pages/2.0.5.html">教材附表</a></li>
+          <li><a href="../pages/1.0.7.html">页面用词对照</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程信息</h4>
+        <p>教材：《概率统计讲义》第三版<br>学期：2026 至 2027 学年第一学期<br>课件：2026 年秋季公开课<br>制作：第 1 小组「元组」</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="members">作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span>元组 · 看见世界的不确定性</span>
+      <span class="ver">v1.0 · <span data-year>2026</span></span>
+    </div>
+  </div>
+</footer>
+<button class="back-top" id="back-top" type="button" aria-label="回到顶部">↑</button>
+<script>window.GYS_BASE='../';</script>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
