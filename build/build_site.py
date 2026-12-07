@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """概有数 · 静态站点构建器
-读取 build/data 下的数据模型与正文，生成 112 个页面、data.js，并预渲染 KaTeX。
+读取 build/data 下的数据模型与正文，生成 119 个页面、data.js，并预渲染 KaTeX。
 """
 import os, sys, io, re, json, html, math
 from urllib.parse import quote
@@ -29,11 +29,12 @@ TPL_NAMES = {
     'W7': '例题 / 练习页', 'W8': '试题页', 'W9': '个人记录页', 'W10': '内容列表页',
 }
 MOD_CLS = {'课程定位': 'm-locate', '资源学习': 'm-resource', '练习核对': 'm-practice',
-           '个人记录': 'm-record', '全局': 'm-global'}
-MOD_TARGET = {'课程定位': '1.0.0', '资源学习': '2.1.0', '练习核对': '3.1.0', '个人记录': '4.0.0'}
+           '个人记录': 'm-record', '拓展资源': 'm-extra', '全局': 'm-global'}
+MOD_TARGET = {'课程定位': '1.0.0', '资源学习': '2.1.0', '练习核对': '3.1.0',
+              '个人记录': '4.0.0', '拓展资源': '5.0.0'}
 RESOURCE_LISTS = [('课前', '2.00.0'), ('第零章', '2.0.0'), ('第一章', '2.1.0'), ('第二章', '2.2.0'),
                   ('第三章', '2.3.0'), ('第四章', '2.4.0'), ('期中', '2.4b.0'), ('第五章', '2.5.0'),
-                  ('第六章', '2.6.0'), ('第七章', '2.7.0'), ('期末', '2.7b.0'), ('拓展', '2.9.0')]
+                  ('第六章', '2.6.0'), ('第七章', '2.7.0'), ('期末', '2.7b.0')]
 PRACTICE_LISTS = [('第一章', '3.1.0'), ('第二章', '3.2.0'), ('第三章', '3.3.0'), ('第四章', '3.4.0'),
                   ('期中', '3.4b.0'), ('第五章', '3.5.0'), ('第六章', '3.6.0'), ('第七章', '3.7.0'),
                   ('期末', '3.7b.0')]
@@ -230,6 +231,7 @@ def header(base, active='home'):
            ('pages/2.1.0.html', '资源学习', '02', 'resource', 'm-resource'),
            ('pages/3.1.0.html', '练习核对', '03', 'practice', 'm-practice'),
            ('pages/4.0.0.html', '个人记录', '04', 'record', 'm-record'),
+           ('pages/5.0.0.html', '拓展资源', '05', 'extra', 'm-extra'),
            ('search.html', '检索', '⌕', 'search', '')]
     links = []
     for href, label, no, key, cls in nav:
@@ -285,12 +287,13 @@ def footer(base):
         </div>
       </div>
       <div class="footer-col">
-        <h4>四个模块</h4>
+        <h4>五个模块</h4>
         <ul>
           <li><a href="%(base)spages/1.0.0.html">课程定位</a></li>
           <li><a href="%(base)spages/2.1.0.html">资源学习</a></li>
           <li><a href="%(base)spages/3.1.0.html">练习核对</a></li>
           <li><a href="%(base)spages/4.0.0.html">个人记录</a></li>
+          <li><a href="%(base)spages/5.0.0.html">拓展资源</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -571,7 +574,7 @@ def content_page_html(p):
     if not c:
         body = '<div class="container"><p class="page-lede">本页暂未绑定内容。</p></div>'
         return shell(title, '', base, {'课程定位': 'locate', '资源学习': 'resource', '练习核对': 'practice',
-                                        '个人记录': 'record', '全局': 'home'}[module], body)
+                                        '个人记录': 'record', '拓展资源': 'extra', '全局': 'home'}[module], body)
 
     t = p['template']
     article = ''
@@ -618,7 +621,7 @@ def content_page_html(p):
         'lightbox': lightbox() if t == 'W4' else '',
     }
     active = {'课程定位': 'locate', '资源学习': 'resource', '练习核对': 'practice',
-              '个人记录': 'record', '全局': 'home'}[module]
+              '个人记录': 'record', '拓展资源': 'extra', '全局': 'home'}[module]
     body = ('<div id="page-data" hidden data-page="%s" data-title="%s" data-module="%s" data-chapter="%s"></div>'
             % (p['id'], e(title), e(module), e(c['chapter']))) + content
     return shell(title, c.get('summary', ''), base, active, body)
@@ -714,7 +717,8 @@ def w3_article(p, c, base):
                  '<a href="1.0.0.html"><span class="id">01</span> 课程定位</a>'
                  '<a href="2.1.0.html"><span class="id">02</span> 资源学习</a>'
                  '<a href="3.1.0.html"><span class="id">03</span> 练习核对</a>'
-                 '<a href="4.0.0.html"><span class="id">04</span> 个人记录</a></div>')
+                 '<a href="4.0.0.html"><span class="id">04</span> 个人记录</a>'
+                 '<a href="5.0.0.html"><span class="id">05</span> 拓展资源</a></div>')
     elif cid == 'C02':
         extra = chapter_table() + '<div style="height:20px"></div>'
     elif cid == 'C03':
@@ -735,11 +739,18 @@ def w3_article(p, c, base):
     if c['type'] == '链接':
         m = re.search(r'https?://[^\s，。；]+', text)
         if m:
-            notice = ('<div class="exam-notice"><span class="en-item"><b>外部资源</b> 非本站内容</span>'
-                      '<span class="sep">·</span><span class="en-item"><b>提示</b> 在新窗口打开，默认列表不展示</span>'
-                      '<span class="en-tip">拓展 · 不计入当周任务</span></div>'
-                      '<div style="margin-bottom:22px"><a class="btn btn-primary" href="%s" target="_blank" rel="noopener">访问外部资源 ↗</a></div>'
-                      % e(m.group(0)))
+            if c.get('module') == '拓展资源':
+                notice = ('<div class="exam-notice"><span class="en-item"><b>外部资源</b> 开源 · 非本站内容</span>'
+                          '<span class="sep">·</span><span class="en-item"><b>提示</b> 在新窗口打开</span>'
+                          '<span class="en-tip">难度与效果为元组小组评估，仅供参考</span></div>'
+                          '<div style="margin-bottom:22px"><a class="btn btn-primary" href="%s" target="_blank" rel="noopener">访问资源 ↗</a></div>'
+                          % e(m.group(0)))
+            else:
+                notice = ('<div class="exam-notice"><span class="en-item"><b>外部资源</b> 非本站内容</span>'
+                          '<span class="sep">·</span><span class="en-item"><b>提示</b> 在新窗口打开，默认列表不展示</span>'
+                          '<span class="en-tip">拓展 · 不计入当周任务</span></div>'
+                          '<div style="margin-bottom:22px"><a class="btn btn-primary" href="%s" target="_blank" rel="noopener">访问外部资源 ↗</a></div>'
+                          % e(m.group(0)))
 
     article = '''<article class="article-card">
   %s
@@ -764,9 +775,9 @@ def chapter_table():
             ('第六章', '假设检验', 'Lecture6', 'C68'),
             ('第七章', '回归分析', 'Lecture7', 'C69'),
             ('期末复习', '第五章至第七章', 'Lecture7Plus', 'C70'),
-            ('拓展', '补充阅读与工具', '—', 'C57–C60')]
+            ('拓展资源', '站外课程与开源教材', '—', 'C57–C60')]
     body = ''.join('<tr><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>'
-                   % (e(a), e(b), e(c), ('<a class="cid-link" href="%s">%s</a>' % (cid_href(x), e(x))) if x.startswith('C') else e(x))
+                   % (e(a), e(b), e(c), ('<a class="cid-link" href="%s">%s</a>' % (('5.0.0.html' if x == 'C57–C60' else cid_href(x)), e(x))) if x.startswith('C') else e(x))
                    for a, b, c, x in rows)
     return '''<div class="table-scroll" style="max-height:none">
 <table class="md-table">
@@ -1044,7 +1055,7 @@ def item_meta(p):
     }
 
 
-def facets_html(items, mc):
+def facets_html(items, mc, module=''):
     def group(key, label, order=None):
         vals = {}
         for it in items:
@@ -1060,7 +1071,7 @@ def facets_html(items, mc):
                        % ('type' if key == 'types' else key, e(v), e(v), vals[v]) for v in keys)
         return ('<div class="facet-group" style="--fc:var(--%s)"><div class="facet-title">%s</div>'
                 '<div class="facet-list">%s</div></div>' % (mc, e(label), body))
-    out = group('chapter', '章节', CHAPTER_ORDER)
+    out = group('chapter', '资源分类' if module == '拓展资源' else '章节', CHAPTER_ORDER)
     out += group('knowledge', '知识点')
     out += group('types', '内容类型', TYPE_ORDER)
     out += group('difficulty', '难度', DIFF_ORDER)
@@ -1080,7 +1091,7 @@ def list_page_html(p):
     metas = [m for m in (item_meta(x) for x in items) if m]
     chapter = chapter_of(p)
     mc = {'课程定位': 'locate', '资源学习': 'resource', '练习核对': 'practice',
-          '个人记录': 'record', '全局': 'global'}[module_name(p)]
+          '个人记录': 'record', '拓展资源': 'extra', '全局': 'global'}[module_name(p)]
     actions = '<a class="btn btn-outline btn-sm" href="%s">检索全部内容</a>' % (base + 'search.html')
     head = page_head(p, title, p.get('desc', ''), base, None, actions)
     banner = ''
@@ -1102,7 +1113,7 @@ def list_page_html(p):
             parts.append('<a href="%s"%s><span>%s</span><span class="n">%02d</span></a>'
                          % (rid + '.html', cls, e(label), cnt))
         rail = '<nav class="chapter-rail" aria-label="章节切换">%s</nav>' % ''.join(parts)
-    facets = facets_html(metas, mc)
+    facets = facets_html(metas, mc, module_name(p))
     no_facets = not facets
     if no_facets:
         facets = '<div class="facet-group"><div class="facet-title">本列表</div><p class="related-empty">共 %d 条内容，无需筛选。</p></div>' % len(metas)
@@ -1154,7 +1165,7 @@ def list_page_html(p):
                'n': len(metas), 'cards': cards, 'exam_note': exam_note,
                'filter_hidden': ' style="display:none"' if no_facets else ''}
     active = {'课程定位': 'locate', '资源学习': 'resource', '练习核对': 'practice',
-              '个人记录': 'record', '全局': 'home'}[module_name(p)]
+              '个人记录': 'record', '拓展资源': 'extra', '全局': 'home'}[module_name(p)]
     return shell(title, p.get('desc', ''), base, active, body)
 
 
@@ -1367,6 +1378,7 @@ def home_page():
         '资源学习': ('02', 'STUDY', '从先修回顾到七章导读，收齐公开课件、教材解析、公式汇编与附表。', '2.1.0', 'resource'),
         '练习核对': ('03', 'PRACTICE', '12 组练习与 5 组例题均附解析，14 套期中期末整卷。先做后对，解析回链讲解编号。', '3.1.0', 'practice'),
         '个人记录': ('04', 'RECORD', '收藏、错因、考前回访清单与学习位置；只保存编号，仅本人可见。', '4.0.0', 'record'),
+        '拓展资源': ('05', 'EXTEND', '站外开源概率统计资源：免费教材、公开课程与互动工具，附难度与效果预估。', '5.0.0', 'extra'),
     }
     for m, (no, en, txt, target, cls) in mod_text.items():
         cnt = sum(1 for x in P if x['module'] == m)
@@ -1380,7 +1392,7 @@ def home_page():
     <div class="hero-copy">
       <span class="eyebrow">北京大学 · 概率统计（B）· 2026 秋季</span>
       <h1>把一门课，<br><span class="thin">收进一个网站。</span></h1>
-      <p class="hero-lede">概有数把《概率统计讲义》第三版的章节、2026 年秋季公开课件、公式与附表、往年试题，以及你的错因记录，按课程本身的顺序放在一起：先在课程定位确认范围，再进入资源学习，做完练习回来核对，最后把错的步骤留给自己。</p>
+      <p class="hero-lede">概有数把《概率统计讲义》第三版的章节、2026 年秋季公开课件、公式与附表、往年试题，以及你的错因记录，按课程本身的顺序放在一起：先在课程定位确认范围，再进入资源学习，做完练习回来核对，最后把错的步骤留给自己；学有余力时，拓展资源收着站外的开源教材与公开课。</p>
       <div class="hero-cta">
         <a class="btn btn-primary btn-lg" href="pages/2.0.3.html">打开电子教材 <span class="arr">→</span></a>
         <a class="btn btn-outline btn-lg" href="#core-materials">往年题与练习</a>
@@ -1407,7 +1419,7 @@ def home_page():
 </div></section>
 %(core)s
 <section class="home-section"><div class="container">
-  <div class="section-label">四个模块 · INFORMATION ARCHITECTURE</div>
+  <div class="section-label">五个模块 · INFORMATION ARCHITECTURE</div>
   <div class="module-grid">%(mods)s</div>
 </div></section>
 <section class="home-section persona-section"><div class="container">
@@ -1500,7 +1512,7 @@ def search_page():
       <div class="card-list" id="search-results"></div>
       <noscript><div class="empty-state" style="margin-top:16px"><h3>检索需要浏览器脚本</h3>
         <p>当前浏览器未启用脚本。公共内容仍可从资源学习与练习核对的列表页进入；个人记录功能需要脚本。</p></div></noscript>
-      <p class="search-rule">检索范围：87 条内容记录，标题、摘要与正文均可检索。输入内容编号可直接命中对应页面；结果按内容编号排序，术语完全匹配者优先。</p>
+      <p class="search-rule">检索范围：94 条内容记录，标题、摘要与正文均可检索。输入内容编号可直接命中对应页面；结果按内容编号排序，术语完全匹配者优先。</p>
     </div>
   </div>
 </div>''' % {'sug': sug}

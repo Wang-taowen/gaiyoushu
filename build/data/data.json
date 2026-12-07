@@ -1931,20 +1931,20 @@
    ],
    "knowledge": "拓展阅读",
    "audience": "全体修课学生",
-   "difficulty": "拓展",
+   "difficulty": "课程同步",
    "creator": "Brown University",
    "type": "链接",
    "format": "txt内含网址",
-   "module": "资源学习",
-   "chapter": "拓展",
-   "path": "资源学习 / 拓展 / Seeing Theory可视化",
+   "module": "拓展资源",
+   "chapter": "互动工具",
+   "path": "拓展资源 / 互动工具 / Seeing Theory可视化",
    "related": [
     "C14",
     "C18"
    ],
    "order": "1",
    "created": "2026年11月9日",
-   "updated": "2026年11月9日",
+   "updated": "2026年12月7日",
    "frequency": "每学期核查一次",
    "status": "地址已核，正文随源网站变化",
    "source": "Brown University, Seeing Theory",
@@ -1964,18 +1964,18 @@
     "拓展"
    ],
    "knowledge": "拓展阅读",
-   "audience": "理解巩固型",
-   "difficulty": "拓展",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
    "creator": "The Pennsylvania State University",
    "type": "链接",
    "format": "txt内含网址",
-   "module": "资源学习",
-   "chapter": "拓展",
-   "path": "资源学习 / 拓展 / STAT 414公开讲义",
+   "module": "拓展资源",
+   "chapter": "公开课程",
+   "path": "拓展资源 / 公开课程 / STAT 414公开讲义",
    "related": [],
    "order": "2",
    "created": "2026年11月9日",
-   "updated": "2026年11月9日",
+   "updated": "2026年12月7日",
    "frequency": "每学期核查一次",
    "status": "地址已核，正文随源网站变化",
    "source": "The Pennsylvania State University, STAT 414",
@@ -1995,18 +1995,18 @@
     "拓展"
    ],
    "knowledge": "拓展阅读",
-   "audience": "理解巩固型",
-   "difficulty": "拓展",
+   "audience": "全体修课学生",
+   "difficulty": "课程同步",
    "creator": "Hossein Pishro-Nik",
    "type": "链接",
    "format": "txt内含网址",
-   "module": "资源学习",
-   "chapter": "拓展",
-   "path": "资源学习 / 拓展 / 概率统计开放教材",
+   "module": "拓展资源",
+   "chapter": "开源教材",
+   "path": "拓展资源 / 开源教材 / 概率统计开放教材",
    "related": [],
    "order": "3",
    "created": "2026年11月9日",
-   "updated": "2026年11月9日",
+   "updated": "2026年12月7日",
    "frequency": "每学期核查一次",
    "status": "地址已核，正文随源网站变化",
    "source": "Hossein Pishro-Nik, Introduction to Probability, Statistics, and Random Processes",
@@ -2032,15 +2032,15 @@
    "creator": "SciPy community",
    "type": "链接",
    "format": "txt内含网址",
-   "module": "资源学习",
-   "chapter": "拓展",
-   "path": "资源学习 / 拓展 / SciPy统计函数文档",
+   "module": "拓展资源",
+   "chapter": "互动工具",
+   "path": "拓展资源 / 互动工具 / SciPy统计函数文档",
    "related": [
-    "C18"
+    "C19"
    ],
    "order": "4",
    "created": "2026年11月9日",
-   "updated": "2026年11月9日",
+   "updated": "2026年12月7日",
    "frequency": "每学期核查一次",
    "status": "地址已核，正文随源网站变化",
    "source": "SciPy community, statistical functions",
@@ -2887,6 +2887,263 @@
    "file": "试题\\C103_25秋期末试题.txt",
    "inv_type": "试题",
    "file_display": "试题/C103_25秋期末试题.txt",
+   "has_body": true
+  },
+  "C104": {
+   "id": "C104",
+   "title": "概率导论（Blitzstein & Hwang）",
+   "summary": "哈佛 Stat 110 配套的概率入门教材，全书免费公开，适合作为平行读本。",
+   "keywords": [
+    "概率导论",
+    "Stat 110",
+    "入门教材",
+    "条件概率"
+   ],
+   "knowledge": "拓展阅读",
+   "audience": "全体修课学生",
+   "difficulty": "入门",
+   "creator": "Blitzstein & Hwang",
+   "type": "链接",
+   "format": "txt内含网址",
+   "module": "拓展资源",
+   "chapter": "开源教材",
+   "path": "拓展资源 / 开源教材 / 概率导论（Blitzstein & Hwang）",
+   "related": [
+    "C08",
+    "C11"
+   ],
+   "order": "1",
+   "created": "2026年12月7日",
+   "updated": "2026年12月7日",
+   "frequency": "每学期核查一次",
+   "status": "地址已核，正文随源网站变化",
+   "source": "Blitzstein & Hwang, Introduction to Probability, 2nd ed.",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "链接\\C104_概率导论（Blitzstein & Hwang）.txt",
+   "inv_type": "链接",
+   "file_display": "链接/C104_概率导论（Blitzstein & Hwang）.txt",
+   "has_body": true
+  },
+  "C105": {
+   "id": "C105",
+   "title": "概率论导论（Grinstead & Snell）",
+   "summary": "美国数学学会免费公开的经典概率教材，证明完整，组合计数讲解系统。",
+   "keywords": [
+    "经典教材",
+    "组合分析",
+    "大数定律"
+   ],
+   "knowledge": "拓展阅读",
+   "audience": "理解巩固型",
+   "difficulty": "课程同步",
+   "creator": "Grinstead & Snell",
+   "type": "链接",
+   "format": "txt内含网址",
+   "module": "拓展资源",
+   "chapter": "开源教材",
+   "path": "拓展资源 / 开源教材 / 概率论导论（Grinstead & Snell）",
+   "related": [
+    "C08",
+    "C10"
+   ],
+   "order": "3",
+   "created": "2026年12月7日",
+   "updated": "2026年12月7日",
+   "frequency": "每学期核查一次",
+   "status": "地址已核，正文随源网站变化",
+   "source": "Grinstead & Snell, Introduction to Probability (1997)",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "链接\\C105_概率论导论（Grinstead & Snell）.txt",
+   "inv_type": "链接",
+   "file_display": "链接/C105_概率论导论（Grinstead & Snell）.txt",
+   "has_body": true
+  },
+  "C106": {
+   "id": "C106",
+   "title": "OpenIntro 统计导论",
+   "summary": "免费统计入门教材，应用导向，推断部分与课程第五到七章互补。",
+   "keywords": [
+    "统计推断",
+    "置信区间",
+    "假设检验"
+   ],
+   "knowledge": "拓展阅读",
+   "audience": "基础补足型",
+   "difficulty": "入门",
+   "creator": "OpenIntro",
+   "type": "链接",
+   "format": "txt内含网址",
+   "module": "拓展资源",
+   "chapter": "开源教材",
+   "path": "拓展资源 / 开源教材 / OpenIntro 统计导论",
+   "related": [
+    "C19",
+    "C20"
+   ],
+   "order": "4",
+   "created": "2026年12月7日",
+   "updated": "2026年12月7日",
+   "frequency": "每学期核查一次",
+   "status": "地址已核，正文随源网站变化",
+   "source": "OpenIntro Statistics, 4th ed.",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "链接\\C106_OpenIntro 统计导论.txt",
+   "inv_type": "链接",
+   "file_display": "链接/C106_OpenIntro 统计导论.txt",
+   "has_body": true
+  },
+  "C107": {
+   "id": "C107",
+   "title": "MIT 6.041SC 概率系统分析",
+   "summary": "MIT OCW 完整概率公开课：26 讲视频、讲义、习题与解答全开放。",
+   "keywords": [
+    "MIT",
+    "公开课",
+    "视频",
+    "Tsitsiklis"
+   ],
+   "knowledge": "拓展阅读",
+   "audience": "理解巩固型",
+   "difficulty": "课程同步",
+   "creator": "MIT OCW",
+   "type": "链接",
+   "format": "txt内含网址",
+   "module": "拓展资源",
+   "chapter": "公开课程",
+   "path": "拓展资源 / 公开课程 / MIT 6.041SC 概率系统分析",
+   "related": [
+    "C09",
+    "C16"
+   ],
+   "order": "6",
+   "created": "2026年12月7日",
+   "updated": "2026年12月7日",
+   "frequency": "每学期核查一次",
+   "status": "地址已核，正文随源网站变化",
+   "source": "MIT OCW 6.041SC, J. Tsitsiklis",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "链接\\C107_MIT 6.041SC 概率系统分析.txt",
+   "inv_type": "链接",
+   "file_display": "链接/C107_MIT 6.041SC 概率系统分析.txt",
+   "has_body": true
+  },
+  "C108": {
+   "id": "C108",
+   "title": "MIT 18.600 概率与随机变量",
+   "summary": "MIT 数学系概率课，讲义完整、偏证明，适合学有余力的读者。",
+   "keywords": [
+    "MIT",
+    "公开课",
+    "讲义",
+    "Sheffield"
+   ],
+   "knowledge": "拓展阅读",
+   "audience": "理解巩固型",
+   "difficulty": "拓展",
+   "creator": "MIT OCW",
+   "type": "链接",
+   "format": "txt内含网址",
+   "module": "拓展资源",
+   "chapter": "公开课程",
+   "path": "拓展资源 / 公开课程 / MIT 18.600 概率与随机变量",
+   "related": [
+    "C12",
+    "C16"
+   ],
+   "order": "8",
+   "created": "2026年12月7日",
+   "updated": "2026年12月7日",
+   "frequency": "每学期核查一次",
+   "status": "地址已核，正文随源网站变化",
+   "source": "MIT OCW 18.600, S. Sheffield",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "链接\\C108_MIT 18.600 概率与随机变量.txt",
+   "inv_type": "链接",
+   "file_display": "链接/C108_MIT 18.600 概率与随机变量.txt",
+   "has_body": true
+  },
+  "C109": {
+   "id": "C109",
+   "title": "Berkeley STAT 134 概率概念",
+   "summary": "伯克利概率入门课，讲义、练习题与作业完整公开，行文接近课堂。",
+   "keywords": [
+    "伯克利",
+    "公开课",
+    "讲义",
+    "Lucas"
+   ],
+   "knowledge": "拓展阅读",
+   "audience": "理解巩固型",
+   "difficulty": "课程同步",
+   "creator": "UC Berkeley",
+   "type": "链接",
+   "format": "txt内含网址",
+   "module": "拓展资源",
+   "chapter": "公开课程",
+   "path": "拓展资源 / 公开课程 / Berkeley STAT 134 概率概念",
+   "related": [
+    "C10",
+    "C13"
+   ],
+   "order": "7",
+   "created": "2026年12月7日",
+   "updated": "2026年12月7日",
+   "frequency": "每学期核查一次",
+   "status": "地址已核，正文随源网站变化",
+   "source": "UC Berkeley STAT 134, A. Lucas (Fall 2023)",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "链接\\C109_Berkeley STAT 134 概率概念.txt",
+   "inv_type": "链接",
+   "file_display": "链接/C109_Berkeley STAT 134 概率概念.txt",
+   "has_body": true
+  },
+  "C110": {
+   "id": "C110",
+   "title": "setosa 概率统计可视化",
+   "summary": "逐屏动画解释条件概率、贝叶斯与回归，几分钟建立概念直觉。",
+   "keywords": [
+    "可视化",
+    "条件概率",
+    "贝叶斯",
+    "回归"
+   ],
+   "knowledge": "拓展阅读",
+   "audience": "基础补足型",
+   "difficulty": "入门",
+   "creator": "setosa.io",
+   "type": "链接",
+   "format": "txt内含网址",
+   "module": "拓展资源",
+   "chapter": "互动工具",
+   "path": "拓展资源 / 互动工具 / setosa 概率统计可视化",
+   "related": [
+    "C09",
+    "C14"
+   ],
+   "order": "10",
+   "created": "2026年12月7日",
+   "updated": "2026年12月7日",
+   "frequency": "每学期核查一次",
+   "status": "地址已核，正文随源网站变化",
+   "source": "setosa.io, Explained Visually",
+   "term": "2026至2027学年第一学期",
+   "access": "登录后可见",
+   "version": "1.0",
+   "file": "链接\\C110_setosa 概率统计可视化.txt",
+   "inv_type": "链接",
+   "file_display": "链接/C110_setosa 概率统计可视化.txt",
    "has_body": true
   }
  },
@@ -4219,66 +4476,6 @@
    "desc": "展示期末复习课件的内容页。"
   },
   {
-   "seq": "64",
-   "id": "2.9.0",
-   "name": "拓展列表",
-   "module": "资源学习",
-   "type": "列表页",
-   "template": "W10",
-   "objects": [
-    "—"
-   ],
-   "desc": "资源学习模块拓展的内容列表页。"
-  },
-  {
-   "seq": "65",
-   "id": "2.9.1",
-   "name": "Seeing Theory可视化",
-   "module": "资源学习",
-   "type": "内容页",
-   "template": "W3",
-   "objects": [
-    "C57"
-   ],
-   "desc": "展示Seeing Theory可视化的内容页。"
-  },
-  {
-   "seq": "66",
-   "id": "2.9.2",
-   "name": "STAT 414公开讲义",
-   "module": "资源学习",
-   "type": "内容页",
-   "template": "W3",
-   "objects": [
-    "C58"
-   ],
-   "desc": "展示STAT 414公开讲义的内容页。"
-  },
-  {
-   "seq": "67",
-   "id": "2.9.3",
-   "name": "概率统计开放教材",
-   "module": "资源学习",
-   "type": "内容页",
-   "template": "W3",
-   "objects": [
-    "C59"
-   ],
-   "desc": "展示概率统计开放教材的内容页。"
-  },
-  {
-   "seq": "68",
-   "id": "2.9.4",
-   "name": "SciPy统计函数文档",
-   "module": "资源学习",
-   "type": "内容页",
-   "template": "W3",
-   "objects": [
-    "C60"
-   ],
-   "desc": "展示SciPy统计函数文档的内容页。"
-  },
-  {
    "seq": "69",
    "id": "3.1.0",
    "name": "第一章列表",
@@ -4805,6 +5002,150 @@
     "C43"
    ],
    "desc": "展示收藏与学习位置的内容页。"
+  },
+  {
+   "seq": "113",
+   "id": "5.0.0",
+   "name": "拓展资源列表",
+   "module": "拓展资源",
+   "type": "列表页",
+   "template": "W10",
+   "objects": [
+    "—"
+   ],
+   "desc": "拓展资源模块的内容列表页：站外开源教材、公开课程与互动工具，附难度与效果预估。"
+  },
+  {
+   "seq": "114",
+   "id": "5.0.1",
+   "name": "概率导论（Blitzstein & Hwang）",
+   "module": "拓展资源",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C104"
+   ],
+   "desc": "展示「概率导论（Blitzstein & Hwang）」资源页的内容页。"
+  },
+  {
+   "seq": "115",
+   "id": "5.0.2",
+   "name": "概率统计开放教材",
+   "module": "拓展资源",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C59"
+   ],
+   "desc": "展示「概率统计开放教材」资源页的内容页。"
+  },
+  {
+   "seq": "116",
+   "id": "5.0.3",
+   "name": "概率论导论（Grinstead & Snell）",
+   "module": "拓展资源",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C105"
+   ],
+   "desc": "展示「概率论导论（Grinstead & Snell）」资源页的内容页。"
+  },
+  {
+   "seq": "117",
+   "id": "5.0.4",
+   "name": "OpenIntro 统计导论",
+   "module": "拓展资源",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C106"
+   ],
+   "desc": "展示「OpenIntro 统计导论」资源页的内容页。"
+  },
+  {
+   "seq": "118",
+   "id": "5.0.5",
+   "name": "STAT 414公开讲义",
+   "module": "拓展资源",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C58"
+   ],
+   "desc": "展示「STAT 414公开讲义」资源页的内容页。"
+  },
+  {
+   "seq": "119",
+   "id": "5.0.6",
+   "name": "MIT 6.041SC 概率系统分析",
+   "module": "拓展资源",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C107"
+   ],
+   "desc": "展示「MIT 6.041SC 概率系统分析」资源页的内容页。"
+  },
+  {
+   "seq": "120",
+   "id": "5.0.7",
+   "name": "Berkeley STAT 134 概率概念",
+   "module": "拓展资源",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C109"
+   ],
+   "desc": "展示「Berkeley STAT 134 概率概念」资源页的内容页。"
+  },
+  {
+   "seq": "121",
+   "id": "5.0.8",
+   "name": "MIT 18.600 概率与随机变量",
+   "module": "拓展资源",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C108"
+   ],
+   "desc": "展示「MIT 18.600 概率与随机变量」资源页的内容页。"
+  },
+  {
+   "seq": "122",
+   "id": "5.0.9",
+   "name": "Seeing Theory可视化",
+   "module": "拓展资源",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C57"
+   ],
+   "desc": "展示「Seeing Theory可视化」资源页的内容页。"
+  },
+  {
+   "seq": "123",
+   "id": "5.0.10",
+   "name": "setosa 概率统计可视化",
+   "module": "拓展资源",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C110"
+   ],
+   "desc": "展示「setosa 概率统计可视化」资源页的内容页。"
+  },
+  {
+   "seq": "124",
+   "id": "5.0.11",
+   "name": "SciPy统计函数文档",
+   "module": "拓展资源",
+   "type": "内容页",
+   "template": "W3",
+   "objects": [
+    "C60"
+   ],
+   "desc": "展示「SciPy统计函数文档」资源页的内容页。"
   }
  ]
 }

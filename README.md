@@ -4,7 +4,7 @@
 
 ## 快速浏览
 
-1. 纯浏览内容（课程定位、资源学习、练习核对、检索）不需要后端：解压后直接双击根目录的 `index.html` 即可，或在本目录执行 `python -m http.server 8000` 后访问 `http://localhost:8000/`。
+1. 纯浏览内容（课程定位、资源学习、练习核对、拓展资源、检索）不需要后端：解压后直接双击根目录的 `index.html` 即可，或在本目录执行 `python -m http.server 8000` 后访问 `http://localhost:8000/`。
 2. 登录、收藏、错因、学习位置等个人记录功能需要服务端：见「服务端」一节，需 `cd server && npm install && npm start`。
 3. GitHub Pages 等纯静态空间只能浏览公共内容；个人记录功能只在带服务端的部署上可用。
 
@@ -21,8 +21,8 @@
 ```
 index.html                首页（全局页 0.0.1）
 search.html               检索结果页（全局页 0.2.1）
-pages/                    109 个页面（课程定位 10 + 资源学习 55 + 练习核对 40 + 个人记录 4）
-assets/css/site.css       全站设计系统：纸色、深蓝、橙色、四个模块色
+pages/                    119 个页面（课程定位 10 + 资源学习 50 + 练习核对 40 + 个人记录 4 + 拓展资源 12）
+assets/css/site.css       全站设计系统：纸色、深蓝、橙色、五个模块色
 assets/js/site.js         全站交互：导航、检索、筛选、收藏、错因、清单、灯箱、音频
 assets/js/data.js         页面索引数据（由构建脚本生成）
 assets/img/               站内图像与媒体封面
@@ -47,11 +47,11 @@ npm start            # 默认 http://localhost:8080/
 
 | 文件 | 作用 |
 | --- | --- |
-| `build/build_site.py` | 主构建器：读取 `build/data/data.json` 与正文，生成 112 个页面（含 `index.html`、`search.html`）与 `assets/js/data.js`，调用 KaTeX 预渲染公式。 |
+| `build/build_site.py` | 主构建器：读取 `build/data/data.json` 与正文，生成 119 个页面（含 `index.html`、`search.html`）与 `assets/js/data.js`，调用 KaTeX 预渲染公式。 |
 | `build/lib_md.py` | Markdown 子集渲染、公式抽取与回填、链接检查。 |
 | `build/extract.py` | 历史数据导入脚本：把作业二、作业三的 Excel 交付物转换为 `data.json`。需要原始 Excel，提交包未附带。 |
 | `build/render_math.js` | 调用 KaTeX 批量渲染公式的 Node 脚本。 |
-| `build/data/data.json` | 规范数据源：87 条内容、112 个页面、48 个术语及全部元数据。 |
+| `build/data/data.json` | 规范数据源：94 条内容、119 个页面、48 个术语及全部元数据。 |
 | `build/data/stats.json` | 构建统计：模块、类型、难度、对象、模板等计数。 |
 | `build/data/bodies/` | 各内容页正文源文件（Markdown 子集）。 |
 | `build/data/notes/` | 各内容页的编写说明与来源备注。 |
@@ -85,6 +85,6 @@ python build_site.py
 ## 已知边界
 
 - 账号需管理员审批，无开放自助注册；静态部署（GitHub Pages）上登录与个人记录不可用。
-- 检索为客户端检索，适合当前 87 条内容规模。
+- 检索为客户端检索，适合当前 94 条内容规模。
 - 课堂回放未取得公开链接，相关页面用课件页码替代时间段定位。
 - 教材插图与部分往年题受版权与来源限制，正文以文字说明为主。
