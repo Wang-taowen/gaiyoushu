@@ -226,18 +226,18 @@ def md_html(text, prefix='h', skip_h1=True):
 
 # ---------------------------------------------------------------- 页面骨架
 def header(base, active='home'):
-    nav = [('index.html', '首页', '00', 'home', ''),
-           ('pages/1.0.0.html', '课程定位', '01', 'locate', 'm-locate'),
-           ('pages/2.1.0.html', '资源学习', '02', 'resource', 'm-resource'),
-           ('pages/3.1.0.html', '练习核对', '03', 'practice', 'm-practice'),
-           ('pages/4.0.0.html', '个人记录', '04', 'record', 'm-record'),
-           ('pages/5.0.0.html', '拓展资源', '05', 'extra', 'm-extra'),
-           ('search.html', '检索', '⌕', 'search', '')]
+    nav = [('index.html', '首页', 'home', ''),
+           ('pages/1.0.0.html', '课程定位', 'locate', 'm-locate'),
+           ('pages/2.1.0.html', '资源学习', 'resource', 'm-resource'),
+           ('pages/3.1.0.html', '练习核对', 'practice', 'm-practice'),
+           ('pages/4.0.0.html', '个人记录', 'record', 'm-record'),
+           ('pages/5.0.0.html', '拓展资源', 'extra', 'm-extra'),
+           ('search.html', '检索 <span class="no">⌕</span>', 'search', '')]
     links = []
-    for href, label, no, key, cls in nav:
+    for href, label, key, cls in nav:
         cur = ' aria-current="page"' if key == active else ''
-        links.append('<a href="%s%s" class="%s"%s>%s <span class="no">%s</span></a>'
-                     % (base, href, cls, cur, label, no))
+        links.append('<a href="%s%s" class="%s"%s>%s</a>'
+                     % (base, href, cls, cur, label))
     return '''<header class="site-header">
   <div class="container">
     <div class="header-top">
@@ -714,11 +714,11 @@ def w3_article(p, c, base):
     extra = ''
     if cid == 'C01':
         extra = ('<div class="quick-links" style="margin-bottom:22px">'
-                 '<a href="1.0.0.html"><span class="id">01</span> 课程定位</a>'
-                 '<a href="2.1.0.html"><span class="id">02</span> 资源学习</a>'
-                 '<a href="3.1.0.html"><span class="id">03</span> 练习核对</a>'
-                 '<a href="4.0.0.html"><span class="id">04</span> 个人记录</a>'
-                 '<a href="5.0.0.html"><span class="id">05</span> 拓展资源</a></div>')
+                 '<a href="1.0.0.html">课程定位</a>'
+                 '<a href="2.1.0.html">资源学习</a>'
+                 '<a href="3.1.0.html">练习核对</a>'
+                 '<a href="4.0.0.html">个人记录</a>'
+                 '<a href="5.0.0.html">拓展资源</a></div>')
     elif cid == 'C02':
         extra = chapter_table() + '<div style="height:20px"></div>'
     elif cid == 'C03':
@@ -1374,19 +1374,19 @@ def home_page():
     deck_n = sum(1 for c in C.values() if c['type'] == '课件')
     mods = []
     mod_text = {
-        '课程定位': ('01', 'LOCATE', '开课之前先确认范围：教材与课件对照、两类学习路径、页面用词。', '1.0.0', 'locate'),
-        '资源学习': ('02', 'STUDY', '从先修回顾到七章导读，收齐公开课件、教材解析、公式汇编与附表。', '2.1.0', 'resource'),
-        '练习核对': ('03', 'PRACTICE', '12 组练习与 5 组例题均附解析，14 套期中期末整卷。先做后对，解析回链讲解编号。', '3.1.0', 'practice'),
-        '个人记录': ('04', 'RECORD', '收藏、错因、考前回访清单与学习位置；只保存编号，仅本人可见。', '4.0.0', 'record'),
-        '拓展资源': ('05', 'EXTEND', '站外开源概率统计资源：免费教材、公开课程与互动工具，附难度与效果预估。', '5.0.0', 'extra'),
+        '课程定位': ('LOCATE', '开课之前先确认范围：教材与课件对照、两类学习路径、页面用词。', '1.0.0', 'locate'),
+        '资源学习': ('STUDY', '从先修回顾到七章导读，收齐公开课件、教材解析、公式汇编与附表。', '2.1.0', 'resource'),
+        '练习核对': ('PRACTICE', '12 组练习与 5 组例题均附解析，14 套期中期末整卷。先做后对，解析回链讲解编号。', '3.1.0', 'practice'),
+        '个人记录': ('RECORD', '收藏、错因、考前回访清单与学习位置；只保存编号，仅本人可见。', '4.0.0', 'record'),
+        '拓展资源': ('EXTEND', '站外开源概率统计资源：免费教材、公开课程与互动工具，附难度与效果预估。', '5.0.0', 'extra'),
     }
-    for m, (no, en, txt, target, cls) in mod_text.items():
+    for m, (en, txt, target, cls) in mod_text.items():
         cnt = sum(1 for x in P if x['module'] == m)
         mods.append('''<a class="module-card m-%(cls)s" href="pages/%(target)s.html">
-  <div class="mc-top"><span class="mc-no">%(no)s / %(en)s</span><span class="mc-count">%(cnt)d 个页面</span></div>
+  <div class="mc-top"><span class="mc-no">%(en)s</span><span class="mc-count">%(cnt)d 个页面</span></div>
   <h3>%(m)s</h3><p>%(txt)s</p>
   <span class="mc-link">进入模块 <span class="arr">→</span></span>
-</a>''' % {'cls': cls, 'target': target, 'no': no, 'en': en, 'cnt': cnt, 'm': m, 'txt': txt})
+</a>''' % {'cls': cls, 'target': target, 'en': en, 'cnt': cnt, 'm': m, 'txt': txt})
     body = '''<section class="hero">
   <div class="container hero-inner">
     <div class="hero-copy">
