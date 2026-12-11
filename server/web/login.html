@@ -129,7 +129,9 @@
 (function(){
   var params = new URLSearchParams(location.search);
   var next = params.get('next') || '/index.html';
-  if (!/^\/[a-zA-Z0-9._\/-]+$/.test(next) || next.indexOf('..') >= 0) next = '/index.html';
+  var route = next.split(/[?#]/, 1)[0];
+  if (!/^\/(?:pages\/[a-zA-Z0-9.]+\.html|index\.html|search\.html|admin)?$/.test(route) ||
+      route.includes('..') || /[\r\n]/.test(next)) next = '/index.html';
   var msg = document.getElementById('msg');
   function showMsg(text, kind){ msg.className = 'msg ' + (kind||'err'); msg.textContent = text; }
   function clearMsg(){ msg.className = 'msg'; msg.textContent = ''; }

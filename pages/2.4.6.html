@@ -13,6 +13,30 @@
 </head>
 <body class="">
 <a class="skip-link" href="#main">跳到主要内容</a>
+<svg class="home-icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="home-icon-house" viewBox="0 0 24 24">
+    <path d="m3 11 9-7 9 7M5.5 9.5v10h13v-10M10 19.5V14h4v5.5"/>
+  </symbol>
+  <symbol id="home-icon-resource" viewBox="0 0 24 24">
+    <path d="M12 6.5C9.5 4.8 6.2 4.5 3 5.5v13c3.2-1 6.5-.7 9 1 2.5-1.7 5.8-2 9-1v-13c-3.2-1-6.5-.7-9 1Zm0 0v13"/>
+  </symbol>
+  <symbol id="home-icon-practice" viewBox="0 0 24 24">
+    <path d="M9 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/>
+    <rect x="9" y="3" width="6" height="4" rx="1"/>
+    <path d="m8.5 14 2.3 2.3 4.7-4.7"/>
+  </symbol>
+  <symbol id="home-icon-record" viewBox="0 0 24 24">
+    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+    <path d="M9 12h6m-6 4h6"/>
+  </symbol>
+  <symbol id="home-icon-extra" viewBox="0 0 24 24">
+    <path d="M14 4h6v6m0-6-9 9m7 0v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/>
+  </symbol>
+  <symbol id="home-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m20 20-3.5-3.5"/>
+  </symbol>
+</svg>
 <header class="site-header">
   <div class="container">
     <div class="header-top">
@@ -25,7 +49,7 @@
         <div class="search-mini">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <form action="../search.html" role="search">
-            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <input type="search" name="q" placeholder="检索知识点或章节" aria-label="站内检索">
             <kbd>/</kbd>
           </form>
         </div>
@@ -33,7 +57,7 @@
       </div>
     </div>
     <nav class="header-nav" aria-label="主导航">
-      <a href="../index.html" class="">首页</a><a href="../pages/1.0.0.html" class="m-locate">课程定位</a><a href="../pages/2.1.0.html" class="m-resource" aria-current="page">资源学习</a><a href="../pages/3.1.0.html" class="m-practice">练习核对</a><a href="../pages/4.0.0.html" class="m-record">个人记录</a><a href="../pages/5.0.0.html" class="m-extra">拓展资源</a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+      <a href="../index.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-house"/></svg>首页</a><a href="../pages/resources.html" class="m-resource" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-resource"/></svg>资源学习</a><a href="../pages/practice.html" class="m-practice"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-practice"/></svg>练习核对</a><a href="../pages/4.0.0.html" class="m-record"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-record"/></svg>个人记录</a><a href="../pages/5.0.0.html" class="m-extra"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-extra"/></svg>拓展资源</a><a href="../search.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-search"/></svg>检索</a>
     </nav>
   </div>
 </header>
@@ -41,12 +65,10 @@
 <div id="page-data" hidden data-page="2.4.6" data-title="第四章随机向量课件" data-module="资源学习" data-chapter="第四章"></div><div class="container">
   <div class="container">
   <section class="page-head m-resource">
-    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="2.1.0.html">资源学习</a><span class="sep">/</span><a href="2.4.0.html">第四章列表</a><span class="sep">/</span><span class="here">第四章随机向量课件</span></nav>
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="resources.html">资源学习</a><span class="sep">/</span><a href="2.4.0.html">第四章</a><span class="sep">/</span><span class="here" aria-current="page">第四章随机向量课件</span></nav>
     <div class="page-head-top">
       <h1 class="page-title">第四章随机向量课件</h1>
-      <div class="page-actions">
-        <a class="btn btn-outline btn-sm back-btn" href="2.4.0.html">← 返回第四章列表</a>
-      </div>
+      <div class="page-actions"><a class="btn btn-outline btn-sm back-btn" href="2.4.0.html">← 返回第四章学习资料</a><a class="btn btn-ghost btn-sm" href="1.0.5.html">资料来源与适用范围</a></div>
     </div>
     
     <div class="summary-panel">
@@ -55,16 +77,16 @@
     <p class="sp-text">2026年秋季公开课件第四章，从联合分布讲到大数定律与中心极限定理。</p>
     <div class="sp-terms"><a class="term-chip" href="../search.html?q=%E9%9A%8F%E6%9C%BA%E5%90%91%E9%87%8F">随机向量</a></div>
   </div>
-  <aside class="summary-side"><div class="meta-row"><span class="k">知识点</span><span class="v">随机向量</span></div><div class="meta-row"><span class="k">适用对象</span><span class="v">全体修课学生</span></div><div class="meta-row"><span class="k">难度</span><span class="v">课程同步</span></div><div class="meta-row"><span class="k">责任者</span><span class="v">李东风、邓明华</span></div><div class="meta-row"><span class="k">更新</span><span class="v">2026年11月9日</span></div></aside>
+  <aside class="summary-side"><div class="meta-row"><span class="k">知识点</span><span class="v">随机向量、联合分布、独立性、二维正态分布、相关系数、协方差、条件期望、大数定律、中心极限定理</span></div><div class="meta-row"><span class="k">适用对象</span><span class="v">全体修课学生</span></div><div class="meta-row"><span class="k">难度</span><span class="v">课程同步</span></div><div class="meta-row"><span class="k">责任者</span><span class="v">李东风、邓明华</span></div><div class="meta-row"><span class="k">更新</span><span class="v">2026年11月9日</span></div></aside>
 </div>
   </section>
 </div>
-  <div class="content-layout no-toc">
+  <div class="content-layout">
     <div>
       <article class="article-card">
-  <p class="article-sec-label"><span class="cn">课件</span> DECK / C65 · CONTENT</p>
+  <p class="article-sec-label"><span class="cn">课件</span></p>
   <div class="exam-notice"><span class="en-item"><b>讲次</b> Lecture4</span><span class="sep">·</span><span class="en-item"><b>幻灯片</b> 186 页</span><span class="sep">·</span><span class="en-item"><b>来源</b> 2026 年秋季公开课件（李东风、邓明华）</span><span class="en-tip">按 Slide 编号排列</span></div>
-  
+  <details class="article-index mobile-toc"><summary>课件小节目录</summary><ol><li><a href="#slide-1">概率统计B</a></li><li><a href="#slide-4">随机向量</a></li><li><a href="#slide-5">二维离散型随机向量</a></li><li><a href="#slide-6">二维概率分布表也可以排列成</a></li><li><a href="#slide-7">二维概率分布性质</a></li><li><a href="#slide-8">例1.1</a></li><li><a href="#slide-9">概率分布表为</a></li><li><a href="#slide-10">例1.2</a></li><li><a href="#slide-12">例1.3</a></li><li><a href="#slide-13">可能个数为</a></li><li><a href="#slide-16">联合分布与边缘分布</a></li><li><a href="#slide-17">二维离散联合分布决定边缘分布</a></li><li><a href="#slide-18">例1.1 中的边缘分布</a></li><li><a href="#slide-19">三项分布的边缘分布</a></li><li><a href="#slide-20">则X 的边缘分布为</a></li><li><a href="#slide-22">联合密度</a></li><li><a href="#slide-23">关于联合密度</a></li><li><a href="#slide-24">例1.6</a></li><li><a href="#slide-26">连续型二维分布的边缘分布</a></li><li><a href="#slide-28">二维均匀分布</a></li><li><a href="#slide-29">例1.7（二维均匀分布）</a></li><li><a href="#slide-31">边缘密度</a></li><li><a href="#slide-32">随机变量的独立性</a></li><li><a href="#slide-35">离散型随机变量的独立性</a></li><li><a href="#slide-38">联合密度与边缘密度的关系</a></li><li><a href="#slide-39">例1.8</a></li><li><a href="#slide-40">二维正态分布</a></li><li><a href="#slide-42">二维正态分布的边缘密度</a></li><li><a href="#slide-44">二维正态分布分量独立的充要条件</a></li><li><a href="#slide-46">二维随机变量的分布函数</a></li><li><a href="#slide-48">两个随机变量的函数的分布</a></li><li><a href="#slide-49">和的分布</a></li><li><a href="#slide-50">解法一</a></li><li><a href="#slide-51">解法二(I)</a></li><li><a href="#slide-52">解法二(II)</a></li><li><a href="#slide-53">例2.1</a></li><li><a href="#slide-54">例子2.1 计算</a></li><li><a href="#slide-55">例2.1 扩展</a></li><li><a href="#slide-56">例子2.1 扩展的计算(I)</a></li><li><a href="#slide-57">例子2.1 扩展的计算(II)</a></li><li><a href="#slide-59">一般方法</a></li><li><a href="#slide-60">例2.2</a></li><li><a href="#slide-62">例2.3</a></li><li><a href="#slide-63">例2.3 扩展</a></li><li><a href="#slide-64">二维变换后的密度</a></li><li><a href="#slide-65">密度变换公式</a></li><li><a href="#slide-67">二重积分变换公式</a></li><li><a href="#slide-68">定理的直观理解(I)</a></li><li><a href="#slide-69">定理的直观理解(II)</a></li><li><a href="#slide-70">密度变换公式的微元法理解</a></li><li><a href="#slide-71">再看随机变量函数的分布</a></li><li><a href="#slide-72">例2.4</a></li><li><a href="#slide-76">例2.5</a></li><li><a href="#slide-79">例2.6</a></li><li><a href="#slide-80">证令</a></li><li><a href="#slide-83">随机向量的数字特征</a></li><li><a href="#slide-84">两个随机变量的函数的均值公式</a></li><li><a href="#slide-85">例3.1</a></li><li><a href="#slide-87">分量的均值与方差</a></li><li><a href="#slide-88">由随机向量函数的期望公式(3.1) 又有</a></li><li><a href="#slide-89">随机变量和的期望和方差</a></li><li><a href="#slide-94">协方差</a></li><li><a href="#slide-95">例3.2</a></li><li><a href="#slide-99">例3.3</a></li><li><a href="#slide-102">相关系数</a></li><li><a href="#slide-103">相关系数的性质</a></li><li><a href="#slide-105">相关系数的意义</a></li><li><a href="#slide-106">线性预测</a></li><li><a href="#slide-111">n 维随机向量</a></li><li><a href="#slide-112">联合密度与边缘密度</a></li><li><a href="#slide-113">对于n 维空间中相当一般的集合D 仍成立</a></li><li><a href="#slide-115">n 维正态分布</a></li><li><a href="#slide-116">高维正态分布</a></li><li><a href="#slide-117">独立性</a></li><li><a href="#slide-118">n 个随机变量的函数的分布</a></li><li><a href="#slide-119">数字特征</a></li><li><a href="#slide-120">期望的性质</a></li><li><a href="#slide-121">协方差阵</a></li><li><a href="#slide-122">Σ 非负定的证明</a></li><li><a href="#slide-123">相关系数与相关阵</a></li><li><a href="#slide-125">n 维分布函数</a></li><li><a href="#slide-127">条件概率与随机变量</a></li><li><a href="#slide-128">例：条件概率与随机变量</a></li><li><a href="#slide-129">例：连续型随机变量的条件概率</a></li><li><a href="#slide-130">条件分布</a></li><li><a href="#slide-132">离散型的条件分布</a></li><li><a href="#slide-133">例5.1</a></li><li><a href="#slide-134">于是X 的边缘分布为</a></li><li><a href="#slide-135">Y 的边缘分布为</a></li><li><a href="#slide-137">连续型条件分布</a></li><li><a href="#slide-141">条件分布密度</a></li><li><a href="#slide-142">例5.2</a></li><li><a href="#slide-145">所以</a></li><li><a href="#slide-146">条件期望</a></li><li><a href="#slide-147">由连续型随机向量的条件密度公式(5.4) 知</a></li><li><a href="#slide-150">于是由(5.5)</a></li><li><a href="#slide-151">例5.3</a></li><li><a href="#slide-152">由(5.6) 有</a></li><li><a href="#slide-153">有微分方程</a></li><li><a href="#slide-154">例5.4</a></li><li><a href="#slide-155">解设电力需求为X(万度)，供应为Y(万度)，工厂每月的利润为</a></li><li><a href="#slide-157">由(5.6)</a></li><li><a href="#slide-158">随机向量的条件分布和条件期望</a></li><li><a href="#slide-161">最佳预测</a></li><li><a href="#slide-162">最佳预测与条件期望</a></li><li><a href="#slide-165">总之，对任意x 都有</a></li><li><a href="#slide-166">例5.5</a></li><li><a href="#slide-167">多元最佳预测</a></li><li><a href="#slide-169">大数定律和中心极限定理</a></li><li><a href="#slide-170">大数定律</a></li><li><a href="#slide-171">定理6.1 证明</a></li><li><a href="#slide-172">强大数定律</a></li><li><a href="#slide-174">概率的频率定义的理论依据</a></li><li><a href="#slide-175">中心极限定理</a></li><li><a href="#slide-177">中心极限定理说明当n 很大时，Xn 的近似分布为</a></li><li><a href="#slide-178">更一般随机变量列</a></li><li><a href="#slide-179">更一般的大数定律</a></li><li><a href="#slide-180">Liapunov 中心极限定理</a></li><li><a href="#slide-181">二项分布的中心极限定理</a></li><li><a href="#slide-183">例6.2</a></li><li><a href="#slide-184">求最大的使得</a></li></ol></details>
   <div class="prose"><div class="slide-sep" id="slide-1"><span class="no">SLIDE 001</span><span class="line"></span></div><pre class="slide-pre">概率统计B
          第四章随机向量
 
@@ -2797,18 +2819,14 @@
               M ≤50.5 或M ≥70.78
 
    即M ≤50.5, 所以最多允许50 辆车同时在桥上。</pre></div>
-  <div class="file-note">
-  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
-  内容文件 课件/C65_第四章随机向量课件.txt · 元数据 v1.0 · 更新 2026年11月9日
-</div>
-  <div class="content-actions"><button class="action-btn" type="button" data-fav="C65"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏与错因保存在服务器，仅本人可见</span></div>
+  <div class="content-actions"><button class="action-btn" type="button" data-fav="C65"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏后可在个人记录中找回</span></div>
 </article>
-      <a class="chapter-banner" href="3.4.0.html"><span class="bn-label">本章练习</span><span class="bn-text">读完第四章的材料，到练习核对里先做后对，解析末尾回链讲解编号。</span><span class="bn-arrow">3.4.0 →</span></a><section class="related-card">
+      <section class="related-card">
   <div class="related-head"><h3>相关条目</h3><a class="btn btn-ghost btn-sm" href="2.4.0.html">本章列表 →</a></div>
-  <div class="related-list"><p class="related-empty">本页暂无关联条目。可返回本章列表或使用检索继续查找。</p></div>
-</section><nav class="pager" aria-label="翻页"><a class="prev" href="2.4.5.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  线性相关散点图</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
+  <div class="related-list"><p class="related-empty">本页暂无关联条目。可使用检索继续查找。</p></div>
+</section><a class="chapter-banner" href="3.4.0.html"><span class="bn-label">本章练习</span><span class="bn-text">读完第四章的材料，到练习核对里先做后对，解析末尾可返回对应讲解。</span><span class="bn-arrow" aria-hidden="true">→</span></a><nav class="pager" aria-label="翻页"><a class="prev" href="2.4.5.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  线性相关散点图</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
     </div>
-    
+    <aside class="toc-aside" aria-label="课件小节目录"><h4>课件小节目录</h4><ol><li><a href="#slide-1">概率统计B</a></li><li><a href="#slide-4">随机向量</a></li><li><a href="#slide-5">二维离散型随机向量</a></li><li><a href="#slide-6">二维概率分布表也可以排列成</a></li><li><a href="#slide-7">二维概率分布性质</a></li><li><a href="#slide-8">例1.1</a></li><li><a href="#slide-9">概率分布表为</a></li><li><a href="#slide-10">例1.2</a></li><li><a href="#slide-12">例1.3</a></li><li><a href="#slide-13">可能个数为</a></li><li><a href="#slide-16">联合分布与边缘分布</a></li><li><a href="#slide-17">二维离散联合分布决定边缘分布</a></li><li><a href="#slide-18">例1.1 中的边缘分布</a></li><li><a href="#slide-19">三项分布的边缘分布</a></li><li><a href="#slide-20">则X 的边缘分布为</a></li><li><a href="#slide-22">联合密度</a></li><li><a href="#slide-23">关于联合密度</a></li><li><a href="#slide-24">例1.6</a></li><li><a href="#slide-26">连续型二维分布的边缘分布</a></li><li><a href="#slide-28">二维均匀分布</a></li><li><a href="#slide-29">例1.7（二维均匀分布）</a></li><li><a href="#slide-31">边缘密度</a></li><li><a href="#slide-32">随机变量的独立性</a></li><li><a href="#slide-35">离散型随机变量的独立性</a></li><li><a href="#slide-38">联合密度与边缘密度的关系</a></li><li><a href="#slide-39">例1.8</a></li><li><a href="#slide-40">二维正态分布</a></li><li><a href="#slide-42">二维正态分布的边缘密度</a></li><li><a href="#slide-44">二维正态分布分量独立的充要条件</a></li><li><a href="#slide-46">二维随机变量的分布函数</a></li><li><a href="#slide-48">两个随机变量的函数的分布</a></li><li><a href="#slide-49">和的分布</a></li><li><a href="#slide-50">解法一</a></li><li><a href="#slide-51">解法二(I)</a></li><li><a href="#slide-52">解法二(II)</a></li><li><a href="#slide-53">例2.1</a></li><li><a href="#slide-54">例子2.1 计算</a></li><li><a href="#slide-55">例2.1 扩展</a></li><li><a href="#slide-56">例子2.1 扩展的计算(I)</a></li><li><a href="#slide-57">例子2.1 扩展的计算(II)</a></li><li><a href="#slide-59">一般方法</a></li><li><a href="#slide-60">例2.2</a></li><li><a href="#slide-62">例2.3</a></li><li><a href="#slide-63">例2.3 扩展</a></li><li><a href="#slide-64">二维变换后的密度</a></li><li><a href="#slide-65">密度变换公式</a></li><li><a href="#slide-67">二重积分变换公式</a></li><li><a href="#slide-68">定理的直观理解(I)</a></li><li><a href="#slide-69">定理的直观理解(II)</a></li><li><a href="#slide-70">密度变换公式的微元法理解</a></li><li><a href="#slide-71">再看随机变量函数的分布</a></li><li><a href="#slide-72">例2.4</a></li><li><a href="#slide-76">例2.5</a></li><li><a href="#slide-79">例2.6</a></li><li><a href="#slide-80">证令</a></li><li><a href="#slide-83">随机向量的数字特征</a></li><li><a href="#slide-84">两个随机变量的函数的均值公式</a></li><li><a href="#slide-85">例3.1</a></li><li><a href="#slide-87">分量的均值与方差</a></li><li><a href="#slide-88">由随机向量函数的期望公式(3.1) 又有</a></li><li><a href="#slide-89">随机变量和的期望和方差</a></li><li><a href="#slide-94">协方差</a></li><li><a href="#slide-95">例3.2</a></li><li><a href="#slide-99">例3.3</a></li><li><a href="#slide-102">相关系数</a></li><li><a href="#slide-103">相关系数的性质</a></li><li><a href="#slide-105">相关系数的意义</a></li><li><a href="#slide-106">线性预测</a></li><li><a href="#slide-111">n 维随机向量</a></li><li><a href="#slide-112">联合密度与边缘密度</a></li><li><a href="#slide-113">对于n 维空间中相当一般的集合D 仍成立</a></li><li><a href="#slide-115">n 维正态分布</a></li><li><a href="#slide-116">高维正态分布</a></li><li><a href="#slide-117">独立性</a></li><li><a href="#slide-118">n 个随机变量的函数的分布</a></li><li><a href="#slide-119">数字特征</a></li><li><a href="#slide-120">期望的性质</a></li><li><a href="#slide-121">协方差阵</a></li><li><a href="#slide-122">Σ 非负定的证明</a></li><li><a href="#slide-123">相关系数与相关阵</a></li><li><a href="#slide-125">n 维分布函数</a></li><li><a href="#slide-127">条件概率与随机变量</a></li><li><a href="#slide-128">例：条件概率与随机变量</a></li><li><a href="#slide-129">例：连续型随机变量的条件概率</a></li><li><a href="#slide-130">条件分布</a></li><li><a href="#slide-132">离散型的条件分布</a></li><li><a href="#slide-133">例5.1</a></li><li><a href="#slide-134">于是X 的边缘分布为</a></li><li><a href="#slide-135">Y 的边缘分布为</a></li><li><a href="#slide-137">连续型条件分布</a></li><li><a href="#slide-141">条件分布密度</a></li><li><a href="#slide-142">例5.2</a></li><li><a href="#slide-145">所以</a></li><li><a href="#slide-146">条件期望</a></li><li><a href="#slide-147">由连续型随机向量的条件密度公式(5.4) 知</a></li><li><a href="#slide-150">于是由(5.5)</a></li><li><a href="#slide-151">例5.3</a></li><li><a href="#slide-152">由(5.6) 有</a></li><li><a href="#slide-153">有微分方程</a></li><li><a href="#slide-154">例5.4</a></li><li><a href="#slide-155">解设电力需求为X(万度)，供应为Y(万度)，工厂每月的利润为</a></li><li><a href="#slide-157">由(5.6)</a></li><li><a href="#slide-158">随机向量的条件分布和条件期望</a></li><li><a href="#slide-161">最佳预测</a></li><li><a href="#slide-162">最佳预测与条件期望</a></li><li><a href="#slide-165">总之，对任意x 都有</a></li><li><a href="#slide-166">例5.5</a></li><li><a href="#slide-167">多元最佳预测</a></li><li><a href="#slide-169">大数定律和中心极限定理</a></li><li><a href="#slide-170">大数定律</a></li><li><a href="#slide-171">定理6.1 证明</a></li><li><a href="#slide-172">强大数定律</a></li><li><a href="#slide-174">概率的频率定义的理论依据</a></li><li><a href="#slide-175">中心极限定理</a></li><li><a href="#slide-177">中心极限定理说明当n 很大时，Xn 的近似分布为</a></li><li><a href="#slide-178">更一般随机变量列</a></li><li><a href="#slide-179">更一般的大数定律</a></li><li><a href="#slide-180">Liapunov 中心极限定理</a></li><li><a href="#slide-181">二项分布的中心极限定理</a></li><li><a href="#slide-183">例6.2</a></li><li><a href="#slide-184">求最大的使得</a></li></ol></aside>
   </div>
 </div>
 </main>
@@ -2823,13 +2841,13 @@
         </div>
       </div>
       <div class="footer-col">
-        <h4>五个模块</h4>
+        <h4>站内导航</h4>
         <ul>
-          <li><a href="../pages/1.0.0.html">课程定位</a></li>
-          <li><a href="../pages/2.1.0.html">资源学习</a></li>
-          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/resources.html">资源学习</a></li>
+          <li><a href="../pages/practice.html">练习核对</a></li>
           <li><a href="../pages/4.0.0.html">个人记录</a></li>
           <li><a href="../pages/5.0.0.html">拓展资源</a></li>
+          <li><a href="../pages/1.0.0.html">网站使用帮助</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -2847,9 +2865,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="members">作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
       <span>元组 · 看见世界的不确定性</span>
-      <span class="ver">v1.0 · <span data-year>2026</span></span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
     </div>
   </div>
 </footer>

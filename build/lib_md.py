@@ -48,7 +48,7 @@ def fill_math(html_text, rendered):
     return MATH_RE.sub(lambda m: rendered.get('M' + m.group(1), m.group(0)), html_text)
 
 
-def inline(text, link_cids=True, content_page=None):
+def inline(text, link_cids=True, content_page=None, content_title=None):
     """行内元素：转义、粗体、代码、链接、C 编号"""
     text = html.escape(text, quote=False)
     text = re.sub(r'\*\*(.+?)\*\*', r'<strong>\1</strong>', text)
@@ -63,10 +63,12 @@ def inline(text, link_cids=True, content_page=None):
         def cidrep(m):
             cid = 'C' + m.group(1)
             pg = content_page(cid)
-            if not pg:
+            if not pg or pg == '#':
                 return m.group(0)
-            return '<a class="cid-link" href="%s" title="%s">%s</a>' % (pg, html.escape(cid), cid)
-        text = CID_RE.sub(cidrep, text)
+            label = content_title(cid) if content_title else cid
+            return '<a class="cid-link" href="%s">%s</a>' % (pg, html.escape(label))
+        pieces = re.split(r'(<a\b[^>]*>.*?</a>|<code>.*?</code>)', text)
+        text = ''.join(part if i % 2 else CID_RE.sub(cidrep, part) for i, part in enumerate(pieces))
     return text
 
 
@@ -286,11 +288,16 @@ def render_deck(text, escape_only=True):
             continue
         slides.append((num, content))
     html_parts = []
+    headings = {}
     for num, content in slides:
+        heading = content.splitlines()[0].strip()
+        if re.fullmatch(r'[\w\s、，：（）()·−%+.-]{2,44}', heading) and re.search(r'[\u4e00-\u9fff]', heading):
+            if heading not in ('本章目录', '本节目录'):
+                headings.setdefault(heading, num)
         html_parts.append(
             '<div class="slide-sep" id="slide-%s"><span class="no">SLIDE %s</span><span class="line"></span></div>'
             '<pre class="slide-pre">%s</pre>' % (num, num.zfill(3), html.escape(content)))
-    meta = {'lecture': lecture, 'count': len(slides)}
+    meta = {'lecture': lecture, 'count': len(slides), 'headings': list(headings.items())}
     return '\n'.join(html_parts), meta
 
 

@@ -1,8 +1,1 @@
-pages/4.0.0.html:
-  /login?next=/pages/4.0.0.html
-pages/4.0.1.html:
-  /login?next=/pages/4.0.1.html
-pages/4.0.2.html:
-  /login?next=/pages/4.0.2.html
-pages/4.0.3.html:
-  /login?next=/pages/4.0.3.html
+OK: all local href/src resolve.

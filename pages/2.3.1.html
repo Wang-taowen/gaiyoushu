@@ -13,6 +13,30 @@
 </head>
 <body class="">
 <a class="skip-link" href="#main">跳到主要内容</a>
+<svg class="home-icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="home-icon-house" viewBox="0 0 24 24">
+    <path d="m3 11 9-7 9 7M5.5 9.5v10h13v-10M10 19.5V14h4v5.5"/>
+  </symbol>
+  <symbol id="home-icon-resource" viewBox="0 0 24 24">
+    <path d="M12 6.5C9.5 4.8 6.2 4.5 3 5.5v13c3.2-1 6.5-.7 9 1 2.5-1.7 5.8-2 9-1v-13c-3.2-1-6.5-.7-9 1Zm0 0v13"/>
+  </symbol>
+  <symbol id="home-icon-practice" viewBox="0 0 24 24">
+    <path d="M9 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/>
+    <rect x="9" y="3" width="6" height="4" rx="1"/>
+    <path d="m8.5 14 2.3 2.3 4.7-4.7"/>
+  </symbol>
+  <symbol id="home-icon-record" viewBox="0 0 24 24">
+    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+    <path d="M9 12h6m-6 4h6"/>
+  </symbol>
+  <symbol id="home-icon-extra" viewBox="0 0 24 24">
+    <path d="M14 4h6v6m0-6-9 9m7 0v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/>
+  </symbol>
+  <symbol id="home-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m20 20-3.5-3.5"/>
+  </symbol>
+</svg>
 <header class="site-header">
   <div class="container">
     <div class="header-top">
@@ -25,7 +49,7 @@
         <div class="search-mini">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <form action="../search.html" role="search">
-            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <input type="search" name="q" placeholder="检索知识点或章节" aria-label="站内检索">
             <kbd>/</kbd>
           </form>
         </div>
@@ -33,7 +57,7 @@
       </div>
     </div>
     <nav class="header-nav" aria-label="主导航">
-      <a href="../index.html" class="">首页</a><a href="../pages/1.0.0.html" class="m-locate">课程定位</a><a href="../pages/2.1.0.html" class="m-resource" aria-current="page">资源学习</a><a href="../pages/3.1.0.html" class="m-practice">练习核对</a><a href="../pages/4.0.0.html" class="m-record">个人记录</a><a href="../pages/5.0.0.html" class="m-extra">拓展资源</a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+      <a href="../index.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-house"/></svg>首页</a><a href="../pages/resources.html" class="m-resource" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-resource"/></svg>资源学习</a><a href="../pages/practice.html" class="m-practice"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-practice"/></svg>练习核对</a><a href="../pages/4.0.0.html" class="m-record"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-record"/></svg>个人记录</a><a href="../pages/5.0.0.html" class="m-extra"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-extra"/></svg>拓展资源</a><a href="../search.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-search"/></svg>检索</a>
     </nav>
   </div>
 </header>
@@ -41,12 +65,10 @@
 <div id="page-data" hidden data-page="2.3.1" data-title="期望、方差与切比雪夫不等式" data-module="资源学习" data-chapter="第三章"></div><div class="container">
   <div class="container">
   <section class="page-head m-resource">
-    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="2.1.0.html">资源学习</a><span class="sep">/</span><a href="2.3.0.html">第三章列表</a><span class="sep">/</span><span class="here">期望、方差与切比雪夫不等式</span></nav>
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="resources.html">资源学习</a><span class="sep">/</span><a href="2.3.0.html">第三章</a><span class="sep">/</span><span class="here" aria-current="page">期望、方差与切比雪夫不等式</span></nav>
     <div class="page-head-top">
       <h1 class="page-title">期望、方差与切比雪夫不等式</h1>
-      <div class="page-actions">
-        <a class="btn btn-outline btn-sm back-btn" href="2.3.0.html">← 返回第三章列表</a>
-      </div>
+      <div class="page-actions"><a class="btn btn-outline btn-sm back-btn" href="2.3.0.html">← 返回第三章学习资料</a></div>
     </div>
     
     <div class="summary-panel">
@@ -55,27 +77,20 @@
     <p class="sp-text">对应教材第三章，说明期望、方差的性质，以及切比雪夫不等式的含义。</p>
     <div class="sp-terms"><a class="term-chip" href="../search.html?q=%E6%9C%9F%E6%9C%9B">期望</a><a class="term-chip" href="../search.html?q=%E6%96%B9%E5%B7%AE">方差</a><a class="term-chip" href="../search.html?q=%E5%88%87%E6%AF%94%E9%9B%AA%E5%A4%AB%E4%B8%8D%E7%AD%89%E5%BC%8F">切比雪夫不等式</a></div>
   </div>
-  <aside class="summary-side"><div class="meta-row"><span class="k">知识点</span><span class="v">期望与方差</span></div><div class="meta-row"><span class="k">适用对象</span><span class="v">全体修课学生</span></div><div class="meta-row"><span class="k">难度</span><span class="v">课程同步</span></div><div class="meta-row"><span class="k">责任者</span><span class="v">元组</span></div><div class="meta-row"><span class="k">更新</span><span class="v">2026年11月9日</span></div></aside>
+  <aside class="summary-side"><div class="meta-row"><span class="k">知识点</span><span class="v">期望、方差、切比雪夫不等式</span></div><div class="meta-row"><span class="k">适用对象</span><span class="v">全体修课学生</span></div><div class="meta-row"><span class="k">难度</span><span class="v">课程同步</span></div><div class="meta-row"><span class="k">责任者</span><span class="v">元组</span></div><div class="meta-row"><span class="k">更新</span><span class="v">2026年11月9日</span></div></aside>
 </div>
   </section>
 </div>
   <div class="content-layout no-toc">
     <div>
       <article class="article-card">
-  <p class="article-sec-label"><span class="cn">导读</span> ARTICLE / C13 · CONTENT</p>
+  <p class="article-sec-label"><span class="cn">导读</span></p>
   
   
   <div class="prose"><p>第三章用期望表示取值按概率加权后的平均，离散情形是求和，连续情形是密度乘以取值以后的积分。方差是离差平方的期望，也可以先求平方的期望，再减去期望的平方。线性变换aX加b以后，期望变为a倍再加b，方差变为a的平方乘原来的方差，所以系数为负时方差不变号。常用分布的期望和方差可以在公式汇编里按分布名称查到，考试书写仍要能从定义推出二项分布、泊松分布和指数分布这几条。切比雪夫不等式用方差控制偏离期望的概率，它不要求总体服从正态分布，得到的界限通常比正态假定下的精确概率宽。</p></div>
-  <div class="file-note">
-  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
-  内容文件 文本/C13_期望、方差与切比雪夫不等式.txt · 元数据 v1.0 · 更新 2026年11月9日
-</div>
-  <div class="content-actions"><button class="action-btn" type="button" data-fav="C13"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏与错因保存在服务器，仅本人可见</span></div>
+  <div class="content-actions"><button class="action-btn" type="button" data-fav="C13"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏后可在个人记录中找回</span></div>
 </article>
-      <a class="chapter-banner" href="3.3.0.html"><span class="bn-label">本章练习</span><span class="bn-text">读完第三章的材料，到练习核对里先做后对，解析末尾回链讲解编号。</span><span class="bn-arrow">3.3.0 →</span></a><section class="related-card">
-  <div class="related-head"><h3>相关条目</h3><a class="btn btn-ghost btn-sm" href="2.3.0.html">本章列表 →</a></div>
-  <div class="related-list"><a class="related-chip" href="2.3.2.html"><span class="id">C64</span><span>第三章数字特征课件</span><span class="id">课件</span></a><a class="related-chip" href="3.3.1.html"><span class="id">C32</span><span>练习期望与方差</span><span class="id">练习</span></a></div>
-</section><nav class="pager" aria-label="翻页"><a class="next" href="2.3.2.html"><span class="pg-label">下一个 · NEXT</span><span class="pg-title"> → 第三章数字特征课件</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">开发小组结合修课学生访谈、用户画像与学习情境编写</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">随课表修订</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">元组 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
+      <section class="related-card"><div class="related-head"><h3>配套例题与练习</h3><a class="btn btn-ghost btn-sm" href="2.3.0.html">本章列表 →</a></div><div class="related-list"><a class="related-chip" href="3.3.1.html"><span>练习期望与方差</span><span class="id">练习</span></a></div><div class="related-head related-subhead"><h3>相关资料</h3></div><div class="related-list"><a class="related-chip" href="2.3.2.html"><span>第三章数字特征课件</span><span class="id">课件</span></a></div></section><section class="related-card"><div class="related-head"><h3>同考点往年题</h3></div><div class="related-list"><a class="related-chip exam-practice-link" href="3.4b.1.html#question-4"><span>期望</span><span class="id">21秋期中试题 · 第 4 题</span></a><a class="related-chip exam-practice-link" href="3.4b.3.html#question-4"><span>方差</span><span class="id">23春期中试题 · 第 4 题</span></a><a class="related-chip exam-practice-link" href="3.4b.5.html#question-7"><span>切比雪夫不等式</span><span class="id">24秋期中试题 · 第 7 题</span></a></div></section><a class="chapter-banner" href="3.3.0.html"><span class="bn-label">本章练习</span><span class="bn-text">读完第三章的材料，到练习核对里先做后对，解析末尾可返回对应讲解。</span><span class="bn-arrow" aria-hidden="true">→</span></a><nav class="pager" aria-label="翻页"><a class="next" href="2.3.2.html"><span class="pg-label">下一个 · NEXT</span><span class="pg-title"> → 第三章数字特征课件</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">开发小组结合修课学生访谈、用户画像与学习情境编写</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">随课表修订</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">元组 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
     </div>
     
   </div>
@@ -92,13 +107,13 @@
         </div>
       </div>
       <div class="footer-col">
-        <h4>五个模块</h4>
+        <h4>站内导航</h4>
         <ul>
-          <li><a href="../pages/1.0.0.html">课程定位</a></li>
-          <li><a href="../pages/2.1.0.html">资源学习</a></li>
-          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/resources.html">资源学习</a></li>
+          <li><a href="../pages/practice.html">练习核对</a></li>
           <li><a href="../pages/4.0.0.html">个人记录</a></li>
           <li><a href="../pages/5.0.0.html">拓展资源</a></li>
+          <li><a href="../pages/1.0.0.html">网站使用帮助</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -116,9 +131,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="members">作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
       <span>元组 · 看见世界的不确定性</span>
-      <span class="ver">v1.0 · <span data-year>2026</span></span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
     </div>
   </div>
 </footer>

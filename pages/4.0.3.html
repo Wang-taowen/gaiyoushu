@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>收藏与学习位置 · 概有数</title>
-<meta name="description" content="收藏只保存内容编号，学习位置用于回到上次打开的课件或练习。">
+<meta name="description" content="收藏与学习位置可在个人记录中找回。课件页码、往年题题号也可恢复。">
 <meta name="theme-color" content="#04306b">
 <link rel="icon" href="../assets/img/logo.png">
 <link rel="stylesheet" href="../assets/vendor/katex/katex.min.css">
@@ -13,6 +13,30 @@
 </head>
 <body class="">
 <a class="skip-link" href="#main">跳到主要内容</a>
+<svg class="home-icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="home-icon-house" viewBox="0 0 24 24">
+    <path d="m3 11 9-7 9 7M5.5 9.5v10h13v-10M10 19.5V14h4v5.5"/>
+  </symbol>
+  <symbol id="home-icon-resource" viewBox="0 0 24 24">
+    <path d="M12 6.5C9.5 4.8 6.2 4.5 3 5.5v13c3.2-1 6.5-.7 9 1 2.5-1.7 5.8-2 9-1v-13c-3.2-1-6.5-.7-9 1Zm0 0v13"/>
+  </symbol>
+  <symbol id="home-icon-practice" viewBox="0 0 24 24">
+    <path d="M9 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/>
+    <rect x="9" y="3" width="6" height="4" rx="1"/>
+    <path d="m8.5 14 2.3 2.3 4.7-4.7"/>
+  </symbol>
+  <symbol id="home-icon-record" viewBox="0 0 24 24">
+    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+    <path d="M9 12h6m-6 4h6"/>
+  </symbol>
+  <symbol id="home-icon-extra" viewBox="0 0 24 24">
+    <path d="M14 4h6v6m0-6-9 9m7 0v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/>
+  </symbol>
+  <symbol id="home-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m20 20-3.5-3.5"/>
+  </symbol>
+</svg>
 <header class="site-header">
   <div class="container">
     <div class="header-top">
@@ -25,7 +49,7 @@
         <div class="search-mini">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <form action="../search.html" role="search">
-            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <input type="search" name="q" placeholder="检索知识点或章节" aria-label="站内检索">
             <kbd>/</kbd>
           </form>
         </div>
@@ -33,7 +57,7 @@
       </div>
     </div>
     <nav class="header-nav" aria-label="主导航">
-      <a href="../index.html" class="">首页</a><a href="../pages/1.0.0.html" class="m-locate">课程定位</a><a href="../pages/2.1.0.html" class="m-resource">资源学习</a><a href="../pages/3.1.0.html" class="m-practice">练习核对</a><a href="../pages/4.0.0.html" class="m-record" aria-current="page">个人记录</a><a href="../pages/5.0.0.html" class="m-extra">拓展资源</a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+      <a href="../index.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-house"/></svg>首页</a><a href="../pages/resources.html" class="m-resource"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-resource"/></svg>资源学习</a><a href="../pages/practice.html" class="m-practice"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-practice"/></svg>练习核对</a><a href="../pages/4.0.0.html" class="m-record" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-record"/></svg>个人记录</a><a href="../pages/5.0.0.html" class="m-extra"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-extra"/></svg>拓展资源</a><a href="../search.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-search"/></svg>检索</a>
     </nav>
   </div>
 </header>
@@ -41,18 +65,16 @@
 <div id="page-data" hidden data-page="4.0.3" data-title="收藏与学习位置" data-module="个人记录" data-chapter="全课程"></div><div class="container">
   <div class="container">
   <section class="page-head m-record">
-    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="4.0.0.html">个人记录</a><span class="sep">/</span><a href="4.0.0.html">个人记录列表</a><span class="sep">/</span><span class="here">收藏与学习位置</span></nav>
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="4.0.0.html">个人记录</a><span class="sep">/</span><a href="4.0.0.html">个人记录列表</a><span class="sep">/</span><span class="here" aria-current="page">收藏与学习位置</span></nav>
     <div class="page-head-top">
       <h1 class="page-title">收藏与学习位置</h1>
-      <div class="page-actions">
-        <a class="btn btn-outline btn-sm back-btn" href="4.0.0.html">← 返回个人记录列表</a>
-      </div>
+      <div class="page-actions"><a class="btn btn-outline btn-sm back-btn" href="4.0.0.html">← 返回个人记录列表</a></div>
     </div>
     
     <div class="summary-panel">
   <div>
     <div class="sp-label">摘要 · SUMMARY</div>
-    <p class="sp-text">收藏只保存内容编号，学习位置用于回到上次打开的课件或练习。</p>
+    <p class="sp-text">收藏与学习位置可在个人记录中找回。课件页码、往年题题号也可恢复。</p>
     <div class="sp-terms"><a class="term-chip" href="../search.html?q=%E6%94%B6%E8%97%8F">收藏</a><a class="term-chip" href="../search.html?q=%E5%AD%A6%E4%B9%A0%E4%BD%8D%E7%BD%AE">学习位置</a></div>
   </div>
   <aside class="summary-side"><div class="meta-row"><span class="k">知识点</span><span class="v">收藏与学习位置</span></div><div class="meta-row"><span class="k">适用对象</span><span class="v">全体修课学生</span></div><div class="meta-row"><span class="k">难度</span><span class="v">入门</span></div><div class="meta-row"><span class="k">责任者</span><span class="v">元组</span></div><div class="meta-row"><span class="k">更新</span><span class="v">2026年11月9日</span></div></aside>
@@ -62,31 +84,22 @@
   <div class="content-layout no-toc">
     <div>
       <article class="article-card">
-  <p class="article-sec-label"><span class="cn">个人记录</span> RECORD / C43 · TEMPLATE</p>
-  <div class="personal-note">个人记录保存在服务器数据库，仅本人可见，不会公开。</div>
-  <div class="prose"><p>收藏只保存内容编号，不把课件文件再复制一份。学习位置记录上次打开的编号，以及当时停在导读、课件还是练习。再次进入时，从课程定位恢复这个位置。删除收藏不会删除公共课件，清空本人笔记也不会影响其他同学。</p></div>
-  <div class="gate-panel" id="personal-gate" style="padding:28px 24px;margin-top:22px">
-  <h3>登录后使用这项记录</h3>
-  <p>账号由管理员审批发放，登录后记录保存在服务器，仅本人可见。</p>
-  <a class="btn btn-primary btn-sm" href="/login?next=/pages/4.0.3.html">登录 →</a>
-</div>
-  <div id="personal-body" hidden><div class="section-label">学习位置</div>
+  <p class="article-sec-label"><span class="cn">个人记录</span></p>
+  <div class="personal-note">个人记录仅保存在本机浏览器（localStorage），不上传服务器，无需登录。</div>
+  <div class="prose"><p>收藏会保存所选条目的链接，不把课件文件再复制一份。记录保存在当前浏览器，不上传服务器。学习位置记录上次打开的学习内容。浏览课件或往年卷时，也会记录当前课件页或题号。从首页点「继续学习」即可回到该位置。删除收藏不会删除公共课件，清空本人笔记也不会影响其他同学。</p></div>
+  <div id="personal-body"><div class="section-label">学习位置</div>
 <div id="position-card"></div>
 <div class="section-label" style="margin-top:28px">收藏条目</div>
 <div id="fav-list"></div>
 <div class="content-actions">
   <button class="btn btn-outline btn-sm" type="button" id="fav-clear">清空收藏</button>
   <a class="btn btn-ghost btn-sm" href="../search.html">去检索内容 →</a>
-  <span class="action-hint">清空本人的收藏，不影响公共内容</span>
+  <span class="action-hint">清空后可重新收藏所需内容</span>
 </div></div>
-  <div class="file-note">
-  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
-  内容文件 文本/C43_收藏与学习位置.txt · 元数据 v1.0 · 更新 2026年11月9日
-</div>
 </article>
       <section class="related-card">
   <div class="related-head"><h3>相关条目</h3></div>
-  <div class="related-list"><p class="related-empty">本页暂无关联条目。可返回本章列表或使用检索继续查找。</p></div>
+  <div class="related-list"><p class="related-empty">本页暂无关联条目。可使用检索继续查找。</p></div>
 </section><nav class="pager" aria-label="翻页"><a class="prev" href="4.0.2.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  考前回访清单</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">开发小组结合修课学生访谈、用户画像与学习情境编写</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">静态</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">元组 · 个人记录</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
     </div>
     
@@ -104,13 +117,13 @@
         </div>
       </div>
       <div class="footer-col">
-        <h4>五个模块</h4>
+        <h4>站内导航</h4>
         <ul>
-          <li><a href="../pages/1.0.0.html">课程定位</a></li>
-          <li><a href="../pages/2.1.0.html">资源学习</a></li>
-          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/resources.html">资源学习</a></li>
+          <li><a href="../pages/practice.html">练习核对</a></li>
           <li><a href="../pages/4.0.0.html">个人记录</a></li>
           <li><a href="../pages/5.0.0.html">拓展资源</a></li>
+          <li><a href="../pages/1.0.0.html">网站使用帮助</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -128,9 +141,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="members">作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
       <span>元组 · 看见世界的不确定性</span>
-      <span class="ver">v1.0 · <span data-year>2026</span></span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
     </div>
   </div>
 </footer>

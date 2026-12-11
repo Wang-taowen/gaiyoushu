@@ -13,6 +13,30 @@
 </head>
 <body class="">
 <a class="skip-link" href="#main">跳到主要内容</a>
+<svg class="home-icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="home-icon-house" viewBox="0 0 24 24">
+    <path d="m3 11 9-7 9 7M5.5 9.5v10h13v-10M10 19.5V14h4v5.5"/>
+  </symbol>
+  <symbol id="home-icon-resource" viewBox="0 0 24 24">
+    <path d="M12 6.5C9.5 4.8 6.2 4.5 3 5.5v13c3.2-1 6.5-.7 9 1 2.5-1.7 5.8-2 9-1v-13c-3.2-1-6.5-.7-9 1Zm0 0v13"/>
+  </symbol>
+  <symbol id="home-icon-practice" viewBox="0 0 24 24">
+    <path d="M9 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/>
+    <rect x="9" y="3" width="6" height="4" rx="1"/>
+    <path d="m8.5 14 2.3 2.3 4.7-4.7"/>
+  </symbol>
+  <symbol id="home-icon-record" viewBox="0 0 24 24">
+    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+    <path d="M9 12h6m-6 4h6"/>
+  </symbol>
+  <symbol id="home-icon-extra" viewBox="0 0 24 24">
+    <path d="M14 4h6v6m0-6-9 9m7 0v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/>
+  </symbol>
+  <symbol id="home-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m20 20-3.5-3.5"/>
+  </symbol>
+</svg>
 <header class="site-header">
   <div class="container">
     <div class="header-top">
@@ -25,7 +49,7 @@
         <div class="search-mini">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <form action="../search.html" role="search">
-            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <input type="search" name="q" placeholder="检索知识点或章节" aria-label="站内检索">
             <kbd>/</kbd>
           </form>
         </div>
@@ -33,20 +57,18 @@
       </div>
     </div>
     <nav class="header-nav" aria-label="主导航">
-      <a href="../index.html" class="">首页</a><a href="../pages/1.0.0.html" class="m-locate" aria-current="page">课程定位</a><a href="../pages/2.1.0.html" class="m-resource">资源学习</a><a href="../pages/3.1.0.html" class="m-practice">练习核对</a><a href="../pages/4.0.0.html" class="m-record">个人记录</a><a href="../pages/5.0.0.html" class="m-extra">拓展资源</a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+      <a href="../index.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-house"/></svg>首页</a><a href="../pages/resources.html" class="m-resource" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-resource"/></svg>资源学习</a><a href="../pages/practice.html" class="m-practice"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-practice"/></svg>练习核对</a><a href="../pages/4.0.0.html" class="m-record"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-record"/></svg>个人记录</a><a href="../pages/5.0.0.html" class="m-extra"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-extra"/></svg>拓展资源</a><a href="../search.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-search"/></svg>检索</a>
     </nav>
   </div>
 </header>
 <main id="main" class="page-wrap">
-<div id="page-data" hidden data-page="1.0.2" data-title="教材章节与课件对照" data-module="课程定位" data-chapter="全课程"></div><div class="container">
+<div id="page-data" hidden data-page="1.0.2" data-title="教材章节与课件对照" data-module="资源学习" data-chapter="全课程"></div><div class="container">
   <div class="container">
-  <section class="page-head m-locate">
-    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="1.0.0.html">课程定位</a><span class="sep">/</span><a href="1.0.0.html">全课程列表</a><span class="sep">/</span><span class="here">教材章节与课件对照</span></nav>
+  <section class="page-head m-resource">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="resources.html">资源学习</a><span class="sep">/</span><span class="here" aria-current="page">教材章节与课件对照</span></nav>
     <div class="page-head-top">
       <h1 class="page-title">教材章节与课件对照</h1>
-      <div class="page-actions">
-        <a class="btn btn-outline btn-sm back-btn" href="1.0.0.html">← 返回全课程列表</a>
-      </div>
+      <div class="page-actions"><a class="btn btn-outline btn-sm back-btn" href="resources.html">← 返回资源学习</a></div>
     </div>
     
     <div class="summary-panel">
@@ -62,23 +84,19 @@
   <div class="content-layout no-toc">
     <div>
       <article class="article-card">
-  <p class="article-sec-label"><span class="cn">导读</span> NOTE / C02 · CONTENT</p>
+  <p class="article-sec-label"><span class="cn">导读</span></p>
   
   <div class="table-scroll" style="max-height:none">
 <table class="md-table">
-<thead><tr><th>教材章节</th><th>主要内容</th><th>课件讲次</th><th>课件编号</th></tr></thead>
-<tbody><tr><td>第零章</td><td>序言与课程安排</td><td>Lecture0</td><td><a class="cid-link" href="2.0.2.html">C61</a></td></tr><tr><td>第一章</td><td>随机事件与概率</td><td>Lecture1</td><td><a class="cid-link" href="2.1.6.html">C62</a></td></tr><tr><td>第二章</td><td>随机变量</td><td>Lecture2</td><td><a class="cid-link" href="2.2.8.html">C63</a></td></tr><tr><td>第三章</td><td>随机变量的数字特征</td><td>Lecture3</td><td><a class="cid-link" href="2.3.2.html">C64</a></td></tr><tr><td>第四章</td><td>随机向量</td><td>Lecture4</td><td><a class="cid-link" href="2.4.6.html">C65</a></td></tr><tr><td>期中复习</td><td>第一章至第四章</td><td>Lecture4Plus</td><td><a class="cid-link" href="2.4b.2.html">C66</a></td></tr><tr><td>第五章</td><td>统计估值</td><td>Lecture5</td><td><a class="cid-link" href="2.5.3.html">C67</a></td></tr><tr><td>第六章</td><td>假设检验</td><td>Lecture6</td><td><a class="cid-link" href="2.6.2.html">C68</a></td></tr><tr><td>第七章</td><td>回归分析</td><td>Lecture7</td><td><a class="cid-link" href="2.7.2.html">C69</a></td></tr><tr><td>期末复习</td><td>第五章至第七章</td><td>Lecture7Plus</td><td><a class="cid-link" href="2.7b.2.html">C70</a></td></tr><tr><td>拓展资源</td><td>站外课程与开源教材</td><td>—</td><td><a class="cid-link" href="5.0.0.html">C57–C60</a></td></tr></tbody></table></div><div style="height:20px"></div>
+<thead><tr><th>教材章节</th><th>主要内容</th><th>课件讲次</th><th>课件</th></tr></thead>
+<tbody><tr><td>第零章</td><td>序言与课程安排</td><td>Lecture0</td><td><a class="cid-link" href="2.0.2.html">查看课件</a></td></tr><tr><td>第一章</td><td>随机事件与概率</td><td>Lecture1</td><td><a class="cid-link" href="2.1.6.html">查看课件</a></td></tr><tr><td>第二章</td><td>随机变量</td><td>Lecture2</td><td><a class="cid-link" href="2.2.8.html">查看课件</a></td></tr><tr><td>第三章</td><td>随机变量的数字特征</td><td>Lecture3</td><td><a class="cid-link" href="2.3.2.html">查看课件</a></td></tr><tr><td>第四章</td><td>随机向量</td><td>Lecture4</td><td><a class="cid-link" href="2.4.6.html">查看课件</a></td></tr><tr><td>期中复习</td><td>第一章至第四章</td><td>Lecture4Plus</td><td><a class="cid-link" href="2.4b.2.html">查看课件</a></td></tr><tr><td>第五章</td><td>统计估值</td><td>Lecture5</td><td><a class="cid-link" href="2.5.3.html">查看课件</a></td></tr><tr><td>第六章</td><td>假设检验</td><td>Lecture6</td><td><a class="cid-link" href="2.6.2.html">查看课件</a></td></tr><tr><td>第七章</td><td>回归分析</td><td>Lecture7</td><td><a class="cid-link" href="2.7.2.html">查看课件</a></td></tr><tr><td>期末复习</td><td>重点为第五至第七章，前四章知识也可能涉及</td><td>Lecture7Plus</td><td><a class="cid-link" href="2.7b.2.html">查看课件</a></td></tr><tr><td>拓展资料</td><td>开源教材、公开课程与互动工具</td><td>—</td><td>—</td></tr></tbody></table></div><div style="height:20px"></div>
   <div class="prose"><p>本课程选用陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，高等教育出版社，2004年。2026年秋季公开课件由李东风、邓明华制作，讲次与教材章节一致，顺序如下。第零章是序言，对应课件Lecture0。第一章是随机事件与概率，对应Lecture1，教材从1.1随机事件及其概率讲到1.7独立试验序列概型。第二章是随机变量，对应Lecture2，包括离散型分布、连续型分布和分布函数。第三章是随机变量的数字特征，对应Lecture3，中心是期望、方差和切比雪夫不等式。第四章是随机向量，对应Lecture4，从联合分布讲到大数定律与中心极限定理。期中复习对应Lecture4Plus，范围是第一章至第四章。第五章是统计估值，对应Lecture5，包括最大似然估计、矩估计和置信区间。第六章是假设检验，对应Lecture6。第七章是回归分析方法，对应Lecture7。期末复习对应Lecture7Plus。网站的第二层就按这个顺序排列，不再另设一套与课件不一致的周次。</p></div>
-  <div class="file-note">
-  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
-  内容文件 文本/C02_教材章节与课件对照.txt · 元数据 v1.0 · 更新 2026年11月9日
-</div>
-  <div class="content-actions"><button class="action-btn" type="button" data-fav="C02"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏与错因保存在服务器，仅本人可见</span></div>
+  <div class="content-actions"><button class="action-btn" type="button" data-fav="C02"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏后可在个人记录中找回</span></div>
 </article>
       <section class="related-card">
-  <div class="related-head"><h3>相关条目</h3><a class="btn btn-ghost btn-sm" href="1.0.0.html">本章列表 →</a></div>
-  <div class="related-list"><a class="related-chip" href="2.0.2.html"><span class="id">C61</span><span>第零章序言课件</span><span class="id">课件</span></a><a class="related-chip" href="2.0.3.html"><span class="id">C80</span><span>概率统计讲义第三版解析文本</span><span class="id">教材</span></a></div>
-</section><nav class="pager" aria-label="翻页"><a class="prev" href="1.0.1.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  网站能做什么</span></a><a class="next" href="1.0.3.html"><span class="pg-label">下一个 · NEXT</span><span class="pg-title"> → 基础补足型学习路径</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">开发小组结合修课学生访谈、用户画像与学习情境编写</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">元组 · 课程定位</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
+  <div class="related-head"><h3>相关条目</h3></div>
+  <div class="related-list"><a class="related-chip" href="2.0.2.html"><span>第零章序言课件</span><span class="id">课件</span></a><a class="related-chip" href="2.0.3.html"><span>概率统计讲义第三版解析文本</span><span class="id">教材</span></a><a class="related-chip" href="1.0.5.html"><span>资料来源与适用范围</span><span class="id">说明</span></a></div>
+</section><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">开发小组结合修课学生访谈、用户画像与学习情境编写</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">元组 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
     </div>
     
   </div>
@@ -95,13 +113,13 @@
         </div>
       </div>
       <div class="footer-col">
-        <h4>五个模块</h4>
+        <h4>站内导航</h4>
         <ul>
-          <li><a href="../pages/1.0.0.html">课程定位</a></li>
-          <li><a href="../pages/2.1.0.html">资源学习</a></li>
-          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/resources.html">资源学习</a></li>
+          <li><a href="../pages/practice.html">练习核对</a></li>
           <li><a href="../pages/4.0.0.html">个人记录</a></li>
           <li><a href="../pages/5.0.0.html">拓展资源</a></li>
+          <li><a href="../pages/1.0.0.html">网站使用帮助</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -119,9 +137,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="members">作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
       <span>元组 · 看见世界的不确定性</span>
-      <span class="ver">v1.0 · <span data-year>2026</span></span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
     </div>
   </div>
 </footer>

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全课程资料 · 概有数</title>
+<meta name="description" content="查看贯穿整门课的教材解析文本、公式汇编和教材附表。">
+<meta name="theme-color" content="#04306b">
+<link rel="icon" href="../assets/img/logo.png">
+<link rel="stylesheet" href="../assets/vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+
+</head>
+<body class="">
+<a class="skip-link" href="#main">跳到主要内容</a>
+<svg class="home-icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="home-icon-house" viewBox="0 0 24 24">
+    <path d="m3 11 9-7 9 7M5.5 9.5v10h13v-10M10 19.5V14h4v5.5"/>
+  </symbol>
+  <symbol id="home-icon-resource" viewBox="0 0 24 24">
+    <path d="M12 6.5C9.5 4.8 6.2 4.5 3 5.5v13c3.2-1 6.5-.7 9 1 2.5-1.7 5.8-2 9-1v-13c-3.2-1-6.5-.7-9 1Zm0 0v13"/>
+  </symbol>
+  <symbol id="home-icon-practice" viewBox="0 0 24 24">
+    <path d="M9 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/>
+    <rect x="9" y="3" width="6" height="4" rx="1"/>
+    <path d="m8.5 14 2.3 2.3 4.7-4.7"/>
+  </symbol>
+  <symbol id="home-icon-record" viewBox="0 0 24 24">
+    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+    <path d="M9 12h6m-6 4h6"/>
+  </symbol>
+  <symbol id="home-icon-extra" viewBox="0 0 24 24">
+    <path d="M14 4h6v6m0-6-9 9m7 0v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/>
+  </symbol>
+  <symbol id="home-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m20 20-3.5-3.5"/>
+  </symbol>
+</svg>
+<header class="site-header">
+  <div class="container">
+    <div class="header-top">
+      <a class="brand" href="../index.html" aria-label="概有数 首页">
+        <img src="../assets/img/logo.png" alt="概有数标志">
+        <span class="brand-name">概有数</span>
+        <span class="brand-slogan">看见世界的不确定性</span>
+      </a>
+      <div class="header-tools">
+        <div class="search-mini">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <form action="../search.html" role="search">
+            <input type="search" name="q" placeholder="检索知识点或章节" aria-label="站内检索">
+            <kbd>/</kbd>
+          </form>
+        </div>
+        <div id="user-slot"></div>
+      </div>
+    </div>
+    <nav class="header-nav" aria-label="主导航">
+      <a href="../index.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-house"/></svg>首页</a><a href="../pages/resources.html" class="m-resource" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-resource"/></svg>资源学习</a><a href="../pages/practice.html" class="m-practice"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-practice"/></svg>练习核对</a><a href="../pages/4.0.0.html" class="m-record"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-record"/></svg>个人记录</a><a href="../pages/5.0.0.html" class="m-extra"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-extra"/></svg>拓展资源</a><a href="../search.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-search"/></svg>检索</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="page-wrap">
+<div class="container">
+  <div class="container">
+  <section class="page-head m-resource">
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="resources.html">资源学习</a><span class="sep">/</span><span class="here" aria-current="page">全课程资料</span></nav>
+    <div class="page-head-top">
+      <h1 class="page-title">全课程资料</h1>
+      <div class="page-actions"><a class="btn btn-outline btn-sm" href="../search.html">检索全部内容</a></div>
+    </div>
+    <p class="page-lede">查看贯穿整门课的教材解析文本、公式汇编和教材附表。</p>
+    
+  </section>
+</div>
+  
+  <div class="list-layout">
+    <aside class="sidebar" id="filter-drawer">
+      <div class="sidebar-head"><h3>筛选</h3>
+        <button class="clear" id="filter-clear" type="button" style="visibility:hidden">清除</button>
+        <button class="filter-drawer-close" type="button" aria-label="关闭筛选">×</button>
+      </div>
+      <div class="facet-group" style="--fc:var(--resource)"><div class="facet-title">知识点</div><div class="facet-list"><label class="facet-item"><input type="checkbox" data-facet="knowledge" value="公式"><span class="facet-box"></span><span>公式</span><span class="cnt">1</span></label><label class="facet-item"><input type="checkbox" data-facet="knowledge" value="教材"><span class="facet-box"></span><span>教材</span><span class="cnt">1</span></label><label class="facet-item"><input type="checkbox" data-facet="knowledge" value="附表"><span class="facet-box"></span><span>附表</span><span class="cnt">1</span></label></div></div><div class="facet-group" style="--fc:var(--resource)"><div class="facet-title">内容类型</div><div class="facet-list"><label class="facet-item"><input type="checkbox" data-facet="type" value="教材"><span class="facet-box"></span><span>教材</span><span class="cnt">1</span></label><label class="facet-item"><input type="checkbox" data-facet="type" value="公式汇编"><span class="facet-box"></span><span>公式汇编</span><span class="cnt">1</span></label><label class="facet-item"><input type="checkbox" data-facet="type" value="数表"><span class="facet-box"></span><span>数表</span><span class="cnt">1</span></label></div></div>
+      <div class="checklist-tools"><button class="btn btn-primary btn-sm" id="filter-done" type="button">查看结果</button></div>
+    </aside>
+    <div class="list-main" id="list-root" data-list-path="pages/references.html">
+      
+      <div class="list-toolbar">
+        <div class="result-count" id="result-count">共 <b>3</b> 条内容</div>
+        <div class="active-filters" id="active-filters"></div>
+        <button class="btn btn-outline btn-sm filter-toggle" id="filter-toggle" type="button">筛选</button>
+      </div>
+      <div class="card-list"><a class="content-card" href="2.0.3.html"
+   data-chapter="全课程" data-knowledge="教材" data-type="教材"
+   data-difficulty="课程同步" data-audience="全体修课学生" data-answer="" data-title="概率统计讲义第三版解析文本">
+  <div class="cc-head">
+    <h3 class="cc-title">概率统计讲义第三版解析文本</h3>
+    <span class="cc-type"><span class="tag">教材</span></span>
+  </div>
+  <p class="cc-abstract">《概率统计讲义》第三版的站内解析文本，收录全十章内容。</p>
+  <div class="cc-meta"><span class="src">来源：陈家鼎等《概率统计讲义》第三版</span><span class="sep">·</span>
+    <span>更新：2026年11月9日</span><span class="sep">·</span><span>难度：课程同步</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="2.0.4.html"
+   data-chapter="全课程" data-knowledge="公式" data-type="公式汇编"
+   data-difficulty="课程同步" data-audience="全体修课学生" data-answer="" data-title="概率统计B公式汇编">
+  <div class="cc-head">
+    <h3 class="cc-title">概率统计B公式汇编</h3>
+    <span class="cc-type"><span class="tag">公式汇编</span></span>
+  </div>
+  <p class="cc-abstract">2025年秋季整理的公式汇编，按教材章节列出分布、期望、方差和主要公式。</p>
+  <div class="cc-meta"><span class="src">来源：课程资料整理</span><span class="sep">·</span>
+    <span>更新：2026年11月9日</span><span class="sep">·</span><span>难度：课程同步</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a><a class="content-card" href="2.0.5.html"
+   data-chapter="全课程" data-knowledge="附表" data-type="数表"
+   data-difficulty="课程同步" data-audience="全体修课学生" data-answer="" data-title="教材附表">
+  <div class="cc-head">
+    <h3 class="cc-title">教材附表</h3>
+    <span class="cc-type"><span class="tag">数表</span></span>
+  </div>
+  <p class="cc-abstract">教材所附正态分布表、t分布临界值表、卡方分布临界值表等，供区间估计和检验查表。</p>
+  <div class="cc-meta"><span class="src">来源：课程资料整理</span><span class="sep">·</span>
+    <span>更新：2026年11月9日</span><span class="sep">·</span><span>难度：课程同步</span></div>
+  <span class="cc-view">查看 <span class="arr">→</span></span>
+</a></div>
+      <div id="list-empty" class="empty-state" hidden>
+        <div class="es-icon">∅</div><h3>没有符合筛选的内容</h3>
+        <p>清除左侧筛选条件，或换一个知识点后重试。</p>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-brand">
+        <img src="../assets/img/logo.png" alt="">
+        <div>
+          <div class="name">概有数</div>
+          <p>北京大学《概率统计（B）》学习网站。把教材、公开课件、公式附表与往年题，按课程本身的章节收在一起。</p>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="../pages/resources.html">资源学习</a></li>
+          <li><a href="../pages/practice.html">练习核对</a></li>
+          <li><a href="../pages/4.0.0.html">个人记录</a></li>
+          <li><a href="../pages/5.0.0.html">拓展资源</a></li>
+          <li><a href="../pages/1.0.0.html">网站使用帮助</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程资料</h4>
+        <ul>
+          <li><a href="../pages/2.0.3.html">教材解析文本</a></li>
+          <li><a href="../pages/2.0.4.html">公式汇编</a></li>
+          <li><a href="../pages/2.0.5.html">教材附表</a></li>
+          <li><a href="../pages/1.0.7.html">页面用词对照</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>课程信息</h4>
+        <p>教材：《概率统计讲义》第三版<br>学期：2026 至 2027 学年第一学期<br>课件：2026 年秋季公开课<br>制作：第 1 小组「元组」</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span>元组 · 看见世界的不确定性</span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
+    </div>
+  </div>
+</footer>
+<button class="back-top" id="back-top" type="button" aria-label="回到顶部">↑</button>
+<script>window.GYS_BASE='../';</script>
+<script src="../assets/js/data.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>

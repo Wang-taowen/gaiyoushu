@@ -86,7 +86,13 @@ CREATE TABLE IF NOT EXISTS positions (
   title       TEXT,
   module      TEXT,
   chapter     TEXT,
+  anchor      TEXT,
   updated_at  INTEGER NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS checklists (
+  user_id     INTEGER PRIMARY KEY,
+  entries     TEXT NOT NULL
 );
 
 CREATE INDEX IF NOT EXISTS idx_events_user ON events(user_id);
@@ -103,6 +109,10 @@ CREATE TABLE IF NOT EXISTS mail_state (
 
 // 邮件自动发号：记录账号来源邮箱（旧库平滑升级）
 try { db.exec('ALTER TABLE users ADD COLUMN email TEXT'); } catch (e) { /* 列已存在 */ }
+
+if (!db.prepare('PRAGMA table_info(positions)').all().some(column => column.name === 'anchor')) {
+  db.exec('ALTER TABLE positions ADD COLUMN anchor TEXT');
+}
 
 const now = () => Date.now();
 
@@ -149,11 +159,14 @@ const q = {
   delMistake: db.prepare('DELETE FROM mistakes WHERE id = ? AND user_id = ?'),
 
   getPosition: db.prepare('SELECT * FROM positions WHERE user_id = ?'),
-  setPosition: db.prepare(`INSERT INTO positions (user_id, page, title, module, chapter, updated_at)
-    VALUES (@user_id, @page, @title, @module, @chapter, @updated_at)
+  getChecklist: db.prepare('SELECT entries FROM checklists WHERE user_id = ?'),
+  setChecklist: db.prepare(`INSERT INTO checklists (user_id, entries) VALUES (?, ?)
+    ON CONFLICT(user_id) DO UPDATE SET entries=excluded.entries`),
+  setPosition: db.prepare(`INSERT INTO positions (user_id, page, title, module, chapter, anchor, updated_at)
+    VALUES (@user_id, @page, @title, @module, @chapter, @anchor, @updated_at)
     ON CONFLICT(user_id) DO UPDATE SET
       page=excluded.page, title=excluded.title, module=excluded.module,
-      chapter=excluded.chapter, updated_at=excluded.updated_at`),
+      chapter=excluded.chapter, anchor=excluded.anchor, updated_at=excluded.updated_at`),
 
   getMailState: db.prepare('SELECT v FROM mail_state WHERE k = ?'),
   setMailState: db.prepare(`INSERT INTO mail_state (k, v) VALUES (@k, @v)

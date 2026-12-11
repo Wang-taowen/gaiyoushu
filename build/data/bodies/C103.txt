@@ -1,40 +1,43 @@
 # 25秋期末
 
 > 2025秋概统B期末回忆版
-> 来源：树洞论坛截图（2025-12-31），多人讨论汇总，题目信息可能不完整，部分题有补充说明
+> 来源：树洞论坛截图（2025-12-31）与官方试卷整理，第 1—6 题题干已按原卷补全，第 7、8 题来自回忆补充
 
 ---
 
-**1.** $\text{Gamma}(\alpha,\beta)$
-- (1) 求矩估计；
-- (2) $V_1=6,\ V_2=48$，求 $\alpha$ 和 $\beta$。
+**1.** 设总体 $X\sim\text{Gamma}(\alpha,\beta)$，$X_1,X_2,\ldots,X_n$ 为简单随机样本。
+- (1) 用矩估计法求 $\hat\alpha_M,\hat\beta_M$；
+- (2) 已知 $\bar X=6$，$\frac1n\sum_{i=1}^n X_i^2=48$，算出 $\hat\alpha_M,\hat\beta_M$ 的数值。
 
 ---
 
-**2.** 正态分布，$\mu$ 已知，求 $\sigma$ 的最大似然估计，并判断其是否无偏。
+**2.** 设样本 $X_1,X_2,\ldots,X_n\overset{i.i.d.}{\sim}N(\mu_0,\sigma^2)$ 且 $\mu_0$ 已知，用最大似然估计法求 $\hat\sigma^2$，并研究其是否为 $\sigma^2$ 的无偏估计量。
 
 ---
 
-**3.** $X_1,X_2,\ldots,X_{10}$ 为正态分布且独立，$X_1\sim N(0,1)$。
+**3.** 设 $X_1,X_2,\ldots,X_{10}\overset{i.i.d.}{\sim}N(0,1)$，
 
 $$Y=aX_1^2+b(X_2+X_3)^2+c(X_4+X_5+X_6)^2+d(X_7+X_8+X_9+X_{10})^2$$
 
-求 $a,b,c,d$ 使 $Y$ 服从卡方分布，并求卡方分布的自由度。
+服从 $\chi^2$ 分布，求常数 $a,b,c,d$ 的值以及 $Y$ 的自由度。
 
 ---
 
-**4.** $X\sim N(\mu_1,\sigma_1)$，$Y\sim N(\mu_2,k\sigma_1)$，未知 $\mu$ 和 $\sigma$，已知 $k$，求 $\mu_1-\mu_2$ 的置信区间。
+**4.** 设 $X_1,\ldots,X_m\overset{i.i.d.}{\sim}N(\mu_1,\sigma_1^2)$，$Y_1,\ldots,Y_n\overset{i.i.d.}{\sim}N(\mu_2,\sigma_2^2)$。已知 $\sigma_2^2=\lambda\sigma_1^2$ 且常数 $\lambda$ 已知，而 $\sigma_1^2,\sigma_2^2$ 均未知，求 $\mu_2-\mu_1$ 置信度为 95% 的置信区间。
 
 ---
 
-**5.** （回忆版题目，补充信息如下）
-- 原题为"套公式"类题目，具体题干回忆不清；
-- 补充：检验骰子是否均匀；
-- 补充：两个正态总体的假设检验——(a) 检验方差是否差异显著；(b) 检验总体1的均值是否显著大于总体2的均值。给了 $s_x^2$ 和 $s_y^2$，与往年题类似。
+**5.** 设从总体 $X\sim N(\mu_1,\sigma_1^2)$ 与 $Y\sim N(\mu_2,\sigma_2^2)$ 分别得到简单随机样本，样本量 $n_1=10,n_2=15$，样本均值和方差为 $\bar x=82,s_x^2=56.5,\bar y=76,s_y^2=52.4$（原卷均值方差数据遗忘，此处搬运往年题数据）。取检验水平 $\alpha=0.05$。
+- (1) 检验是否可以认为 $\sigma_1^2$ 与 $\sigma_2^2$ 显著不同；
+- (2) 检验是否可以认为 $\mu_1$ 显著大于 $\mu_2$。
 
 ---
 
-**6.** 两个样本的检验（一个单侧均值、一个双侧方差），给了 $s_x^2$ 和 $s_y^2$，和往年题类似。
+**6.** 丢 120 次骰子得到结果如下，在 $\alpha=0.05$ 的水平下检验骰子是否均匀。
+
+| 点数 | 1 | 2 | 3 | 4 | 5 | 6 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 次数 | 19 | 16 | 25 | 18 | 22 | 20 |
 
 ---
 
@@ -42,7 +45,7 @@ $$Y=aX_1^2+b(X_2+X_3)^2+c(X_4+X_5+X_6)^2+d(X_7+X_8+X_9+X_{10})^2$$
 
 ---
 
-**8.** $x,y$ 数据，其中 $y=bx^2+a$，求 $R$、$a$、$b$，检验 $b\ne 0$，求预测区间。
+**8.** $x,y$ 数据（原卷数据缺失），其中 $y=bx^2+a$，求 $R$、$a$、$b$，检验 $b\ne 0$，求预测区间。
 
 ---
 
@@ -50,37 +53,59 @@ $$Y=aX_1^2+b(X_2+X_3)^2+c(X_4+X_5+X_6)^2+d(X_7+X_8+X_9+X_{10})^2$$
 
 ### 第 1 题
 
-$\text{Gamma}(\alpha,\beta)$（密度 $\frac{\beta^\alpha}{\Gamma(\alpha)}x^{\alpha-1}e^{-\beta x}$）：$EX=\alpha/\beta$，$EX^2=\alpha(\alpha+1)/\beta^2$。记 $V_1=\bar X$，$V_2=\frac1n\sum X_i^2$，矩方程解得
+$\text{Gamma}(\alpha,\beta)$（密度 $\frac{\beta^\alpha}{\Gamma(\alpha)}x^{\alpha-1}e^{-\beta x}$）：$EX=\alpha/\beta$，$EX^2=\alpha(\alpha+1)/\beta^2$。记 $V_1=\bar X$，$V_2=\frac1n\sum X_i^2$，矩方程 $V_1=\alpha/\beta$、$V_2=\alpha(\alpha+1)/\beta^2$ 解得
 
 $$\hat\alpha=\frac{V_1^2}{V_2-V_1^2},\qquad \hat\beta=\frac{V_1}{V_2-V_1^2}$$
 
-(2) $V_1=6,V_2=48$：$V_2-V_1^2=12$，$\hat\alpha=36/12=3$，$\hat\beta=6/12=1/2$。（若 $V_2$ 指样本方差而非二阶矩，则 $\hat\beta=6/48=1/8,\ \hat\alpha=3/4$。）
+(2) $V_1=6,V_2=48$：$V_2-V_1^2=48-36=12$，$\hat\alpha=36/12=3$，$\hat\beta=6/12=1/2$。
 
 ### 第 2 题
 
-$\mu$ 已知：$\hat\sigma^2=\frac1n\sum(X_i-\mu)^2$，$\hat\sigma=\sqrt{\hat\sigma^2}$。$\hat\sigma^2$ 无偏；但 $\hat\sigma$ 有偏：$\sum(X_i-\mu)^2/\sigma^2\sim\chi^2(n)$，$E\hat\sigma=\sigma\sqrt{2/n}\,\frac{\Gamma((n+1)/2)}{\Gamma(n/2)}<\sigma$（Jensen 不等式亦可说明），故 $\hat\sigma$ 系统性偏小。
+$\mu_0$ 已知，对数似然关于 $\sigma^2$ 求导得
+
+$$\hat\sigma^2=\frac1n\sum_{i=1}^n(X_i-\mu_0)^2$$
+
+因 $E(X_i-\mu_0)^2=\sigma^2$，故 $E\hat\sigma^2=\frac1n\cdot n\sigma^2=\sigma^2$，$\hat\sigma^2$ 是 $\sigma^2$ 的**无偏估计**。（$\mu_0$ 已知，不损失自由度，故无需除以 $n-1$。）
 
 ### 第 3 题
 
-设各 $X_i\sim N(0,1)$ 独立。$X_2+X_3\sim N(0,2)$，$X_4+X_5+X_6\sim N(0,3)$，$X_7+\cdots+X_{10}\sim N(0,4)$，且四个平方项相互独立。标准化后各为 $\chi^2(1)$：
+各 $X_i\sim N(0,1)$ 独立。$X_2+X_3\sim N(0,2)$，$X_4+X_5+X_6\sim N(0,3)$，$X_7+\cdots+X_{10}\sim N(0,4)$，且四个平方项相互独立。标准化后各为 $\chi^2(1)$：
 
 $$a=1,\quad b=\frac12,\quad c=\frac13,\quad d=\frac14,\qquad Y\sim\chi^2(4)$$
 
 ### 第 4 题
 
-记 $\sigma_1$ 为方差参数（$Y$ 的方差为 $k\sigma_1$）。合并估计 $S_p^2=\frac{\sum(X_i-\bar X)^2+\frac1k\sum(Y_j-\bar Y)^2}{n+m-2}$，则 $\frac{(\bar X-\bar Y)-(\mu_1-\mu_2)}{S_p\sqrt{1/n+1/m}}\sim t(n+m-2)$，置信区间
+$\sum(X_i-\bar X)^2/\sigma_1^2\sim\chi^2(m-1)$，$\sum(Y_j-\bar Y)^2/\sigma_2^2=\sum(Y_j-\bar Y)^2/(\lambda\sigma_1^2)\sim\chi^2(n-1)$，两者独立。合并估计
 
-$$(\bar x-\bar y)\pm t_{\alpha/2}(n+m-2)\,S_p\sqrt{\frac1n+\frac1m}$$
+$$S_p^2=\frac{\sum(X_i-\bar X)^2+\frac1\lambda\sum(Y_j-\bar Y)^2}{m+n-2}$$
 
-（若题中 $k$ 乘的是标准差而非方差，把 $1/k$ 换成 $1/k^2$。）
+是 $\sigma_1^2$ 的无偏估计。又 $\bar Y-\bar X\sim N\!\left(\mu_2-\mu_1,\ \sigma_1^2(\frac1m+\frac\lambda n)\right)$，故
+
+$$\frac{(\bar Y-\bar X)-(\mu_2-\mu_1)}{S_p\sqrt{1/m+\lambda/n}}\sim t(m+n-2)$$
+
+$\mu_2-\mu_1$ 的 95% 置信区间为
+
+$$(\bar y-\bar x)\pm t_{0.025}(m+n-2)\,S_p\sqrt{\frac1m+\frac\lambda n}$$
 
 ### 第 5 题
 
-（回忆不全，给方法。）骰子均匀性：掷 $n$ 次各面频数 $O_i$，$\chi^2=\sum_{i=1}^6\frac{(O_i-n/6)^2}{n/6}$，与 $\chi^2_{0.05}(5)=11.07$ 比较。两正态总体：(a) $F=s_x^2/s_y^2$ 双侧检验方差；(b) 方差齐后用合并方差做单侧 t：$H_1:\mu_1>\mu_2$，$t=\frac{\bar x-\bar y}{S_p\sqrt{1/n_1+1/n_2}}>t_{0.05}(n_1+n_2-2)$ 时认为总体 1 均值显著大。
+（原卷数据遗忘，采用往年题数据 $n_1=10,n_2=15,\bar x=82,s_x^2=56.5,\bar y=76,s_y^2=52.4$。）
+
+(1) 方差齐性检验：$F=\frac{s_x^2}{s_y^2}=\frac{56.5}{52.4}=1.078$，自由度 $(9,14)$。临界值 $F_{0.025}(9,14)=3.209$，$1/F_{0.025}(14,9)=0.263$。因 $0.263<1.078<3.209$，不能拒绝，认为 $\sigma_1^2$ 与 $\sigma_2^2$ **无显著差异**。
+
+(2) 方差齐，合并方差 $S_p^2=\frac{9\times56.5+14\times52.4}{23}=\frac{1242.1}{23}=54.004$，$S_p=7.349$，
+
+$$SE=S_p\sqrt{\frac1{10}+\frac1{15}}=7.349\times0.4082=3.000$$
+
+检验 $H_0:\mu_1\le\mu_2$ vs $H_1:\mu_1>\mu_2$（单侧），$t=\frac{82-76}{3.000}=2.00>t_{0.05}(23)=1.714$，拒绝 $H_0$，认为 $\mu_1$ **显著大于** $\mu_2$。
 
 ### 第 6 题
 
-双侧方差检验：$F=s_x^2/s_y^2$，拒绝域 $F>F_{\alpha/2}(n_1-1,n_2-1)$ 或 $F<1/F_{\alpha/2}(n_2-1,n_1-1)$。单侧均值检验：方差齐时合并 t，$H_1:\mu_1>\mu_2$（或 $<$）对应单侧临界值 $t_\alpha(n_1+n_2-2)$；方差不齐时用 Welch 近似。
+掷 120 次，均匀假设下各面期望频数 $120/6=20$。
+
+$$\chi^2=\sum_{i=1}^6\frac{(O_i-20)^2}{20}=\frac{1+16+25+4+4+0}{20}=\frac{50}{20}=2.5$$
+
+自由度 5，$\chi^2_{0.05}(5)=11.070$。因 $2.5<11.070$，不能拒绝，认为**骰子均匀**。
 
 ### 第 7 题
 

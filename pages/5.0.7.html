@@ -13,6 +13,30 @@
 </head>
 <body class="">
 <a class="skip-link" href="#main">跳到主要内容</a>
+<svg class="home-icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="home-icon-house" viewBox="0 0 24 24">
+    <path d="m3 11 9-7 9 7M5.5 9.5v10h13v-10M10 19.5V14h4v5.5"/>
+  </symbol>
+  <symbol id="home-icon-resource" viewBox="0 0 24 24">
+    <path d="M12 6.5C9.5 4.8 6.2 4.5 3 5.5v13c3.2-1 6.5-.7 9 1 2.5-1.7 5.8-2 9-1v-13c-3.2-1-6.5-.7-9 1Zm0 0v13"/>
+  </symbol>
+  <symbol id="home-icon-practice" viewBox="0 0 24 24">
+    <path d="M9 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/>
+    <rect x="9" y="3" width="6" height="4" rx="1"/>
+    <path d="m8.5 14 2.3 2.3 4.7-4.7"/>
+  </symbol>
+  <symbol id="home-icon-record" viewBox="0 0 24 24">
+    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+    <path d="M9 12h6m-6 4h6"/>
+  </symbol>
+  <symbol id="home-icon-extra" viewBox="0 0 24 24">
+    <path d="M14 4h6v6m0-6-9 9m7 0v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/>
+  </symbol>
+  <symbol id="home-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m20 20-3.5-3.5"/>
+  </symbol>
+</svg>
 <header class="site-header">
   <div class="container">
     <div class="header-top">
@@ -25,7 +49,7 @@
         <div class="search-mini">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <form action="../search.html" role="search">
-            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <input type="search" name="q" placeholder="检索知识点或章节" aria-label="站内检索">
             <kbd>/</kbd>
           </form>
         </div>
@@ -33,7 +57,7 @@
       </div>
     </div>
     <nav class="header-nav" aria-label="主导航">
-      <a href="../index.html" class="">首页</a><a href="../pages/1.0.0.html" class="m-locate">课程定位</a><a href="../pages/2.1.0.html" class="m-resource">资源学习</a><a href="../pages/3.1.0.html" class="m-practice">练习核对</a><a href="../pages/4.0.0.html" class="m-record">个人记录</a><a href="../pages/5.0.0.html" class="m-extra" aria-current="page">拓展资源</a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+      <a href="../index.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-house"/></svg>首页</a><a href="../pages/resources.html" class="m-resource"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-resource"/></svg>资源学习</a><a href="../pages/practice.html" class="m-practice"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-practice"/></svg>练习核对</a><a href="../pages/4.0.0.html" class="m-record"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-record"/></svg>个人记录</a><a href="../pages/5.0.0.html" class="m-extra" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-extra"/></svg>拓展资源</a><a href="../search.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-search"/></svg>检索</a>
     </nav>
   </div>
 </header>
@@ -41,12 +65,10 @@
 <div id="page-data" hidden data-page="5.0.7" data-title="Berkeley STAT 134 概率概念" data-module="拓展资源" data-chapter="公开课程"></div><div class="container">
   <div class="container">
   <section class="page-head m-extra">
-    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="5.0.0.html">拓展资源</a><span class="sep">/</span><a href="5.0.0.html">拓展资源列表</a><span class="sep">/</span><span class="here">Berkeley STAT 134 概率概念</span></nav>
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="5.0.0.html">拓展资源</a><span class="sep">/</span><a href="5.0.0.html">拓展资源列表</a><span class="sep">/</span><span class="here" aria-current="page">Berkeley STAT 134 概率概念</span></nav>
     <div class="page-head-top">
       <h1 class="page-title">Berkeley STAT 134 概率概念</h1>
-      <div class="page-actions">
-        <a class="btn btn-outline btn-sm back-btn" href="5.0.0.html">← 返回拓展资源列表</a>
-      </div>
+      <div class="page-actions"><a class="btn btn-outline btn-sm back-btn" href="5.0.0.html">← 返回拓展资源列表</a></div>
     </div>
     
     <div class="summary-panel">
@@ -62,8 +84,8 @@
   <div class="content-layout no-toc">
     <div>
       <article class="article-card">
-  <p class="article-sec-label"><span class="cn">拓展</span> LINK / C109 · CONTENT</p>
-  <div class="exam-notice"><span class="en-item"><b>外部资源</b> 开源 · 非本站内容</span><span class="sep">·</span><span class="en-item"><b>提示</b> 在新窗口打开</span><span class="en-tip">难度与效果为元组小组评估，仅供参考</span></div><div style="margin-bottom:22px"><a class="btn btn-primary" href="https://www.stat134.org/" target="_blank" rel="noopener">访问资源 ↗</a></div>
+  <p class="article-sec-label"><span class="cn">拓展</span></p>
+  <div class="exam-notice"><span class="en-item"><b>分类</b> 公开课程</span><span class="sep">·</span><span class="en-item"><b>难度</b> 课程同步</span></div><p><a class="btn btn-primary" href="https://www.stat134.org/" target="_blank" rel="noopener">打开外部资源 ↗</a></p>
   
   <div class="prose"><p>加州大学伯克利分校 STAT 134「Concepts of Probability」是 Adam Lucas 讲授的概率入门课，课程网站完整公开讲义、分节练习题与作业。讲义写得干净利落，是美国大学概率课的典型讲法。</p>
 <h2 id="cc109-1">内容简介</h2>
@@ -78,15 +100,11 @@
 <p><a class="ext-link" href="https://www.stat134.org/" target="_blank" rel="noopener">https://www.stat134.org/</a></p>
 <hr>
 <blockquote>说明：以上为站外开源资源，版权归授课教师与伯克利所有；难度与效果为元组小组结合课程要求的评估，仅供参考。</blockquote></div>
-  <div class="file-note">
-  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
-  内容文件 链接/C109_Berkeley STAT 134 概率概念.txt · 元数据 v1.0 · 更新 2026年12月7日
-</div>
-  <div class="content-actions"><button class="action-btn" type="button" data-fav="C109"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏与错因保存在服务器，仅本人可见</span></div>
+  <div class="content-actions"><button class="action-btn" type="button" data-fav="C109"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏后可在个人记录中找回</span></div>
 </article>
       <section class="related-card">
   <div class="related-head"><h3>相关条目</h3><a class="btn btn-ghost btn-sm" href="5.0.0.html">本章列表 →</a></div>
-  <div class="related-list"><a class="related-chip" href="2.1.3.html"><span class="id">C10</span><span>独立试验序列概型</span><span class="id">讲解</span></a><a class="related-chip" href="2.3.1.html"><span class="id">C13</span><span>期望、方差与切比雪夫不等式</span><span class="id">讲解</span></a></div>
+  <div class="related-list"><a class="related-chip" href="2.1.3.html"><span>独立试验序列概型</span><span class="id">讲解</span></a><a class="related-chip" href="2.3.1.html"><span>期望、方差与切比雪夫不等式</span><span class="id">讲解</span></a></div>
 </section><nav class="pager" aria-label="翻页"><a class="prev" href="5.0.6.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  MIT 6.041SC 概率系统分析</span></a><a class="next" href="5.0.8.html"><span class="pg-label">下一个 · NEXT</span><span class="pg-title"> → MIT 18.600 概率与随机变量</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">UC Berkeley STAT 134, A. Lucas (Fall 2023)</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">地址已核，正文随源网站变化</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期核查一次</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">UC Berkeley · 拓展资源</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年12月7日</span></div></div>
     </div>
     
@@ -104,13 +122,13 @@
         </div>
       </div>
       <div class="footer-col">
-        <h4>五个模块</h4>
+        <h4>站内导航</h4>
         <ul>
-          <li><a href="../pages/1.0.0.html">课程定位</a></li>
-          <li><a href="../pages/2.1.0.html">资源学习</a></li>
-          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/resources.html">资源学习</a></li>
+          <li><a href="../pages/practice.html">练习核对</a></li>
           <li><a href="../pages/4.0.0.html">个人记录</a></li>
           <li><a href="../pages/5.0.0.html">拓展资源</a></li>
+          <li><a href="../pages/1.0.0.html">网站使用帮助</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -128,9 +146,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="members">作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
       <span>元组 · 看见世界的不确定性</span>
-      <span class="ver">v1.0 · <span data-year>2026</span></span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
     </div>
   </div>
 </footer>

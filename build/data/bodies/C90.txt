@@ -127,7 +127,7 @@ $$Var(X)=\frac{1-p}{p^2}$$
 
 ### 第 5 题
 
-$$P(X^2\le t)=P(-\sqrt{t}\le X\le \sqrt{t})=\int_{-\sqrt{t}}^{\sqrt{t}}\frac{1}{\sqrt{2\pi}}e^{-\frac{x^2}{2}}dx=2\int_0^{\sqrt{t}}\frac{1}{\sqrt{2\pi}}e^{-\frac{x^2}{2}}dt$$
+$$P(X^2\le t)=P(-\sqrt{t}\le X\le \sqrt{t})=\int_{-\sqrt{t}}^{\sqrt{t}}\frac{1}{\sqrt{2\pi}}e^{-\frac{x^2}{2}}dx=2\int_0^{\sqrt{t}}\frac{1}{\sqrt{2\pi}}e^{-\frac{x^2}{2}}dx$$
 
 $$p_{X^2}(t)=\frac{1}{\sqrt{2\pi t}}e^{-\frac{t}{2}},\ \text{同理有}\ p_{Y^2}(t)=\frac{1}{\sqrt{2\pi t}}e^{-\frac{t}{2}}\ (t\ge 0)$$
 

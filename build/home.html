@@ -1,0 +1,271 @@
+<style>
+
+  .home-intro {
+    position: relative; isolation: isolate; overflow: hidden;
+    background: linear-gradient(110deg, #fffaf0, #f3f6ef 54%, #e5edf4);
+    border-bottom: 1px solid #d8dfdf;
+  }
+  .home-intro::before, .home-intro::after {
+    content: ""; position: absolute; pointer-events: none; z-index: -1;
+  }
+  .home-intro::before {
+    inset: 0 0 0 33%;
+    background-image:
+      linear-gradient(#5277911a 1px, transparent 1px),
+      linear-gradient(90deg, #5277911a 1px, transparent 1px),
+      radial-gradient(circle, #5277914d 1px, transparent 1.6px);
+    background-size: 30px 30px, 30px 30px, 30px 30px;
+    mask-image: linear-gradient(90deg, transparent, #000 60%);
+  }
+  .home-intro::after {
+    inset: -115px -82px -86px auto; width: min(65vw, 950px);
+    background:
+      radial-gradient(circle at 91% 33%, #bb7039 3px, transparent 4px),
+      radial-gradient(circle at 48% 63%, #4b7967 3px, transparent 4px),
+      radial-gradient(circle at 19% 78%, #526d9c 2px, transparent 3px),
+      radial-gradient(ellipse at 72% 47%, transparent 38%, #65869c50 38.4% 38.7%, transparent 39.2% 48%, #65869c35 48.4% 48.7%, transparent 49.2%),
+      radial-gradient(ellipse at 56% 51%, transparent 33%, #8a9f8050 33.4% 33.7%, transparent 34.2%);
+    transform: rotate(-12deg);
+  }
+  .home-intro .container {
+    display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 420px);
+    align-items: center; gap: 44px; padding-block: 54px 56px;
+  }
+  .home-intro .eyebrow { color: var(--navy); }
+  .home-intro h1 {
+    margin: 8px 0 5px; color: var(--navy-deep); font-family: var(--font-display);
+    font-size: clamp(34px, 4.7vw, 56px); line-height: 1.17;
+  }
+  .home-intro p { margin: 0; color: var(--ink-2); max-width: 41em; text-wrap: pretty; }
+  .home-search-card {
+    padding: 18px 19px 15px; border: 1px solid #cad8de; border-radius: 12px;
+    background: #fbfdfbed; box-shadow: 0 14px 30px -24px #24415f80;
+  }
+  .home-search label { display: block; margin-bottom: 6px; font-size: 14px; font-weight: 600; }
+  .home-search-field { display: flex; gap: 8px; }
+  .home-search-field input {
+    min-width: 0; flex: 1; padding: 8px 11px; background: var(--surface); color: var(--ink);
+    border: 1px solid var(--line-strong); border-radius: var(--radius-sm); font-size: 14px;
+  }
+  .home-search-field .btn { flex-shrink: 0; }
+  .home-start-link { display: inline-block; margin-top: 7px; color: var(--navy); font-size: 13px; }
+  .home-start-link:hover { text-decoration: underline; }
+
+  .home-resume { margin-top: 20px; }
+  .home-resume .continue-card { padding: 14px 20px; box-shadow: var(--shadow-1); }
+
+  .home-group { padding-top: 28px; }
+  .home-group h2, .home-support h2 {
+    margin: 0 0 12px; font-family: var(--font-display); font-size: 23px; line-height: 1.3;
+  }
+  .home-group .module-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+  .home-group .module-card {
+    isolation: isolate; padding: 19px 17px 17px 19px; border-radius: 10px;
+    background: linear-gradient(145deg, var(--mc-soft), var(--surface) 74%);
+    border-color: color-mix(in srgb, var(--mc) 25%, var(--line));
+  }
+  .home-group .module-card::after {
+    content: ""; position: absolute; z-index: -1; top: 0; right: 0;
+    width: 74px; height: 70px; opacity: 0.3; pointer-events: none;
+    background: var(--card-motif);
+    mask-image: linear-gradient(225deg, #000 30%, transparent 94%);
+  }
+  .home-group .m-resource { --card-motif: radial-gradient(circle, var(--mc) 1px, transparent 1.5px) 0 0 / 10px 10px; }
+  .home-group .m-practice { --card-motif: repeating-linear-gradient(135deg, transparent 0 8px, var(--mc) 8px 9px, transparent 9px 14px); }
+  .home-group .m-record { --card-motif: repeating-radial-gradient(circle at 90% 16%, transparent 0 9px, var(--mc) 10px 11px, transparent 12px 17px); }
+  .home-group .m-extra {
+    --card-motif: linear-gradient(var(--mc) 1px, transparent 1px) 0 0 / 13px 13px,
+      linear-gradient(90deg, var(--mc) 1px, transparent 1px) 0 0 / 13px 13px;
+  }
+  .home-group .module-card h3 { margin: 0; font-size: 21px; }
+  .home-group .module-card p { color: var(--ink-2); line-height: 1.65; }
+  .home-group .module-card .mc-link { margin-top: 11px; }
+  .task-heading { display: flex; align-items: center; gap: 9px; margin-bottom: 7px; }
+  .task-icon {
+    display: inline-grid; place-items: center; flex: 0 0 32px; height: 32px;
+    color: var(--mc); background: color-mix(in srgb, var(--mc) 11%, white); border-radius: 8px;
+  }
+  .home-icon {
+    display: block; width: 18px; height: 18px; flex-shrink: 0;
+    fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round;
+  }
+  .home-group .persona-grid { gap: 14px; }
+  .home-group .persona-card {
+    padding: 14px 18px; border-radius: 10px; border-left: 3px solid #6c8f7d;
+    background: linear-gradient(100deg, #ecf2e9, #fdfcf8 74%);
+  }
+  .home-group .persona-card:nth-child(2) {
+    border-left-color: #bd844f; background: linear-gradient(100deg, #f9eee2, #fdfcf8 74%);
+  }
+  .home-group .persona-card h3 { margin: 0 0 3px; font-size: 18px; }
+  .home-group .persona-card p { color: var(--ink-2); line-height: 1.65; }
+  .home-reference-links a { gap: 6px; padding-inline: 13px; }
+  .home-reference-links .home-icon { width: 15px; height: 15px; color: var(--navy); }
+
+  .home-support {
+    padding-block: 23px 28px; margin-top: 30px;
+    border-top: 1px solid var(--line);
+  }
+  .home-support h2 { font-size: 19px; }
+  .home-support p { margin: 12px 0 0; color: var(--ink-2); font-size: 13px; }
+
+  @media (max-width: 900px) {
+    .home-group .module-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  }
+  @media (max-width: 720px) {
+    .home-intro .container { grid-template-columns: 1fr; gap: 16px; padding-block: 25px 24px; }
+    .home-intro::before { inset-inline-start: 45%; }
+    .home-intro::after { width: 82%; opacity: 0.65; }
+    .home-search-card { padding: 12px 13px 10px; }
+    .home-intro p { font-size: 14px; }
+    .home-group { padding-top: 20px; }
+    .home-group h2 { font-size: 20px; }
+    .home-group .module-grid, .home-group .persona-grid { gap: 9px; }
+    .home-group .module-card { padding: 11px 11px 10px 13px; }
+    .home-group .module-card::after { width: 47px; height: 49px; opacity: 0.23; }
+    .home-group .module-card h3 { font-size: 18px; }
+    .task-heading { gap: 6px; }
+    .task-icon { flex-basis: 28px; height: 28px; }
+    .home-group .module-card p { font-size: 13px; }
+    .home-group .module-card .mc-link { margin-top: 7px; font-size: 12px; }
+  }
+
+  @media print {
+    .home-intro, .home-search-card, .home-group .module-card, .home-group .persona-card { background: #fff; }
+    .home-intro::before, .home-intro::after, .home-group .module-card::after { display: none; }
+  }
+</style>
+<!-- 首页正文 -->
+  <section class="home-intro" aria-labelledby="home-title">
+    <div class="container">
+      <div>
+        <span class="eyebrow">北京大学 · 2026 秋季</span>
+        <h1 id="home-title">概率统计（B）</h1>
+        <p>概有数按教材章节整理课件、讲解、练习和往年试题。做题卡住时，可以按知识点查讲解和同类题。</p>
+      </div>
+      <div class="home-search-card">
+        <form class="home-search" action="search.html" role="search" aria-label="课程内容检索">
+          <label for="home-search-query">查知识点或章节</label>
+          <div class="home-search-field">
+            <input id="home-search-query" type="search" name="q" placeholder="例如：条件概率、贝叶斯">
+            <button type="submit" class="btn btn-primary">检索</button>
+          </div>
+        </form>
+        <a class="home-start-link" href="pages/2.1.1.html">从第一章开始 <span aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-resume" aria-label="继续学习" hidden>
+    <div class="container">
+      <div class="continue-card">
+        <div class="cc-label">继续学习</div>
+        <div class="cc-body">
+          <div class="cc-title" id="home-continue-title">上次学习位置</div>
+          <div class="cc-desc" id="home-continue-desc"></div>
+        </div>
+        <div class="cc-action">
+          <a class="btn btn-primary btn-sm" id="home-continue-link" href="pages/2.1.1.html">继续学习</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-group container" aria-labelledby="home-tasks-title">
+    <h2 id="home-tasks-title">学习任务</h2>
+    <div class="module-grid">
+      <a class="module-card m-resource" href="pages/resources.html">
+        <div class="task-heading">
+          <span class="task-icon" aria-hidden="true">
+            <svg class="home-icon" viewBox="0 0 24 24" focusable="false"><use href="#home-icon-resource"/></svg>
+          </span>
+          <h3>资源学习</h3>
+        </div>
+        <p>按章节浏览课程讲解、课件和配图。</p>
+        <span class="mc-link">查看学习资料 <span class="arr" aria-hidden="true">→</span></span>
+      </a>
+      <a class="module-card m-practice" href="pages/practice.html">
+        <div class="task-heading">
+          <span class="task-icon" aria-hidden="true">
+            <svg class="home-icon" viewBox="0 0 24 24" focusable="false"><use href="#home-icon-practice"/></svg>
+          </span>
+          <h3>练习核对</h3>
+        </div>
+        <p>找同类题、例题和往年卷，做完再核对。</p>
+        <span class="mc-link">查看练习与试题 <span class="arr" aria-hidden="true">→</span></span>
+      </a>
+      <a class="module-card m-record" href="pages/4.0.0.html">
+        <div class="task-heading">
+          <span class="task-icon" aria-hidden="true">
+            <svg class="home-icon" viewBox="0 0 24 24" focusable="false"><use href="#home-icon-record"/></svg>
+          </span>
+          <h3>个人记录</h3>
+        </div>
+        <p>找回收藏、错因笔记和考前回访清单。</p>
+        <span class="mc-link">查看个人记录 <span class="arr" aria-hidden="true">→</span></span>
+      </a>
+      <a class="module-card m-extra" href="pages/5.0.0.html">
+        <div class="task-heading">
+          <span class="task-icon" aria-hidden="true">
+            <svg class="home-icon" viewBox="0 0 24 24" focusable="false"><use href="#home-icon-extra"/></svg>
+          </span>
+          <h3>拓展资源</h3>
+        </div>
+        <p>查开源教材、公开课程和互动工具。</p>
+        <span class="mc-link">浏览拓展资料 <span class="arr" aria-hidden="true">→</span></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="home-group container" aria-labelledby="home-paths-title">
+    <h2 id="home-paths-title">学习路径</h2>
+    <div class="persona-grid">
+      <a class="persona-card" href="pages/1.0.3.html">
+        <h3>先补基础 <span class="arr" aria-hidden="true">→</span></h3>
+        <p>先回顾排列组合和积分，再回到当前章节做同类题。</p>
+      </a>
+      <a class="persona-card" href="pages/1.0.4.html">
+        <h3>巩固已学内容 <span class="arr" aria-hidden="true">→</span></h3>
+        <p>从往年题和错因出发，回查公式和适用条件。</p>
+      </a>
+    </div>
+  </section>
+
+  <section class="home-group container" aria-labelledby="home-reference-title">
+    <h2 id="home-reference-title">常用课程资料</h2>
+    <div class="quick-links home-reference-links">
+      <a href="pages/2.0.3.html">
+        <svg class="home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M7 3h8l4 4v12a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/>
+          <path d="M15 3v4h4M9 12h6m-6 4h6"/>
+        </svg>
+        教材解析文本
+      </a>
+      <a href="pages/2.0.4.html">
+        <svg class="home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M18 5H6l7 7-7 7h12"/>
+        </svg>
+        公式汇编
+      </a>
+      <a href="pages/2.0.5.html">
+        <svg class="home-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="3" y="5" width="18" height="14" rx="2"/>
+          <path d="M3 10h18M9 10v9m6-9v9"/>
+        </svg>
+        教材附表
+      </a>
+    </div>
+  </section>
+
+  <section class="home-support container" aria-labelledby="home-help-title">
+    <div>
+      <h2 id="home-help-title">网站使用帮助</h2>
+      <div class="quick-links">
+        <a href="pages/1.0.1.html">网站能做什么</a>
+        <a href="pages/1.0.7.html">页面用词对照</a>
+        <a href="pages/1.0.9.html">网站使用说明（音频）</a>
+      </div>
+      <p>站内有 122 个页面、94 条内容、53 个术语及 10 份公开课件。</p>
+      <p>站内内容可离线浏览。服务端账号支持跨设备查看个人记录，离线演示记录保存在当前浏览器。往年题的解答来源和完整度见各试卷页。</p>
+    </div>
+  </section>

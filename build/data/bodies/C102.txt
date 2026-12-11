@@ -44,7 +44,7 @@ $$T=a\sum_{i=1}^n X_i+b\sum_{j=1}^m Y_j$$
 
 $$Y_i=\alpha_0+\alpha_1 x_i+\epsilon_i,\quad i=1,\cdots,n$$
 
-其中 $x_i\sim N(0,\sigma^2)$ 相互独立。给定 $n=50$ 个服从同分布的样本 $(x_i,y_i)$，已经求出如下的量：
+其中 $\epsilon_i\sim N(0,\sigma^2)$ 相互独立。给定 $n=50$ 个服从同分布的样本 $(x_i,y_i)$，已经求出如下的量：
 
 $$\sum_{i=1}^n x_i=3300,\quad \sum_{i=1}^n x_i^2=237800,\quad \sum_{i=1}^n x_iy_i=31000,\quad \sum_{i=1}^n y_i=500,\quad \sum_{i=1}^n y_i^2=5500$$
 

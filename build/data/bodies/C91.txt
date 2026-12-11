@@ -24,7 +24,7 @@
 
 ---
 
-**6. (20分)** 设有 $n$ 个指数分布随机变量 $X_i$，$X_i\sim \text{Exp}(\lambda)$，$i=1,2,\ldots,n$，试求其最大值、最小值的期望。
+**6. (20分)** 设有 $n$ 个指数分布随机变量 $X_i$，$X_i\sim \text{Exp}(\lambda)$，$i=1,2,\ldots,n$，且相互独立，试求其最大值、最小值的期望。
 
 ---
 
@@ -93,6 +93,8 @@ $$P(U\le u)=P(T\ge -2\ln u)=e^{\ln u}=u$$
 所以 $U\sim U(0,1)$，密度 $p_U(u)=1\ (0<u<1)$，其余为 0。
 
 ### 第 6 题
+
+（原手写卷未注明独立性，按 $X_i$ 相互独立计算。）
 
 最小值：$P(\min>t)=\prod_i P(X_i>t)=e^{-n\lambda t}$，故 $\min\sim \text{Exp}(n\lambda)$，$E[\min]=\dfrac{1}{n\lambda}$。
 

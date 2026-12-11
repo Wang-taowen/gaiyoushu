@@ -13,6 +13,30 @@
 </head>
 <body class="">
 <a class="skip-link" href="#main">跳到主要内容</a>
+<svg class="home-icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="home-icon-house" viewBox="0 0 24 24">
+    <path d="m3 11 9-7 9 7M5.5 9.5v10h13v-10M10 19.5V14h4v5.5"/>
+  </symbol>
+  <symbol id="home-icon-resource" viewBox="0 0 24 24">
+    <path d="M12 6.5C9.5 4.8 6.2 4.5 3 5.5v13c3.2-1 6.5-.7 9 1 2.5-1.7 5.8-2 9-1v-13c-3.2-1-6.5-.7-9 1Zm0 0v13"/>
+  </symbol>
+  <symbol id="home-icon-practice" viewBox="0 0 24 24">
+    <path d="M9 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/>
+    <rect x="9" y="3" width="6" height="4" rx="1"/>
+    <path d="m8.5 14 2.3 2.3 4.7-4.7"/>
+  </symbol>
+  <symbol id="home-icon-record" viewBox="0 0 24 24">
+    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+    <path d="M9 12h6m-6 4h6"/>
+  </symbol>
+  <symbol id="home-icon-extra" viewBox="0 0 24 24">
+    <path d="M14 4h6v6m0-6-9 9m7 0v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/>
+  </symbol>
+  <symbol id="home-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m20 20-3.5-3.5"/>
+  </symbol>
+</svg>
 <header class="site-header">
   <div class="container">
     <div class="header-top">
@@ -25,7 +49,7 @@
         <div class="search-mini">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <form action="../search.html" role="search">
-            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <input type="search" name="q" placeholder="检索知识点或章节" aria-label="站内检索">
             <kbd>/</kbd>
           </form>
         </div>
@@ -33,7 +57,7 @@
       </div>
     </div>
     <nav class="header-nav" aria-label="主导航">
-      <a href="../index.html" class="">首页</a><a href="../pages/1.0.0.html" class="m-locate">课程定位</a><a href="../pages/2.1.0.html" class="m-resource" aria-current="page">资源学习</a><a href="../pages/3.1.0.html" class="m-practice">练习核对</a><a href="../pages/4.0.0.html" class="m-record">个人记录</a><a href="../pages/5.0.0.html" class="m-extra">拓展资源</a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+      <a href="../index.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-house"/></svg>首页</a><a href="../pages/resources.html" class="m-resource" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-resource"/></svg>资源学习</a><a href="../pages/practice.html" class="m-practice"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-practice"/></svg>练习核对</a><a href="../pages/4.0.0.html" class="m-record"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-record"/></svg>个人记录</a><a href="../pages/5.0.0.html" class="m-extra"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-extra"/></svg>拓展资源</a><a href="../search.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-search"/></svg>检索</a>
     </nav>
   </div>
 </header>
@@ -41,12 +65,10 @@
 <div id="page-data" hidden data-page="2.1.6" data-title="第一章随机事件与概率课件" data-module="资源学习" data-chapter="第一章"></div><div class="container">
   <div class="container">
   <section class="page-head m-resource">
-    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="2.1.0.html">资源学习</a><span class="sep">/</span><a href="2.1.0.html">第一章列表</a><span class="sep">/</span><span class="here">第一章随机事件与概率课件</span></nav>
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="resources.html">资源学习</a><span class="sep">/</span><a href="2.1.0.html">第一章</a><span class="sep">/</span><span class="here" aria-current="page">第一章随机事件与概率课件</span></nav>
     <div class="page-head-top">
       <h1 class="page-title">第一章随机事件与概率课件</h1>
-      <div class="page-actions">
-        <a class="btn btn-outline btn-sm back-btn" href="2.1.0.html">← 返回第一章列表</a>
-      </div>
+      <div class="page-actions"><a class="btn btn-outline btn-sm back-btn" href="2.1.0.html">← 返回第一章学习资料</a><a class="btn btn-ghost btn-sm" href="1.0.5.html">资料来源与适用范围</a></div>
     </div>
     
     <div class="summary-panel">
@@ -55,16 +77,16 @@
     <p class="sp-text">2026年秋季公开课件第一章，目录从随机事件讲到独立试验序列概型。</p>
     <div class="sp-terms"><a class="term-chip" href="../search.html?q=%E9%9A%8F%E6%9C%BA%E4%BA%8B%E4%BB%B6">随机事件</a></div>
   </div>
-  <aside class="summary-side"><div class="meta-row"><span class="k">知识点</span><span class="v">随机事件</span></div><div class="meta-row"><span class="k">适用对象</span><span class="v">全体修课学生</span></div><div class="meta-row"><span class="k">难度</span><span class="v">课程同步</span></div><div class="meta-row"><span class="k">责任者</span><span class="v">李东风、邓明华</span></div><div class="meta-row"><span class="k">更新</span><span class="v">2026年11月9日</span></div></aside>
+  <aside class="summary-side"><div class="meta-row"><span class="k">知识点</span><span class="v">随机事件、样本空间、古典概型、条件概率、全概公式、逆概公式、独立试验序列概型</span></div><div class="meta-row"><span class="k">适用对象</span><span class="v">全体修课学生</span></div><div class="meta-row"><span class="k">难度</span><span class="v">课程同步</span></div><div class="meta-row"><span class="k">责任者</span><span class="v">李东风、邓明华</span></div><div class="meta-row"><span class="k">更新</span><span class="v">2026年11月9日</span></div></aside>
 </div>
   </section>
 </div>
-  <div class="content-layout no-toc">
+  <div class="content-layout">
     <div>
       <article class="article-card">
-  <p class="article-sec-label"><span class="cn">课件</span> DECK / C62 · CONTENT</p>
+  <p class="article-sec-label"><span class="cn">课件</span></p>
   <div class="exam-notice"><span class="en-item"><b>讲次</b> Lecture1</span><span class="sep">·</span><span class="en-item"><b>幻灯片</b> 102 页</span><span class="sep">·</span><span class="en-item"><b>来源</b> 2026 年秋季公开课件（李东风、邓明华）</span><span class="en-tip">按 Slide 编号排列</span></div>
-  
+  <details class="article-index mobile-toc"><summary>课件小节目录</summary><ol><li><a href="#slide-1">概率统计B</a></li><li><a href="#slide-4">随机事件与概率</a></li><li><a href="#slide-6">概率</a></li><li><a href="#slide-7">频数</a></li><li><a href="#slide-8">概率的频率定义</a></li><li><a href="#slide-9">定义简述：频率具有稳定性的事件叫做随机事件，频率的稳定值叫</a></li><li><a href="#slide-10">概率的主观定义</a></li><li><a href="#slide-12">古典概型</a></li><li><a href="#slide-13">例2.1</a></li><li><a href="#slide-14">例2.2</a></li><li><a href="#slide-15">共10 个可能结果，且发生的机会相同，互斥，除此之外无其它可</a></li><li><a href="#slide-16">等概完备事件组</a></li><li><a href="#slide-18">例2.2（续）</a></li><li><a href="#slide-19">例2.3</a></li><li><a href="#slide-20">例2.4</a></li><li><a href="#slide-21">例2.5：无放回抽样</a></li><li><a href="#slide-22">定理2.1</a></li><li><a href="#slide-24">事件的包含与相等</a></li><li><a href="#slide-25">事件的并与交</a></li><li><a href="#slide-26">对立事件</a></li><li><a href="#slide-27">事件的差</a></li><li><a href="#slide-28">事件的运算规律</a></li><li><a href="#slide-29">交：</a></li><li><a href="#slide-30">分配律：</a></li><li><a href="#slide-31">事件的互不相容性</a></li><li><a href="#slide-32">概率的加法公式(1)</a></li><li><a href="#slide-34">概率的加法公式(2)</a></li><li><a href="#slide-35">例3.1</a></li><li><a href="#slide-36">无穷个事件的并和交</a></li><li><a href="#slide-37">概率的完全可加性</a></li><li><a href="#slide-39">集合</a></li><li><a href="#slide-40">集合的例子</a></li><li><a href="#slide-41">集合的关系</a></li><li><a href="#slide-42">集合的运算</a></li><li><a href="#slide-43">集合并的运算规则</a></li><li><a href="#slide-44">集合交的运算规则</a></li><li><a href="#slide-45">并与交的分配律</a></li><li><a href="#slide-46">并、交、余的对偶律</a></li><li><a href="#slide-47">事件与集合的关系</a></li><li><a href="#slide-48">例4.6</a></li><li><a href="#slide-49">概率的公理化定义介绍</a></li><li><a href="#slide-52">σ 代数的性质</a></li><li><a href="#slide-53">概率的性质</a></li><li><a href="#slide-56">条件概率</a></li><li><a href="#slide-58">例5.2</a></li><li><a href="#slide-59">乘法公式</a></li><li><a href="#slide-61">独立性</a></li><li><a href="#slide-62">独立性的直观解释</a></li><li><a href="#slide-63">例5.4</a></li><li><a href="#slide-64">另解：</a></li><li><a href="#slide-65">对立事件与独立</a></li><li><a href="#slide-66">多个事件相互独立</a></li><li><a href="#slide-67">例5.5</a></li><li><a href="#slide-68">例5.6</a></li><li><a href="#slide-70">例6.1</a></li><li><a href="#slide-71">全概公式</a></li><li><a href="#slide-73">例6.2</a></li><li><a href="#slide-77">例6.3（赌徒输光问题）</a></li><li><a href="#slide-79">由（6.3）</a></li><li><a href="#slide-82">甲输光的概率</a></li><li><a href="#slide-83">例6.4（敏感问题的调查）</a></li><li><a href="#slide-86">例6.5（发报与接收）</a></li><li><a href="#slide-88">逆概公式</a></li><li><a href="#slide-89">例6.6（艾滋病检测）</a></li><li><a href="#slide-92">独立试验序列概型：例7.1</a></li><li><a href="#slide-94">例7.2</a></li><li><a href="#slide-95">独立试验序列概型</a></li><li><a href="#slide-97">例7.3</a></li><li><a href="#slide-98">成功k 次概率近似公式一</a></li><li><a href="#slide-99">成功k 次概率近似公式二</a></li><li><a href="#slide-100">例7.4</a></li><li><a href="#slide-101">例7.5（自由随机游动）</a></li><li><a href="#slide-102">设x 表示向右移动的次数，y 表示向左移动的次数，则</a></li></ol></details>
   <div class="prose"><div class="slide-sep" id="slide-1"><span class="no">SLIDE 001</span><span class="line"></span></div><pre class="slide-pre">概率统计B
        第一章随机事件与概率
 
@@ -1295,18 +1317,14 @@
      =C n 2 p  2 q  2
 
    易见K ≤0 时也成立。</pre></div>
-  <div class="file-note">
-  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
-  内容文件 课件/C62_第一章随机事件与概率课件.txt · 元数据 v1.0 · 更新 2026年11月9日
-</div>
-  <div class="content-actions"><button class="action-btn" type="button" data-fav="C62"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏与错因保存在服务器，仅本人可见</span></div>
+  <div class="content-actions"><button class="action-btn" type="button" data-fav="C62"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏后可在个人记录中找回</span></div>
 </article>
-      <a class="chapter-banner" href="3.1.0.html"><span class="bn-label">本章练习</span><span class="bn-text">读完第一章的材料，到练习核对里先做后对，解析末尾回链讲解编号。</span><span class="bn-arrow">3.1.0 →</span></a><section class="related-card">
+      <section class="related-card">
   <div class="related-head"><h3>相关条目</h3><a class="btn btn-ghost btn-sm" href="2.1.0.html">本章列表 →</a></div>
-  <div class="related-list"><p class="related-empty">本页暂无关联条目。可返回本章列表或使用检索继续查找。</p></div>
-</section><nav class="pager" aria-label="翻页"><a class="prev" href="2.1.5.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  逆概公式口语讲解</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
+  <div class="related-list"><p class="related-empty">本页暂无关联条目。可使用检索继续查找。</p></div>
+</section><a class="chapter-banner" href="3.1.0.html"><span class="bn-label">本章练习</span><span class="bn-text">读完第一章的材料，到练习核对里先做后对，解析末尾可返回对应讲解。</span><span class="bn-arrow" aria-hidden="true">→</span></a><nav class="pager" aria-label="翻页"><a class="prev" href="2.1.5.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  逆概公式口语讲解</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
     </div>
-    
+    <aside class="toc-aside" aria-label="课件小节目录"><h4>课件小节目录</h4><ol><li><a href="#slide-1">概率统计B</a></li><li><a href="#slide-4">随机事件与概率</a></li><li><a href="#slide-6">概率</a></li><li><a href="#slide-7">频数</a></li><li><a href="#slide-8">概率的频率定义</a></li><li><a href="#slide-9">定义简述：频率具有稳定性的事件叫做随机事件，频率的稳定值叫</a></li><li><a href="#slide-10">概率的主观定义</a></li><li><a href="#slide-12">古典概型</a></li><li><a href="#slide-13">例2.1</a></li><li><a href="#slide-14">例2.2</a></li><li><a href="#slide-15">共10 个可能结果，且发生的机会相同，互斥，除此之外无其它可</a></li><li><a href="#slide-16">等概完备事件组</a></li><li><a href="#slide-18">例2.2（续）</a></li><li><a href="#slide-19">例2.3</a></li><li><a href="#slide-20">例2.4</a></li><li><a href="#slide-21">例2.5：无放回抽样</a></li><li><a href="#slide-22">定理2.1</a></li><li><a href="#slide-24">事件的包含与相等</a></li><li><a href="#slide-25">事件的并与交</a></li><li><a href="#slide-26">对立事件</a></li><li><a href="#slide-27">事件的差</a></li><li><a href="#slide-28">事件的运算规律</a></li><li><a href="#slide-29">交：</a></li><li><a href="#slide-30">分配律：</a></li><li><a href="#slide-31">事件的互不相容性</a></li><li><a href="#slide-32">概率的加法公式(1)</a></li><li><a href="#slide-34">概率的加法公式(2)</a></li><li><a href="#slide-35">例3.1</a></li><li><a href="#slide-36">无穷个事件的并和交</a></li><li><a href="#slide-37">概率的完全可加性</a></li><li><a href="#slide-39">集合</a></li><li><a href="#slide-40">集合的例子</a></li><li><a href="#slide-41">集合的关系</a></li><li><a href="#slide-42">集合的运算</a></li><li><a href="#slide-43">集合并的运算规则</a></li><li><a href="#slide-44">集合交的运算规则</a></li><li><a href="#slide-45">并与交的分配律</a></li><li><a href="#slide-46">并、交、余的对偶律</a></li><li><a href="#slide-47">事件与集合的关系</a></li><li><a href="#slide-48">例4.6</a></li><li><a href="#slide-49">概率的公理化定义介绍</a></li><li><a href="#slide-52">σ 代数的性质</a></li><li><a href="#slide-53">概率的性质</a></li><li><a href="#slide-56">条件概率</a></li><li><a href="#slide-58">例5.2</a></li><li><a href="#slide-59">乘法公式</a></li><li><a href="#slide-61">独立性</a></li><li><a href="#slide-62">独立性的直观解释</a></li><li><a href="#slide-63">例5.4</a></li><li><a href="#slide-64">另解：</a></li><li><a href="#slide-65">对立事件与独立</a></li><li><a href="#slide-66">多个事件相互独立</a></li><li><a href="#slide-67">例5.5</a></li><li><a href="#slide-68">例5.6</a></li><li><a href="#slide-70">例6.1</a></li><li><a href="#slide-71">全概公式</a></li><li><a href="#slide-73">例6.2</a></li><li><a href="#slide-77">例6.3（赌徒输光问题）</a></li><li><a href="#slide-79">由（6.3）</a></li><li><a href="#slide-82">甲输光的概率</a></li><li><a href="#slide-83">例6.4（敏感问题的调查）</a></li><li><a href="#slide-86">例6.5（发报与接收）</a></li><li><a href="#slide-88">逆概公式</a></li><li><a href="#slide-89">例6.6（艾滋病检测）</a></li><li><a href="#slide-92">独立试验序列概型：例7.1</a></li><li><a href="#slide-94">例7.2</a></li><li><a href="#slide-95">独立试验序列概型</a></li><li><a href="#slide-97">例7.3</a></li><li><a href="#slide-98">成功k 次概率近似公式一</a></li><li><a href="#slide-99">成功k 次概率近似公式二</a></li><li><a href="#slide-100">例7.4</a></li><li><a href="#slide-101">例7.5（自由随机游动）</a></li><li><a href="#slide-102">设x 表示向右移动的次数，y 表示向左移动的次数，则</a></li></ol></aside>
   </div>
 </div>
 </main>
@@ -1321,13 +1339,13 @@
         </div>
       </div>
       <div class="footer-col">
-        <h4>五个模块</h4>
+        <h4>站内导航</h4>
         <ul>
-          <li><a href="../pages/1.0.0.html">课程定位</a></li>
-          <li><a href="../pages/2.1.0.html">资源学习</a></li>
-          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/resources.html">资源学习</a></li>
+          <li><a href="../pages/practice.html">练习核对</a></li>
           <li><a href="../pages/4.0.0.html">个人记录</a></li>
           <li><a href="../pages/5.0.0.html">拓展资源</a></li>
+          <li><a href="../pages/1.0.0.html">网站使用帮助</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -1345,9 +1363,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="members">作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
       <span>元组 · 看见世界的不确定性</span>
-      <span class="ver">v1.0 · <span data-year>2026</span></span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
     </div>
   </div>
 </footer>

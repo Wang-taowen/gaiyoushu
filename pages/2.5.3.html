@@ -13,6 +13,30 @@
 </head>
 <body class="">
 <a class="skip-link" href="#main">跳到主要内容</a>
+<svg class="home-icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="home-icon-house" viewBox="0 0 24 24">
+    <path d="m3 11 9-7 9 7M5.5 9.5v10h13v-10M10 19.5V14h4v5.5"/>
+  </symbol>
+  <symbol id="home-icon-resource" viewBox="0 0 24 24">
+    <path d="M12 6.5C9.5 4.8 6.2 4.5 3 5.5v13c3.2-1 6.5-.7 9 1 2.5-1.7 5.8-2 9-1v-13c-3.2-1-6.5-.7-9 1Zm0 0v13"/>
+  </symbol>
+  <symbol id="home-icon-practice" viewBox="0 0 24 24">
+    <path d="M9 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/>
+    <rect x="9" y="3" width="6" height="4" rx="1"/>
+    <path d="m8.5 14 2.3 2.3 4.7-4.7"/>
+  </symbol>
+  <symbol id="home-icon-record" viewBox="0 0 24 24">
+    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+    <path d="M9 12h6m-6 4h6"/>
+  </symbol>
+  <symbol id="home-icon-extra" viewBox="0 0 24 24">
+    <path d="M14 4h6v6m0-6-9 9m7 0v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/>
+  </symbol>
+  <symbol id="home-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m20 20-3.5-3.5"/>
+  </symbol>
+</svg>
 <header class="site-header">
   <div class="container">
     <div class="header-top">
@@ -25,7 +49,7 @@
         <div class="search-mini">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <form action="../search.html" role="search">
-            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <input type="search" name="q" placeholder="检索知识点或章节" aria-label="站内检索">
             <kbd>/</kbd>
           </form>
         </div>
@@ -33,7 +57,7 @@
       </div>
     </div>
     <nav class="header-nav" aria-label="主导航">
-      <a href="../index.html" class="">首页</a><a href="../pages/1.0.0.html" class="m-locate">课程定位</a><a href="../pages/2.1.0.html" class="m-resource" aria-current="page">资源学习</a><a href="../pages/3.1.0.html" class="m-practice">练习核对</a><a href="../pages/4.0.0.html" class="m-record">个人记录</a><a href="../pages/5.0.0.html" class="m-extra">拓展资源</a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+      <a href="../index.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-house"/></svg>首页</a><a href="../pages/resources.html" class="m-resource" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-resource"/></svg>资源学习</a><a href="../pages/practice.html" class="m-practice"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-practice"/></svg>练习核对</a><a href="../pages/4.0.0.html" class="m-record"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-record"/></svg>个人记录</a><a href="../pages/5.0.0.html" class="m-extra"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-extra"/></svg>拓展资源</a><a href="../search.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-search"/></svg>检索</a>
     </nav>
   </div>
 </header>
@@ -41,12 +65,10 @@
 <div id="page-data" hidden data-page="2.5.3" data-title="第五章统计估值课件" data-module="资源学习" data-chapter="第五章"></div><div class="container">
   <div class="container">
   <section class="page-head m-resource">
-    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="2.1.0.html">资源学习</a><span class="sep">/</span><a href="2.5.0.html">第五章列表</a><span class="sep">/</span><span class="here">第五章统计估值课件</span></nav>
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="resources.html">资源学习</a><span class="sep">/</span><a href="2.5.0.html">第五章</a><span class="sep">/</span><span class="here" aria-current="page">第五章统计估值课件</span></nav>
     <div class="page-head-top">
       <h1 class="page-title">第五章统计估值课件</h1>
-      <div class="page-actions">
-        <a class="btn btn-outline btn-sm back-btn" href="2.5.0.html">← 返回第五章列表</a>
-      </div>
+      <div class="page-actions"><a class="btn btn-outline btn-sm back-btn" href="2.5.0.html">← 返回第五章学习资料</a><a class="btn btn-ghost btn-sm" href="1.0.5.html">资料来源与适用范围</a></div>
     </div>
     
     <div class="summary-panel">
@@ -55,16 +77,16 @@
     <p class="sp-text">2026年秋季公开课件第五章，包括估计和置信区间。</p>
     <div class="sp-terms"><a class="term-chip" href="../search.html?q=%E7%BB%9F%E8%AE%A1%E4%BC%B0%E5%80%BC">统计估值</a></div>
   </div>
-  <aside class="summary-side"><div class="meta-row"><span class="k">知识点</span><span class="v">统计估值</span></div><div class="meta-row"><span class="k">适用对象</span><span class="v">全体修课学生</span></div><div class="meta-row"><span class="k">难度</span><span class="v">课程同步</span></div><div class="meta-row"><span class="k">责任者</span><span class="v">李东风、邓明华</span></div><div class="meta-row"><span class="k">更新</span><span class="v">2026年11月9日</span></div></aside>
+  <aside class="summary-side"><div class="meta-row"><span class="k">知识点</span><span class="v">统计估值、抽样分布、最大似然估计、矩估计、区间估计</span></div><div class="meta-row"><span class="k">适用对象</span><span class="v">全体修课学生</span></div><div class="meta-row"><span class="k">难度</span><span class="v">课程同步</span></div><div class="meta-row"><span class="k">责任者</span><span class="v">李东风、邓明华</span></div><div class="meta-row"><span class="k">更新</span><span class="v">2026年11月9日</span></div></aside>
 </div>
   </section>
 </div>
-  <div class="content-layout no-toc">
+  <div class="content-layout">
     <div>
       <article class="article-card">
-  <p class="article-sec-label"><span class="cn">课件</span> DECK / C67 · CONTENT</p>
+  <p class="article-sec-label"><span class="cn">课件</span></p>
   <div class="exam-notice"><span class="en-item"><b>讲次</b> Lecture5</span><span class="sep">·</span><span class="en-item"><b>幻灯片</b> 115 页</span><span class="sep">·</span><span class="en-item"><b>来源</b> 2026 年秋季公开课件（李东风、邓明华）</span><span class="en-tip">按 Slide 编号排列</span></div>
-  
+  <details class="article-index mobile-toc"><summary>课件小节目录</summary><ol><li><a href="#slide-1">概率统计B</a></li><li><a href="#slide-4">随机变量模型与数据</a></li><li><a href="#slide-5">例1.1</a></li><li><a href="#slide-6">例1.2</a></li><li><a href="#slide-7">随机抽样法</a></li><li><a href="#slide-8">总体</a></li><li><a href="#slide-9">样本</a></li><li><a href="#slide-10">样本的代表性</a></li><li><a href="#slide-11">总体与样本的数学模型</a></li><li><a href="#slide-13">经验分布函数</a></li><li><a href="#slide-14">次序统计量</a></li><li><a href="#slide-15">经验分布函数的阶梯函数表示</a></li><li><a href="#slide-16">经验分布函数的(强) 相合性</a></li><li><a href="#slide-17">经验分布函数的一致强相合性</a></li><li><a href="#slide-18">分位数估计</a></li><li><a href="#slide-20">例2.1</a></li><li><a href="#slide-21">样本值从小到大排列得</a></li><li><a href="#slide-22">经验分布函数图：</a></li><li><a href="#slide-23">中位数估计：用次序统计量中间一个（奇数个时）或中间两个的平</a></li><li><a href="#slide-24">分布密度估计</a></li><li><a href="#slide-25">直方图法</a></li><li><a href="#slide-26">直方图估计的理论依据</a></li><li><a href="#slide-29">作直方图步骤</a></li><li><a href="#slide-30">m 的取法：n 小的时候m 也较小，n 很大时m 可以随之增大也可</a></li><li><a href="#slide-31">步骤二、决定了分点后，用唱票的方法数出样本值落入第i 组</a></li><li><a href="#slide-32">例2.2</a></li><li><a href="#slide-33">直方图估计的相合性</a></li><li><a href="#slide-34">Rosenblatt 估计</a></li><li><a href="#slide-36">核密度估计</a></li><li><a href="#slide-37">常用核函数</a></li><li><a href="#slide-38">核估计的相合性</a></li><li><a href="#slide-39">最近邻估计</a></li><li><a href="#slide-40">最近邻估计的相合性</a></li><li><a href="#slide-42">参数方法与非参数方法</a></li><li><a href="#slide-43">参数估计问题</a></li><li><a href="#slide-44">似然函数</a></li><li><a href="#slide-45">最大似然估计</a></li><li><a href="#slide-46">最大似然估计直观解释例子</a></li><li><a href="#slide-47">两人射击结果用随机变量X 表示：</a></li><li><a href="#slide-48">最大似然估计直观解释例子II</a></li><li><a href="#slide-49">样本值固定后，取不同参数值的似然函数大小代表该种参数下观测</a></li><li><a href="#slide-50">最大似然估计求法</a></li><li><a href="#slide-51">最大似然估计的优良性</a></li><li><a href="#slide-52">指数分布参数的最大似然估计</a></li><li><a href="#slide-53">例3.1</a></li><li><a href="#slide-54">正态分布参数的最大似然估计</a></li><li><a href="#slide-55">似然方程组为</a></li><li><a href="#slide-56">威布尔分布参数的最大似然估计</a></li><li><a href="#slide-58">代入(3.2a) 可得</a></li><li><a href="#slide-59">例3.2</a></li><li><a href="#slide-60">均匀分布参数的最大似然估计</a></li><li><a href="#slide-63">数字特征的估计</a></li><li><a href="#slide-64">期望的点估计</a></li><li><a href="#slide-65">统计量和抽样分布</a></li><li><a href="#slide-66">样本平均值的无偏性</a></li><li><a href="#slide-67">有效性</a></li><li><a href="#slide-68">定理4.2 设X 的期望、方差都存在，则</a></li><li><a href="#slide-69">说明</a></li><li><a href="#slide-70">关于估计的优良性</a></li><li><a href="#slide-71">无偏性</a></li><li><a href="#slide-73">最小方差无偏估计</a></li><li><a href="#slide-74">相合性</a></li><li><a href="#slide-75">方差的点估计</a></li><li><a href="#slide-76">样本方差的无偏性</a></li><li><a href="#slide-77">于是</a></li><li><a href="#slide-79">矩估计法</a></li><li><a href="#slide-82">例4.2</a></li><li><a href="#slide-84">例4.3</a></li><li><a href="#slide-85">例4.4</a></li><li><a href="#slide-88">置信区间</a></li><li><a href="#slide-89">方差已知时期望的置信区间</a></li><li><a href="#slide-91">即随机区间</a></li><li><a href="#slide-92">例5.1</a></li><li><a href="#slide-94">非正态分布的情形</a></li><li><a href="#slide-95">方差未知时均值的置信区间</a></li><li><a href="#slide-96">t 分布</a></li><li><a href="#slide-97">T 分布推导思路(I)</a></li><li><a href="#slide-98">T 分布推导思路(II)</a></li><li><a href="#slide-99">T 分布推导思路(III)</a></li><li><a href="#slide-100">t(n) 密度为偶函数，形状与标准正态分布类似，但两个尾部比正态</a></li><li><a href="#slide-101">方差未知时期望的区间估计</a></li><li><a href="#slide-102">例5.2</a></li><li><a href="#slide-103">µ 的置信区间为</a></li><li><a href="#slide-104">例5.3</a></li><li><a href="#slide-106">方差未知时求期望置信区间的步骤</a></li><li><a href="#slide-108">方差的置信区间</a></li><li><a href="#slide-109">正态分布总体方差的置信区间</a></li><li><a href="#slide-110">卡方分布</a></li><li><a href="#slide-111">正态分布总体方差置信区间（续）</a></li><li><a href="#slide-113">例6.1（续）这里</a></li><li><a href="#slide-115">寻求置信区间和置信限的一般方法</a></li></ol></details>
   <div class="prose"><div class="slide-sep" id="slide-1"><span class="no">SLIDE 001</span><span class="line"></span></div><pre class="slide-pre">概率统计B
          第五章统计估值
 
@@ -1662,18 +1684,14 @@
    概念：置信区间；置信水平（置信度）；置信系数。单侧的置信限。
 
    方法：枢轴量方法；统计量方法；假设检验接受域方法。</pre></div>
-  <div class="file-note">
-  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
-  内容文件 课件/C67_第五章统计估值课件.txt · 元数据 v1.0 · 更新 2026年11月9日
-</div>
-  <div class="content-actions"><button class="action-btn" type="button" data-fav="C67"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏与错因保存在服务器，仅本人可见</span></div>
+  <div class="content-actions"><button class="action-btn" type="button" data-fav="C67"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏后可在个人记录中找回</span></div>
 </article>
-      <a class="chapter-banner" href="3.5.0.html"><span class="bn-label">本章练习</span><span class="bn-text">读完第五章的材料，到练习核对里先做后对，解析末尾回链讲解编号。</span><span class="bn-arrow">3.5.0 →</span></a><section class="related-card">
+      <section class="related-card">
   <div class="related-head"><h3>相关条目</h3><a class="btn btn-ghost btn-sm" href="2.5.0.html">本章列表 →</a></div>
-  <div class="related-list"><p class="related-empty">本页暂无关联条目。可返回本章列表或使用检索继续查找。</p></div>
-</section><nav class="pager" aria-label="翻页"><a class="prev" href="2.5.2.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  期望与方差的置信区间</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
+  <div class="related-list"><p class="related-empty">本页暂无关联条目。可使用检索继续查找。</p></div>
+</section><a class="chapter-banner" href="3.5.0.html"><span class="bn-label">本章练习</span><span class="bn-text">读完第五章的材料，到练习核对里先做后对，解析末尾可返回对应讲解。</span><span class="bn-arrow" aria-hidden="true">→</span></a><nav class="pager" aria-label="翻页"><a class="prev" href="2.5.2.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  期望与方差的置信区间</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
     </div>
-    
+    <aside class="toc-aside" aria-label="课件小节目录"><h4>课件小节目录</h4><ol><li><a href="#slide-1">概率统计B</a></li><li><a href="#slide-4">随机变量模型与数据</a></li><li><a href="#slide-5">例1.1</a></li><li><a href="#slide-6">例1.2</a></li><li><a href="#slide-7">随机抽样法</a></li><li><a href="#slide-8">总体</a></li><li><a href="#slide-9">样本</a></li><li><a href="#slide-10">样本的代表性</a></li><li><a href="#slide-11">总体与样本的数学模型</a></li><li><a href="#slide-13">经验分布函数</a></li><li><a href="#slide-14">次序统计量</a></li><li><a href="#slide-15">经验分布函数的阶梯函数表示</a></li><li><a href="#slide-16">经验分布函数的(强) 相合性</a></li><li><a href="#slide-17">经验分布函数的一致强相合性</a></li><li><a href="#slide-18">分位数估计</a></li><li><a href="#slide-20">例2.1</a></li><li><a href="#slide-21">样本值从小到大排列得</a></li><li><a href="#slide-22">经验分布函数图：</a></li><li><a href="#slide-23">中位数估计：用次序统计量中间一个（奇数个时）或中间两个的平</a></li><li><a href="#slide-24">分布密度估计</a></li><li><a href="#slide-25">直方图法</a></li><li><a href="#slide-26">直方图估计的理论依据</a></li><li><a href="#slide-29">作直方图步骤</a></li><li><a href="#slide-30">m 的取法：n 小的时候m 也较小，n 很大时m 可以随之增大也可</a></li><li><a href="#slide-31">步骤二、决定了分点后，用唱票的方法数出样本值落入第i 组</a></li><li><a href="#slide-32">例2.2</a></li><li><a href="#slide-33">直方图估计的相合性</a></li><li><a href="#slide-34">Rosenblatt 估计</a></li><li><a href="#slide-36">核密度估计</a></li><li><a href="#slide-37">常用核函数</a></li><li><a href="#slide-38">核估计的相合性</a></li><li><a href="#slide-39">最近邻估计</a></li><li><a href="#slide-40">最近邻估计的相合性</a></li><li><a href="#slide-42">参数方法与非参数方法</a></li><li><a href="#slide-43">参数估计问题</a></li><li><a href="#slide-44">似然函数</a></li><li><a href="#slide-45">最大似然估计</a></li><li><a href="#slide-46">最大似然估计直观解释例子</a></li><li><a href="#slide-47">两人射击结果用随机变量X 表示：</a></li><li><a href="#slide-48">最大似然估计直观解释例子II</a></li><li><a href="#slide-49">样本值固定后，取不同参数值的似然函数大小代表该种参数下观测</a></li><li><a href="#slide-50">最大似然估计求法</a></li><li><a href="#slide-51">最大似然估计的优良性</a></li><li><a href="#slide-52">指数分布参数的最大似然估计</a></li><li><a href="#slide-53">例3.1</a></li><li><a href="#slide-54">正态分布参数的最大似然估计</a></li><li><a href="#slide-55">似然方程组为</a></li><li><a href="#slide-56">威布尔分布参数的最大似然估计</a></li><li><a href="#slide-58">代入(3.2a) 可得</a></li><li><a href="#slide-59">例3.2</a></li><li><a href="#slide-60">均匀分布参数的最大似然估计</a></li><li><a href="#slide-63">数字特征的估计</a></li><li><a href="#slide-64">期望的点估计</a></li><li><a href="#slide-65">统计量和抽样分布</a></li><li><a href="#slide-66">样本平均值的无偏性</a></li><li><a href="#slide-67">有效性</a></li><li><a href="#slide-68">定理4.2 设X 的期望、方差都存在，则</a></li><li><a href="#slide-69">说明</a></li><li><a href="#slide-70">关于估计的优良性</a></li><li><a href="#slide-71">无偏性</a></li><li><a href="#slide-73">最小方差无偏估计</a></li><li><a href="#slide-74">相合性</a></li><li><a href="#slide-75">方差的点估计</a></li><li><a href="#slide-76">样本方差的无偏性</a></li><li><a href="#slide-77">于是</a></li><li><a href="#slide-79">矩估计法</a></li><li><a href="#slide-82">例4.2</a></li><li><a href="#slide-84">例4.3</a></li><li><a href="#slide-85">例4.4</a></li><li><a href="#slide-88">置信区间</a></li><li><a href="#slide-89">方差已知时期望的置信区间</a></li><li><a href="#slide-91">即随机区间</a></li><li><a href="#slide-92">例5.1</a></li><li><a href="#slide-94">非正态分布的情形</a></li><li><a href="#slide-95">方差未知时均值的置信区间</a></li><li><a href="#slide-96">t 分布</a></li><li><a href="#slide-97">T 分布推导思路(I)</a></li><li><a href="#slide-98">T 分布推导思路(II)</a></li><li><a href="#slide-99">T 分布推导思路(III)</a></li><li><a href="#slide-100">t(n) 密度为偶函数，形状与标准正态分布类似，但两个尾部比正态</a></li><li><a href="#slide-101">方差未知时期望的区间估计</a></li><li><a href="#slide-102">例5.2</a></li><li><a href="#slide-103">µ 的置信区间为</a></li><li><a href="#slide-104">例5.3</a></li><li><a href="#slide-106">方差未知时求期望置信区间的步骤</a></li><li><a href="#slide-108">方差的置信区间</a></li><li><a href="#slide-109">正态分布总体方差的置信区间</a></li><li><a href="#slide-110">卡方分布</a></li><li><a href="#slide-111">正态分布总体方差置信区间（续）</a></li><li><a href="#slide-113">例6.1（续）这里</a></li><li><a href="#slide-115">寻求置信区间和置信限的一般方法</a></li></ol></aside>
   </div>
 </div>
 </main>
@@ -1688,13 +1706,13 @@
         </div>
       </div>
       <div class="footer-col">
-        <h4>五个模块</h4>
+        <h4>站内导航</h4>
         <ul>
-          <li><a href="../pages/1.0.0.html">课程定位</a></li>
-          <li><a href="../pages/2.1.0.html">资源学习</a></li>
-          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/resources.html">资源学习</a></li>
+          <li><a href="../pages/practice.html">练习核对</a></li>
           <li><a href="../pages/4.0.0.html">个人记录</a></li>
           <li><a href="../pages/5.0.0.html">拓展资源</a></li>
+          <li><a href="../pages/1.0.0.html">网站使用帮助</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -1712,9 +1730,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="members">作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
       <span>元组 · 看见世界的不确定性</span>
-      <span class="ver">v1.0 · <span data-year>2026</span></span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
     </div>
   </div>
 </footer>

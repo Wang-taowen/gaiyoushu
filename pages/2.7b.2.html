@@ -13,6 +13,30 @@
 </head>
 <body class="">
 <a class="skip-link" href="#main">跳到主要内容</a>
+<svg class="home-icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="home-icon-house" viewBox="0 0 24 24">
+    <path d="m3 11 9-7 9 7M5.5 9.5v10h13v-10M10 19.5V14h4v5.5"/>
+  </symbol>
+  <symbol id="home-icon-resource" viewBox="0 0 24 24">
+    <path d="M12 6.5C9.5 4.8 6.2 4.5 3 5.5v13c3.2-1 6.5-.7 9 1 2.5-1.7 5.8-2 9-1v-13c-3.2-1-6.5-.7-9 1Zm0 0v13"/>
+  </symbol>
+  <symbol id="home-icon-practice" viewBox="0 0 24 24">
+    <path d="M9 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/>
+    <rect x="9" y="3" width="6" height="4" rx="1"/>
+    <path d="m8.5 14 2.3 2.3 4.7-4.7"/>
+  </symbol>
+  <symbol id="home-icon-record" viewBox="0 0 24 24">
+    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+    <path d="M9 12h6m-6 4h6"/>
+  </symbol>
+  <symbol id="home-icon-extra" viewBox="0 0 24 24">
+    <path d="M14 4h6v6m0-6-9 9m7 0v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/>
+  </symbol>
+  <symbol id="home-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m20 20-3.5-3.5"/>
+  </symbol>
+</svg>
 <header class="site-header">
   <div class="container">
     <div class="header-top">
@@ -25,7 +49,7 @@
         <div class="search-mini">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <form action="../search.html" role="search">
-            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <input type="search" name="q" placeholder="检索知识点或章节" aria-label="站内检索">
             <kbd>/</kbd>
           </form>
         </div>
@@ -33,7 +57,7 @@
       </div>
     </div>
     <nav class="header-nav" aria-label="主导航">
-      <a href="../index.html" class="">首页</a><a href="../pages/1.0.0.html" class="m-locate">课程定位</a><a href="../pages/2.1.0.html" class="m-resource" aria-current="page">资源学习</a><a href="../pages/3.1.0.html" class="m-practice">练习核对</a><a href="../pages/4.0.0.html" class="m-record">个人记录</a><a href="../pages/5.0.0.html" class="m-extra">拓展资源</a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+      <a href="../index.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-house"/></svg>首页</a><a href="../pages/resources.html" class="m-resource" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-resource"/></svg>资源学习</a><a href="../pages/practice.html" class="m-practice"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-practice"/></svg>练习核对</a><a href="../pages/4.0.0.html" class="m-record"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-record"/></svg>个人记录</a><a href="../pages/5.0.0.html" class="m-extra"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-extra"/></svg>拓展资源</a><a href="../search.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-search"/></svg>检索</a>
     </nav>
   </div>
 </header>
@@ -41,12 +65,10 @@
 <div id="page-data" hidden data-page="2.7b.2" data-title="期末复习课件" data-module="资源学习" data-chapter="期末"></div><div class="container">
   <div class="container">
   <section class="page-head m-resource">
-    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="2.1.0.html">资源学习</a><span class="sep">/</span><a href="2.7b.0.html">期末列表</a><span class="sep">/</span><span class="here">期末复习课件</span></nav>
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="resources.html">资源学习</a><span class="sep">/</span><a href="2.7b.0.html">期末</a><span class="sep">/</span><span class="here" aria-current="page">期末复习课件</span></nav>
     <div class="page-head-top">
       <h1 class="page-title">期末复习课件</h1>
-      <div class="page-actions">
-        <a class="btn btn-outline btn-sm back-btn" href="2.7b.0.html">← 返回期末列表</a>
-      </div>
+      <div class="page-actions"><a class="btn btn-outline btn-sm back-btn" href="2.7b.0.html">← 返回期末复习资料</a><a class="btn btn-ghost btn-sm" href="1.0.5.html">资料来源与适用范围</a></div>
     </div>
     
     <div class="summary-panel">
@@ -59,12 +81,12 @@
 </div>
   </section>
 </div>
-  <div class="content-layout no-toc">
+  <div class="content-layout">
     <div>
       <article class="article-card">
-  <p class="article-sec-label"><span class="cn">课件</span> DECK / C70 · CONTENT</p>
+  <p class="article-sec-label"><span class="cn">课件</span></p>
   <div class="exam-notice"><span class="en-item"><b>讲次</b> Lecture7Plus</span><span class="sep">·</span><span class="en-item"><b>幻灯片</b> 72 页</span><span class="sep">·</span><span class="en-item"><b>来源</b> 2026 年秋季公开课件（李东风、邓明华）</span><span class="en-tip">按 Slide 编号排列</span></div>
-  
+  <details class="article-index mobile-toc"><summary>课件小节目录</summary><ol><li><a href="#slide-1">概率统计B</a></li><li><a href="#slide-4">总体</a></li><li><a href="#slide-5">样本</a></li><li><a href="#slide-6">经验分布函数</a></li><li><a href="#slide-7">直方图法</a></li><li><a href="#slide-8">直方图估计的理论依据</a></li><li><a href="#slide-9">直方图估计的相合性</a></li><li><a href="#slide-10">Rosenblatt 估计</a></li><li><a href="#slide-11">核密度估计</a></li><li><a href="#slide-12">核估计的相合性</a></li><li><a href="#slide-13">最近邻估计</a></li><li><a href="#slide-14">最近邻估计的相合性</a></li><li><a href="#slide-15">最大似然估计</a></li><li><a href="#slide-16">常用分布参数的最大似然估计</a></li><li><a href="#slide-17">期望和方差的点估计</a></li><li><a href="#slide-18">矩估计法</a></li><li><a href="#slide-19">点估计的无偏性和相合性</a></li><li><a href="#slide-20">点估计的有效性</a></li><li><a href="#slide-21">置信区间</a></li><li><a href="#slide-22">正态分布置信区间</a></li><li><a href="#slide-23">非正态分布的情形</a></li><li><a href="#slide-25">假设检验的一般提法</a></li><li><a href="#slide-26">错误概率</a></li><li><a href="#slide-27">功效函数</a></li><li><a href="#slide-28">单边检验p-值</a></li><li><a href="#slide-29">双边检验p-值</a></li><li><a href="#slide-32">单样本均值检验(方差已知)</a></li><li><a href="#slide-33">Z 检验方法</a></li><li><a href="#slide-34">单样本均值检验(方差未知)</a></li><li><a href="#slide-35">T 检验方法</a></li><li><a href="#slide-36">单样本方差检验（已知均值）</a></li><li><a href="#slide-37">单样本方差检验（均值未知）</a></li><li><a href="#slide-38">方差的卡方检验</a></li><li><a href="#slide-39">两样本均值检验</a></li><li><a href="#slide-40">两样本T 检验</a></li><li><a href="#slide-41">两样本方差检验</a></li><li><a href="#slide-42">两样本F 检验</a></li><li><a href="#slide-43">正态均值检验</a></li><li><a href="#slide-44">正态方差检验</a></li><li><a href="#slide-45">比率的假设检验</a></li><li><a href="#slide-46">比率检验</a></li><li><a href="#slide-48">一元线性回归的条件正态模型</a></li><li><a href="#slide-49">一元线性回归的最小二乘解</a></li><li><a href="#slide-50">平方和分解</a></li><li><a href="#slide-51">统计量分布</a></li><li><a href="#slide-52">简单线性回归的方差分析表</a></li><li><a href="#slide-53">样本相关系数</a></li><li><a href="#slide-54">决定系数</a></li><li><a href="#slide-55">预测点的样本分布</a></li><li><a href="#slide-56">预测区间</a></li><li><a href="#slide-58">多元线性回归模型</a></li><li><a href="#slide-59">最小二乘估计</a></li><li><a href="#slide-60">平方和分解和σ2 的无偏估计</a></li><li><a href="#slide-61">相关性检验</a></li><li><a href="#slide-62">偏回归平方和</a></li><li><a href="#slide-63">单个自变量的检验</a></li><li><a href="#slide-64">逻辑斯蒂回归模型</a></li><li><a href="#slide-65">逻辑斯蒂回归参数估计</a></li><li><a href="#slide-67">令一阶偏导数都等于零的似然方程组</a></li><li><a href="#slide-68">加权最小二乘估计</a></li><li><a href="#slide-71">加权最小二乘法的理由</a></li></ol></details>
   <div class="prose"><div class="slide-sep" id="slide-1"><span class="no">SLIDE 001</span><span class="line"></span></div><pre class="slide-pre">概率统计B
         第七+ 章期末复习
 
@@ -1171,18 +1193,14 @@
                            i=1
 
     达到最小，即˜Q(β0, β1) 达到最小。</pre></div>
-  <div class="file-note">
-  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
-  内容文件 课件/C70_期末复习课件.txt · 元数据 v1.0 · 更新 2026年11月9日
-</div>
-  <div class="content-actions"><button class="action-btn" type="button" data-fav="C70"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏与错因保存在服务器，仅本人可见</span></div>
+  <div class="content-actions"><button class="action-btn" type="button" data-fav="C70"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏后可在个人记录中找回</span></div>
 </article>
-      <a class="chapter-banner" href="3.7b.0.html"><span class="bn-label">本章练习</span><span class="bn-text">读完期末的材料，到练习核对里先做后对，解析末尾回链讲解编号。</span><span class="bn-arrow">3.7b.0 →</span></a><section class="related-card">
+      <section class="related-card">
   <div class="related-head"><h3>相关条目</h3><a class="btn btn-ghost btn-sm" href="2.7b.0.html">本章列表 →</a></div>
-  <div class="related-list"><p class="related-empty">本页暂无关联条目。可返回本章列表或使用检索继续查找。</p></div>
-</section><nav class="pager" aria-label="翻页"><a class="prev" href="2.7b.1.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  期末复习范围</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
+  <div class="related-list"><p class="related-empty">本页暂无关联条目。可使用检索继续查找。</p></div>
+</section><a class="chapter-banner" href="3.7b.0.html"><span class="bn-label">期末往年试题</span><span class="bn-text">按考点和解答情况选卷自测。</span><span class="bn-arrow" aria-hidden="true">→</span></a><nav class="pager" aria-label="翻页"><a class="prev" href="2.7b.1.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  期末复习范围</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
     </div>
-    
+    <aside class="toc-aside" aria-label="课件小节目录"><h4>课件小节目录</h4><ol><li><a href="#slide-1">概率统计B</a></li><li><a href="#slide-4">总体</a></li><li><a href="#slide-5">样本</a></li><li><a href="#slide-6">经验分布函数</a></li><li><a href="#slide-7">直方图法</a></li><li><a href="#slide-8">直方图估计的理论依据</a></li><li><a href="#slide-9">直方图估计的相合性</a></li><li><a href="#slide-10">Rosenblatt 估计</a></li><li><a href="#slide-11">核密度估计</a></li><li><a href="#slide-12">核估计的相合性</a></li><li><a href="#slide-13">最近邻估计</a></li><li><a href="#slide-14">最近邻估计的相合性</a></li><li><a href="#slide-15">最大似然估计</a></li><li><a href="#slide-16">常用分布参数的最大似然估计</a></li><li><a href="#slide-17">期望和方差的点估计</a></li><li><a href="#slide-18">矩估计法</a></li><li><a href="#slide-19">点估计的无偏性和相合性</a></li><li><a href="#slide-20">点估计的有效性</a></li><li><a href="#slide-21">置信区间</a></li><li><a href="#slide-22">正态分布置信区间</a></li><li><a href="#slide-23">非正态分布的情形</a></li><li><a href="#slide-25">假设检验的一般提法</a></li><li><a href="#slide-26">错误概率</a></li><li><a href="#slide-27">功效函数</a></li><li><a href="#slide-28">单边检验p-值</a></li><li><a href="#slide-29">双边检验p-值</a></li><li><a href="#slide-32">单样本均值检验(方差已知)</a></li><li><a href="#slide-33">Z 检验方法</a></li><li><a href="#slide-34">单样本均值检验(方差未知)</a></li><li><a href="#slide-35">T 检验方法</a></li><li><a href="#slide-36">单样本方差检验（已知均值）</a></li><li><a href="#slide-37">单样本方差检验（均值未知）</a></li><li><a href="#slide-38">方差的卡方检验</a></li><li><a href="#slide-39">两样本均值检验</a></li><li><a href="#slide-40">两样本T 检验</a></li><li><a href="#slide-41">两样本方差检验</a></li><li><a href="#slide-42">两样本F 检验</a></li><li><a href="#slide-43">正态均值检验</a></li><li><a href="#slide-44">正态方差检验</a></li><li><a href="#slide-45">比率的假设检验</a></li><li><a href="#slide-46">比率检验</a></li><li><a href="#slide-48">一元线性回归的条件正态模型</a></li><li><a href="#slide-49">一元线性回归的最小二乘解</a></li><li><a href="#slide-50">平方和分解</a></li><li><a href="#slide-51">统计量分布</a></li><li><a href="#slide-52">简单线性回归的方差分析表</a></li><li><a href="#slide-53">样本相关系数</a></li><li><a href="#slide-54">决定系数</a></li><li><a href="#slide-55">预测点的样本分布</a></li><li><a href="#slide-56">预测区间</a></li><li><a href="#slide-58">多元线性回归模型</a></li><li><a href="#slide-59">最小二乘估计</a></li><li><a href="#slide-60">平方和分解和σ2 的无偏估计</a></li><li><a href="#slide-61">相关性检验</a></li><li><a href="#slide-62">偏回归平方和</a></li><li><a href="#slide-63">单个自变量的检验</a></li><li><a href="#slide-64">逻辑斯蒂回归模型</a></li><li><a href="#slide-65">逻辑斯蒂回归参数估计</a></li><li><a href="#slide-67">令一阶偏导数都等于零的似然方程组</a></li><li><a href="#slide-68">加权最小二乘估计</a></li><li><a href="#slide-71">加权最小二乘法的理由</a></li></ol></aside>
   </div>
 </div>
 </main>
@@ -1197,13 +1215,13 @@
         </div>
       </div>
       <div class="footer-col">
-        <h4>五个模块</h4>
+        <h4>站内导航</h4>
         <ul>
-          <li><a href="../pages/1.0.0.html">课程定位</a></li>
-          <li><a href="../pages/2.1.0.html">资源学习</a></li>
-          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/resources.html">资源学习</a></li>
+          <li><a href="../pages/practice.html">练习核对</a></li>
           <li><a href="../pages/4.0.0.html">个人记录</a></li>
           <li><a href="../pages/5.0.0.html">拓展资源</a></li>
+          <li><a href="../pages/1.0.0.html">网站使用帮助</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -1221,9 +1239,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="members">作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
       <span>元组 · 看见世界的不确定性</span>
-      <span class="ver">v1.0 · <span data-year>2026</span></span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
     </div>
   </div>
 </footer>

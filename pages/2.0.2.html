@@ -13,6 +13,30 @@
 </head>
 <body class="">
 <a class="skip-link" href="#main">跳到主要内容</a>
+<svg class="home-icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="home-icon-house" viewBox="0 0 24 24">
+    <path d="m3 11 9-7 9 7M5.5 9.5v10h13v-10M10 19.5V14h4v5.5"/>
+  </symbol>
+  <symbol id="home-icon-resource" viewBox="0 0 24 24">
+    <path d="M12 6.5C9.5 4.8 6.2 4.5 3 5.5v13c3.2-1 6.5-.7 9 1 2.5-1.7 5.8-2 9-1v-13c-3.2-1-6.5-.7-9 1Zm0 0v13"/>
+  </symbol>
+  <symbol id="home-icon-practice" viewBox="0 0 24 24">
+    <path d="M9 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/>
+    <rect x="9" y="3" width="6" height="4" rx="1"/>
+    <path d="m8.5 14 2.3 2.3 4.7-4.7"/>
+  </symbol>
+  <symbol id="home-icon-record" viewBox="0 0 24 24">
+    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+    <path d="M9 12h6m-6 4h6"/>
+  </symbol>
+  <symbol id="home-icon-extra" viewBox="0 0 24 24">
+    <path d="M14 4h6v6m0-6-9 9m7 0v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/>
+  </symbol>
+  <symbol id="home-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m20 20-3.5-3.5"/>
+  </symbol>
+</svg>
 <header class="site-header">
   <div class="container">
     <div class="header-top">
@@ -25,7 +49,7 @@
         <div class="search-mini">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <form action="../search.html" role="search">
-            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <input type="search" name="q" placeholder="检索知识点或章节" aria-label="站内检索">
             <kbd>/</kbd>
           </form>
         </div>
@@ -33,7 +57,7 @@
       </div>
     </div>
     <nav class="header-nav" aria-label="主导航">
-      <a href="../index.html" class="">首页</a><a href="../pages/1.0.0.html" class="m-locate">课程定位</a><a href="../pages/2.1.0.html" class="m-resource" aria-current="page">资源学习</a><a href="../pages/3.1.0.html" class="m-practice">练习核对</a><a href="../pages/4.0.0.html" class="m-record">个人记录</a><a href="../pages/5.0.0.html" class="m-extra">拓展资源</a><a href="../search.html" class="">检索 <span class="no">⌕</span></a>
+      <a href="../index.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-house"/></svg>首页</a><a href="../pages/resources.html" class="m-resource" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-resource"/></svg>资源学习</a><a href="../pages/practice.html" class="m-practice"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-practice"/></svg>练习核对</a><a href="../pages/4.0.0.html" class="m-record"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-record"/></svg>个人记录</a><a href="../pages/5.0.0.html" class="m-extra"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-extra"/></svg>拓展资源</a><a href="../search.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-search"/></svg>检索</a>
     </nav>
   </div>
 </header>
@@ -41,12 +65,10 @@
 <div id="page-data" hidden data-page="2.0.2" data-title="第零章序言课件" data-module="资源学习" data-chapter="第零章"></div><div class="container">
   <div class="container">
   <section class="page-head m-resource">
-    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="2.1.0.html">资源学习</a><span class="sep">/</span><a href="2.0.0.html">第零章·全课程列表</a><span class="sep">/</span><span class="here">第零章序言课件</span></nav>
+    <nav class="breadcrumb" aria-label="面包屑"><a href="../index.html">首页</a><span class="sep">/</span><a href="resources.html">资源学习</a><span class="sep">/</span><a href="2.0.0.html">第零章</a><span class="sep">/</span><span class="here" aria-current="page">第零章序言课件</span></nav>
     <div class="page-head-top">
       <h1 class="page-title">第零章序言课件</h1>
-      <div class="page-actions">
-        <a class="btn btn-outline btn-sm back-btn" href="2.0.0.html">← 返回第零章·全课程列表</a>
-      </div>
+      <div class="page-actions"><a class="btn btn-outline btn-sm back-btn" href="2.0.0.html">← 返回第零章学习资料</a><a class="btn btn-ghost btn-sm" href="1.0.5.html">资料来源与适用范围</a></div>
     </div>
     
     <div class="summary-panel">
@@ -59,12 +81,12 @@
 </div>
   </section>
 </div>
-  <div class="content-layout no-toc">
+  <div class="content-layout">
     <div>
       <article class="article-card">
-  <p class="article-sec-label"><span class="cn">课件</span> DECK / C61 · CONTENT</p>
+  <p class="article-sec-label"><span class="cn">课件</span></p>
   <div class="exam-notice"><span class="en-item"><b>讲次</b> Lecture0</span><span class="sep">·</span><span class="en-item"><b>幻灯片</b> 102 页</span><span class="sep">·</span><span class="en-item"><b>来源</b> 2026 年秋季公开课件（李东风、邓明华）</span><span class="en-tip">按 Slide 编号排列</span></div>
-  
+  <details class="article-index mobile-toc"><summary>课件小节目录</summary><ol><li><a href="#slide-1">概率统计B</a></li><li><a href="#slide-4">教学目的</a></li><li><a href="#slide-5">课程信息</a></li><li><a href="#slide-6">对分易教学平台</a></li><li><a href="#slide-7">教学时间安排</a></li><li><a href="#slide-9">什么是概率统计</a></li><li><a href="#slide-10">什么是统计学</a></li><li><a href="#slide-11">统计学的产生与发展(I)</a></li><li><a href="#slide-12">统计学的产生与发展(II)</a></li><li><a href="#slide-20">大数据时代</a></li><li><a href="#slide-21">大数据实例</a></li><li><a href="#slide-22">流感预测(I)</a></li><li><a href="#slide-23">流感预测(II)</a></li><li><a href="#slide-24">什么是大数据</a></li><li><a href="#slide-25">数据来源</a></li><li><a href="#slide-26">大数据技术：硬件</a></li><li><a href="#slide-27">大数据技术：软件</a></li><li><a href="#slide-28">大数据方向</a></li><li><a href="#slide-29">数据挖掘Top 10 算法</a></li><li><a href="#slide-31">数字经济</a></li><li><a href="#slide-33">2024 诺奖：两位人工智能先驱获2024 年诺贝尔物理学</a></li><li><a href="#slide-35">AlphaGO 系列</a></li><li><a href="#slide-36">AlphaFold 系列(II)</a></li><li><a href="#slide-38">AI 辅助数学定理证明</a></li><li><a href="#slide-39">数学形式化</a></li><li><a href="#slide-40">AI 辅助数学证明</a></li><li><a href="#slide-41">AI 自主破解数学猜想(I)</a></li><li><a href="#slide-42">AI 自主破解数学猜想(II)</a></li><li><a href="#slide-43">AI 奥数竞赛(I)</a></li><li><a href="#slide-44">AI 奥数竞赛(II)</a></li><li><a href="#slide-45">OpenAI 的GPT 系列</a></li><li><a href="#slide-49">谷歌Gemini 系列(I)</a></li><li><a href="#slide-50">谷歌Gemini 系列(II)</a></li><li><a href="#slide-51">国产大语言模型</a></li><li><a href="#slide-52">DeepSeek 系列</a></li><li><a href="#slide-53">DeepSeek 版本时间线(I)</a></li><li><a href="#slide-54">DeekSeek 版本时间线(II)</a></li><li><a href="#slide-55">视频生成大模型</a></li><li><a href="#slide-56">视频生成技术路径</a></li><li><a href="#slide-57">AI 辅助天气预报</a></li><li><a href="#slide-59">人工智能+ 行动</a></li><li><a href="#slide-60">诺奖得主Thomas J. Sargent 观点</a></li><li><a href="#slide-61">华为创始人任正非观点</a></li><li><a href="#slide-63">概率论的内容</a></li><li><a href="#slide-64">数理统计的内容</a></li><li><a href="#slide-65">教学要求</a></li><li><a href="#slide-66">统计软件</a></li><li><a href="#slide-67">教材</a></li><li><a href="#slide-68">参考书</a></li><li><a href="#slide-71">声明</a></li><li><a href="#slide-72">内容提纲</a></li><li><a href="#slide-73">R 开发者</a></li><li><a href="#slide-76">R 特点</a></li><li><a href="#slide-77">R 运行界面</a></li><li><a href="#slide-78">R 数据类型和数据结构</a></li><li><a href="#slide-79">R 运算符</a></li><li><a href="#slide-80">向量</a></li><li><a href="#slide-81">矩阵和数组</a></li><li><a href="#slide-82">矩阵排列顺序</a></li><li><a href="#slide-83">矩阵和数组操作</a></li><li><a href="#slide-84">列表(List)</a></li><li><a href="#slide-85">因子(Factor)</a></li><li><a href="#slide-86">数据框架(Data Frame)</a></li><li><a href="#slide-87">数据输入</a></li><li><a href="#slide-88">数据存储</a></li><li><a href="#slide-89">描述性统计量</a></li><li><a href="#slide-91">常用概率分布</a></li><li><a href="#slide-92">概率函数前缀</a></li><li><a href="#slide-93">统计推断</a></li><li><a href="#slide-94">回归分析</a></li><li><a href="#slide-96">R 图形功能</a></li><li><a href="#slide-97">控制语句</a></li><li><a href="#slide-98">循环语句(I)</a></li><li><a href="#slide-99">循环语句(II)</a></li><li><a href="#slide-100">自定义函数</a></li><li><a href="#slide-101">调入软件包</a></li><li><a href="#slide-102">R 网上资源</a></li></ol></details>
   <div class="prose"><div class="slide-sep" id="slide-1"><span class="no">SLIDE 001</span><span class="line"></span></div><pre class="slide-pre">概率统计B
          第零章序言
 
@@ -1224,18 +1246,14 @@
             4 R for Beginners. Emmanuel Paradis
             5 The R Reference Manual Base Package. The R Development Core
          Team</pre></div>
-  <div class="file-note">
-  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/></svg>
-  内容文件 课件/C61_第零章序言课件.txt · 元数据 v1.0 · 更新 2026年11月9日
-</div>
-  <div class="content-actions"><button class="action-btn" type="button" data-fav="C61"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏与错因保存在服务器，仅本人可见</span></div>
+  <div class="content-actions"><button class="action-btn" type="button" data-fav="C61"><span>☆</span><span class="fav-label">收藏</span></button><span class="action-hint">收藏后可在个人记录中找回</span></div>
 </article>
       <section class="related-card">
   <div class="related-head"><h3>相关条目</h3><a class="btn btn-ghost btn-sm" href="2.0.0.html">本章列表 →</a></div>
-  <div class="related-list"><p class="related-empty">本页暂无关联条目。可返回本章列表或使用检索继续查找。</p></div>
-</section><nav class="pager" aria-label="翻页"><a class="prev" href="2.0.1.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  第零章序言导读</span></a><a class="next" href="2.0.3.html"><span class="pg-label">下一个 · NEXT</span><span class="pg-title"> → 概率统计讲义第三版解析文本</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
+  <div class="related-list"><p class="related-empty">本页暂无关联条目。可使用检索继续查找。</p></div>
+</section><nav class="pager" aria-label="翻页"><a class="prev" href="2.0.1.html"><span class="pg-label">上一个 · PREV</span><span class="pg-title">←  第零章序言导读</span></a></nav><div class="meta-bar"><div class="mb-item"><span class="mb-k">来源</span><span class="mb-v">北京大学概率统计B公开课件，李东风、邓明华制作，依据陈家鼎、刘婉如、汪仁官《概率统计讲义》第三版，2026年秋季</span></div><div class="mb-item"><span class="mb-k">适用学期</span><span class="mb-v">2026至2027学年第一学期</span></div><div class="mb-item"><span class="mb-k">审核状态</span><span class="mb-v">已纳入当前版本</span></div><div class="mb-item"><span class="mb-k">更新频率</span><span class="mb-v">每学期</span></div><div class="mb-item"><span class="mb-k">责任者</span><span class="mb-v">李东风、邓明华 · 资源学习</span></div><div class="mb-item"><span class="mb-k">版本</span><span class="mb-v">v1.0 · 2026年11月9日</span></div></div>
     </div>
-    
+    <aside class="toc-aside" aria-label="课件小节目录"><h4>课件小节目录</h4><ol><li><a href="#slide-1">概率统计B</a></li><li><a href="#slide-4">教学目的</a></li><li><a href="#slide-5">课程信息</a></li><li><a href="#slide-6">对分易教学平台</a></li><li><a href="#slide-7">教学时间安排</a></li><li><a href="#slide-9">什么是概率统计</a></li><li><a href="#slide-10">什么是统计学</a></li><li><a href="#slide-11">统计学的产生与发展(I)</a></li><li><a href="#slide-12">统计学的产生与发展(II)</a></li><li><a href="#slide-20">大数据时代</a></li><li><a href="#slide-21">大数据实例</a></li><li><a href="#slide-22">流感预测(I)</a></li><li><a href="#slide-23">流感预测(II)</a></li><li><a href="#slide-24">什么是大数据</a></li><li><a href="#slide-25">数据来源</a></li><li><a href="#slide-26">大数据技术：硬件</a></li><li><a href="#slide-27">大数据技术：软件</a></li><li><a href="#slide-28">大数据方向</a></li><li><a href="#slide-29">数据挖掘Top 10 算法</a></li><li><a href="#slide-31">数字经济</a></li><li><a href="#slide-33">2024 诺奖：两位人工智能先驱获2024 年诺贝尔物理学</a></li><li><a href="#slide-35">AlphaGO 系列</a></li><li><a href="#slide-36">AlphaFold 系列(II)</a></li><li><a href="#slide-38">AI 辅助数学定理证明</a></li><li><a href="#slide-39">数学形式化</a></li><li><a href="#slide-40">AI 辅助数学证明</a></li><li><a href="#slide-41">AI 自主破解数学猜想(I)</a></li><li><a href="#slide-42">AI 自主破解数学猜想(II)</a></li><li><a href="#slide-43">AI 奥数竞赛(I)</a></li><li><a href="#slide-44">AI 奥数竞赛(II)</a></li><li><a href="#slide-45">OpenAI 的GPT 系列</a></li><li><a href="#slide-49">谷歌Gemini 系列(I)</a></li><li><a href="#slide-50">谷歌Gemini 系列(II)</a></li><li><a href="#slide-51">国产大语言模型</a></li><li><a href="#slide-52">DeepSeek 系列</a></li><li><a href="#slide-53">DeepSeek 版本时间线(I)</a></li><li><a href="#slide-54">DeekSeek 版本时间线(II)</a></li><li><a href="#slide-55">视频生成大模型</a></li><li><a href="#slide-56">视频生成技术路径</a></li><li><a href="#slide-57">AI 辅助天气预报</a></li><li><a href="#slide-59">人工智能+ 行动</a></li><li><a href="#slide-60">诺奖得主Thomas J. Sargent 观点</a></li><li><a href="#slide-61">华为创始人任正非观点</a></li><li><a href="#slide-63">概率论的内容</a></li><li><a href="#slide-64">数理统计的内容</a></li><li><a href="#slide-65">教学要求</a></li><li><a href="#slide-66">统计软件</a></li><li><a href="#slide-67">教材</a></li><li><a href="#slide-68">参考书</a></li><li><a href="#slide-71">声明</a></li><li><a href="#slide-72">内容提纲</a></li><li><a href="#slide-73">R 开发者</a></li><li><a href="#slide-76">R 特点</a></li><li><a href="#slide-77">R 运行界面</a></li><li><a href="#slide-78">R 数据类型和数据结构</a></li><li><a href="#slide-79">R 运算符</a></li><li><a href="#slide-80">向量</a></li><li><a href="#slide-81">矩阵和数组</a></li><li><a href="#slide-82">矩阵排列顺序</a></li><li><a href="#slide-83">矩阵和数组操作</a></li><li><a href="#slide-84">列表(List)</a></li><li><a href="#slide-85">因子(Factor)</a></li><li><a href="#slide-86">数据框架(Data Frame)</a></li><li><a href="#slide-87">数据输入</a></li><li><a href="#slide-88">数据存储</a></li><li><a href="#slide-89">描述性统计量</a></li><li><a href="#slide-91">常用概率分布</a></li><li><a href="#slide-92">概率函数前缀</a></li><li><a href="#slide-93">统计推断</a></li><li><a href="#slide-94">回归分析</a></li><li><a href="#slide-96">R 图形功能</a></li><li><a href="#slide-97">控制语句</a></li><li><a href="#slide-98">循环语句(I)</a></li><li><a href="#slide-99">循环语句(II)</a></li><li><a href="#slide-100">自定义函数</a></li><li><a href="#slide-101">调入软件包</a></li><li><a href="#slide-102">R 网上资源</a></li></ol></aside>
   </div>
 </div>
 </main>
@@ -1250,13 +1268,13 @@
         </div>
       </div>
       <div class="footer-col">
-        <h4>五个模块</h4>
+        <h4>站内导航</h4>
         <ul>
-          <li><a href="../pages/1.0.0.html">课程定位</a></li>
-          <li><a href="../pages/2.1.0.html">资源学习</a></li>
-          <li><a href="../pages/3.1.0.html">练习核对</a></li>
+          <li><a href="../pages/resources.html">资源学习</a></li>
+          <li><a href="../pages/practice.html">练习核对</a></li>
           <li><a href="../pages/4.0.0.html">个人记录</a></li>
           <li><a href="../pages/5.0.0.html">拓展资源</a></li>
+          <li><a href="../pages/1.0.0.html">网站使用帮助</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -1274,9 +1292,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="members">作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
       <span>元组 · 看见世界的不确定性</span>
-      <span class="ver">v1.0 · <span data-year>2026</span></span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
     </div>
   </div>
 </footer>

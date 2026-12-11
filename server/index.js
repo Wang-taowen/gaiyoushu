@@ -227,15 +227,42 @@ app.delete('/api/mistakes/:id', requireAuthApi, function (req, res) {
   res.json({ ok: true, mistakes: q.getMistakes.all(req.auth.user.id) });
 });
 
+app.get('/api/learning-state', requireAuthApi, function (req, res) {
+  const id = req.auth.user.id;
+  const checklist = q.getChecklist.get(id);
+  res.json({
+    favorites: q.getFavs.all(id).map(row => row.cid),
+    mistakes: q.getMistakes.all(id),
+    position: q.getPosition.get(id) || null,
+    checklist: checklist ? JSON.parse(checklist.entries) : [],
+  });
+});
+
+app.put('/api/checklist', requireAuthApi, function (req, res) {
+  const entries = req.body && req.body.entries;
+  if (!Array.isArray(entries) || entries.length !== 4 || entries.some(value => value !== 0 && value !== 1)) {
+    return res.status(400).json({ error: '清单应包含四项状态。' });
+  }
+  q.setChecklist.run(req.auth.user.id, JSON.stringify(entries));
+  res.json({ ok: true });
+});
+
 app.get('/api/position', requireAuthApi, function (req, res) {
   res.json({ position: q.getPosition.get(req.auth.user.id) || null });
 });
 app.post('/api/position', requireAuthApi, function (req, res) {
   const b = req.body || {};
-  if (b.module === '个人记录') return res.json({ ok: true, skipped: true });
+  if (!['资源学习', '练习核对'].includes(b.module)) return res.json({ ok: true, skipped: true });
+  const page = String(b.page || '');
+  const anchor = String(b.anchor || '');
+  if (!/^[a-z0-9]+(?:\.[a-z0-9]+)*$/.test(page) || page.length > 20 ||
+      (anchor && !/^(?:slide|question)-\d{1,4}$/.test(anchor))) {
+    return res.status(400).json({ error: '学习位置格式错误。' });
+  }
   q.setPosition.run({
     user_id: req.auth.user.id,
-    page: String(b.page || '').slice(0, 20),
+    page,
+    anchor,
     title: String(b.title || '').slice(0, 120),
     module: String(b.module || '').slice(0, 40),
     chapter: String(b.chapter || '').slice(0, 40),
@@ -343,6 +370,13 @@ app.get('/api/admin/analytics', requireAdminApi, function (req, res) {
 });
 
 /* ---------------- 页面与静态托管 ---------------- */
+app.get('/assets/js/runtime.js', function (req, res) {
+  res.set('Cache-Control', 'no-cache').type('application/javascript').send('window.GYS_SERVER = true;');
+});
+app.get('/login.html', function (req, res) {
+  const next = String(req.query.next || '/index.html');
+  res.redirect('/login?next=' + encodeURIComponent(next.startsWith('/') ? next : '/' + next));
+});
 app.get('/login', function (req, res) {
   res.sendFile(path.join(WEB_DIR, 'login.html'));
 });
@@ -370,7 +404,7 @@ app.use(function (req, res, next) {
   // 未登录
   if (p.startsWith('/assets/')) return next(); // 放行其余静态资源，避免登录页样式/脚本 404
   if (p === '/admin') return res.redirect('/login?next=%2Fadmin');
-  const nx = encodeURIComponent(p === '/' ? '/index.html' : p);
+  const nx = encodeURIComponent(p === '/' && !req.originalUrl.includes('?') ? '/index.html' : req.originalUrl);
   return res.redirect('/login?next=' + nx);
 });
 
@@ -382,9 +416,10 @@ app.use(function (req, res) { res.status(404).send('Not Found'); });
 // 定期清理过期会话
 setInterval(function () { try { q.purgeSessions.run(now()); } catch (e) {} }, 1000 * 60 * 30).unref();
 
-app.listen(PORT, HOST, function () {
-  console.log('概有数服务已启动： http://' + (HOST === '0.0.0.0' ? 'localhost' : HOST) + ':' + PORT + '/');
+const server = app.listen(PORT, HOST, function () {
+  const activePort = server.address().port;
+  console.log('概有数服务已启动： http://' + (HOST === '0.0.0.0' ? 'localhost' : HOST) + ':' + activePort + '/');
   console.log('数据库文件： ' + require('./db').DB_PATH);
-  console.log('管理后台：   http://localhost:' + PORT + '/admin');
+  console.log('管理后台：   http://localhost:' + activePort + '/admin');
   require('./mail').start();
 });

@@ -13,6 +13,30 @@
 </head>
 <body class="">
 <a class="skip-link" href="#main">跳到主要内容</a>
+<svg class="home-icon-defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <symbol id="home-icon-house" viewBox="0 0 24 24">
+    <path d="m3 11 9-7 9 7M5.5 9.5v10h13v-10M10 19.5V14h4v5.5"/>
+  </symbol>
+  <symbol id="home-icon-resource" viewBox="0 0 24 24">
+    <path d="M12 6.5C9.5 4.8 6.2 4.5 3 5.5v13c3.2-1 6.5-.7 9 1 2.5-1.7 5.8-2 9-1v-13c-3.2-1-6.5-.7-9 1Zm0 0v13"/>
+  </symbol>
+  <symbol id="home-icon-practice" viewBox="0 0 24 24">
+    <path d="M9 5H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3"/>
+    <rect x="9" y="3" width="6" height="4" rx="1"/>
+    <path d="m8.5 14 2.3 2.3 4.7-4.7"/>
+  </symbol>
+  <symbol id="home-icon-record" viewBox="0 0 24 24">
+    <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>
+    <path d="M9 12h6m-6 4h6"/>
+  </symbol>
+  <symbol id="home-icon-extra" viewBox="0 0 24 24">
+    <path d="M14 4h6v6m0-6-9 9m7 0v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h6"/>
+  </symbol>
+  <symbol id="home-icon-search" viewBox="0 0 24 24">
+    <circle cx="11" cy="11" r="7"/>
+    <path d="m20 20-3.5-3.5"/>
+  </symbol>
+</svg>
 <header class="site-header">
   <div class="container">
     <div class="header-top">
@@ -25,7 +49,7 @@
         <div class="search-mini">
           <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
           <form action="search.html" role="search">
-            <input type="search" name="q" placeholder="检索术语、章节或编号" aria-label="站内检索">
+            <input type="search" name="q" placeholder="检索知识点或章节" aria-label="站内检索">
             <kbd>/</kbd>
           </form>
         </div>
@@ -33,25 +57,29 @@
       </div>
     </div>
     <nav class="header-nav" aria-label="主导航">
-      <a href="index.html" class="">首页</a><a href="pages/1.0.0.html" class="m-locate">课程定位</a><a href="pages/2.1.0.html" class="m-resource">资源学习</a><a href="pages/3.1.0.html" class="m-practice">练习核对</a><a href="pages/4.0.0.html" class="m-record">个人记录</a><a href="pages/5.0.0.html" class="m-extra">拓展资源</a><a href="search.html" class="" aria-current="page">检索 <span class="no">⌕</span></a>
+      <a href="index.html" class=""><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-house"/></svg>首页</a><a href="pages/resources.html" class="m-resource"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-resource"/></svg>资源学习</a><a href="pages/practice.html" class="m-practice"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-practice"/></svg>练习核对</a><a href="pages/4.0.0.html" class="m-record"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-record"/></svg>个人记录</a><a href="pages/5.0.0.html" class="m-extra"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-extra"/></svg>拓展资源</a><a href="search.html" class="" aria-current="page"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#home-icon-search"/></svg>检索</a>
     </nav>
   </div>
 </header>
 <main id="main" class="page-wrap">
 <div class="container">
   <div class="search-hero">
-    <p class="article-sec-label"><span class="cn">检索</span> SEARCH · 0.0.3</p>
+    <p class="article-sec-label"><span class="cn">检索</span></p>
     <h1 class="page-title">先找到说法，再找到内容</h1>
-    <p class="page-lede">检索框按用词对照表中的优选术语匹配；输入口头说法时，会先提示对应的优选术语再检索。结果还可以按章节、知识点、内容类型、难度与适用对象继续收窄。</p>
+    <p class="page-lede">输入知识点、章节或资料类型，也可以组合检索，例如「第一章 课件」。系统会识别「贝叶斯」等常见说法，你还可以用筛选缩小结果。</p>
     <div class="search-panel">
       <form class="search-form-main" id="search-form" role="search">
         <div class="search-input-wrap">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <input id="search-input" name="q" type="search" autocomplete="off" placeholder="输入术语、章节、知识点或内容编号，如「贝叶斯公式」「C80」" aria-label="检索内容">
+          <input id="search-input" name="q" type="search" autocomplete="off" placeholder="例如：贝叶斯、第一章 课件" aria-label="检索内容">
         </div>
         <button class="btn btn-primary" type="submit">检索</button>
       </form>
       <div class="search-suggest"><span>试试：</span><a href="search.html?q=%E5%85%A8%E6%A6%82%E5%85%AC%E5%BC%8F">全概公式</a><a href="search.html?q=%E9%80%86%E6%A6%82%E5%85%AC%E5%BC%8F">逆概公式</a><a href="search.html?q=%E4%BA%8C%E9%A1%B9%E5%88%86%E5%B8%83">二项分布</a><a href="search.html?q=%E6%AD%A3%E6%80%81%E5%88%86%E5%B8%83">正态分布</a><a href="search.html?q=%E5%A4%A7%E6%95%B0%E5%AE%9A%E5%BE%8B">大数定律</a></div>
+      <details class="search-clues">
+        <summary>不知道搜什么？按题目线索找</summary>
+        <div class="search-clue-links"><a href="search.html?q=%E9%80%86%E6%A6%82%E5%85%AC%E5%BC%8F"><span>已知结果，反推它来自哪一类</span><strong>逆概公式 <span aria-hidden="true">→</span></strong></a><a href="search.html?q=%E4%BA%8C%E9%A1%B9%E5%88%86%E5%B8%83"><span>独立重复试验，求恰好成功几次的概率</span><strong>二项分布 <span aria-hidden="true">→</span></strong></a><a href="search.html?q=%E5%8C%BA%E9%97%B4%E4%BC%B0%E8%AE%A1"><span>用样本估计总体参数的范围</span><strong>区间估计 <span aria-hidden="true">→</span></strong></a></div>
+      </details>
       <div class="term-note" id="term-note" hidden></div>
     </div>
   </div>
@@ -65,6 +93,7 @@
         <div class="facet-group" style="--fc:var(--navy)"><div id="sf-chapter"></div></div>
         <div class="facet-group" style="--fc:var(--resource)"><div id="sf-knowledge"></div></div>
         <div class="facet-group" style="--fc:var(--practice)"><div id="sf-type"></div></div>
+        <div class="facet-group" style="--fc:var(--practice)" hidden><div id="sf-answer"></div></div>
         <div class="facet-group" style="--fc:var(--accent)"><div id="sf-difficulty"></div></div>
         <div class="facet-group" style="--fc:var(--record)"><div id="sf-audience"></div></div>
       </div>
@@ -75,10 +104,11 @@
         <div class="search-summary" id="search-summary">正在统计内容…</div>
         <button class="btn btn-outline btn-sm filter-toggle" id="filter-toggle" type="button">筛选</button>
       </div>
+      <div class="active-filters search-active-filters" id="search-active-filters" aria-label="已选筛选条件" hidden></div>
       <div class="card-list" id="search-results"></div>
       <noscript><div class="empty-state" style="margin-top:16px"><h3>检索需要浏览器脚本</h3>
-        <p>当前浏览器未启用脚本。公共内容仍可从资源学习与练习核对的列表页进入；个人记录功能需要脚本。</p></div></noscript>
-      <p class="search-rule">检索范围：94 条内容记录，标题、摘要与正文均可检索。输入内容编号可直接命中对应页面；结果按内容编号排序，术语完全匹配者优先。</p>
+        <p>当前浏览器未启用脚本。公共内容仍可从资源学习、练习核对和拓展资源进入。</p></div></noscript>
+      <p class="search-rule">检索范围：94 条内容，含教材、课件、试题与拓展资源。结果优先显示标题、考点和小节的命中，其次显示正文命中。</p>
     </div>
   </div>
 </div>
@@ -94,13 +124,13 @@
         </div>
       </div>
       <div class="footer-col">
-        <h4>五个模块</h4>
+        <h4>站内导航</h4>
         <ul>
-          <li><a href="pages/1.0.0.html">课程定位</a></li>
-          <li><a href="pages/2.1.0.html">资源学习</a></li>
-          <li><a href="pages/3.1.0.html">练习核对</a></li>
+          <li><a href="pages/resources.html">资源学习</a></li>
+          <li><a href="pages/practice.html">练习核对</a></li>
           <li><a href="pages/4.0.0.html">个人记录</a></li>
           <li><a href="pages/5.0.0.html">拓展资源</a></li>
+          <li><a href="pages/1.0.0.html">网站使用帮助</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -118,9 +148,9 @@
       </div>
     </div>
     <div class="footer-bottom">
-      <span class="members">作者：王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
+      <span class="members">王韬雯 · 唐静悠 · 熊吉彬 · 翟一凡</span>
       <span>元组 · 看见世界的不确定性</span>
-      <span class="ver">v1.0 · <span data-year>2026</span></span>
+      <span class="ver">版本 1.0 · <span data-year>2026</span></span>
     </div>
   </div>
 </footer>
